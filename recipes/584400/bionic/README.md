@@ -16,21 +16,26 @@ checkout with the matching Bionic input and tag helpers (tested at
 
 ```sh
 export ANDROID_NDK_HOME="$HOME/android-sdk/ndk/27.2.12479018"
-bash recipes/584400/bionic/build.sh /path/to/DroidDeck dist
+bash recipes/584400/bionic/build.sh /path/to/DroidDeck dist --host-only
 ```
 
-The script pins the APK, its game library, the host source commit,
-the Bionic image libraries, SDL headers and both helper sources.
-It packages only the host and 18 ARM64 libraries. Keep the output local.
-Distribution has not been reviewed. The game data comes from your Steam
-installation. The archive does not contain Data.rsdk.
+Copy `dist/584400-host.tar.gz` into the guest directory
+`~/.local/share/droiddeck-native/hosts/`. Two clean NDK builds produced
+`83cc6cc4797283f80d440c22ad54421c8024a95f376160aa6c491a1e51bf629f`.
+The tool requires that digest for automatic installation. The archive
+omits libGame.so. On the first matching launch, Steam's compatibility
+tool fetches and verifies the pinned upstream APK and its game library.
+The installed runtime is then available offline. The original Data.rsdk
+stays in Steam's library. Keep output local pending distribution review.
 
-Transfer the archive to the no-proot guest with the experimental
+For an existing installation, a different host checksum or an offline
+guest, omit --host-only and transfer 584400-android-arm64.tar.gz to the
+no-proot guest with the experimental
 [DroidDeck Native tool](https://github.com/Droid-Deck/DroidDeck/pull/4182).
 Use the checksum printed by your build.
 
 ```sh
-droiddeck-native --apk-core --direct-pad 584400 /path/to/584400-android-arm64.tar.gz --sha256 CHECKSUM
+droiddeck-native --apk-core 584400 /path/to/584400-android-arm64.tar.gz --sha256 CHECKSUM
 ```
 
 Select DroidDeck Native in Steam's Compatibility settings. Steam launches
@@ -39,6 +44,9 @@ the Steam library path into Android and keeps saves in the account's
 `android/` subdirectory under `~/.local/share/droiddeck-native/584400/`.
 Returning to Proton leaves this state intact.
 
-The optional direct pad reads controller one through DroidDeck's input
-bridge. This bypasses Steam Input remapping for gameplay. Omit the flag to
-test Steam's virtual pad. See [hardware results](../../../catalog/validation.md).
+The verified host maps the first Steam Input controller's nine digital
+actions to a virtual SDL controller. The --direct-pad installer option
+bypasses Steam Input as a fallback. Unrecognized hosts use the guest's
+ordinary controller path. If the Android save is absent, an account-matched
+and checksum-verified Steam Remote Storage cache can seed it once. Progress
+stays local. See [hardware results](../../../catalog/validation.md).

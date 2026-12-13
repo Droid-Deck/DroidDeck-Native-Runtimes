@@ -1,4 +1,4 @@
-add_executable(RetroEngine ${RETRO_FILES})
+add_executable(RetroEngine ${RETRO_FILES} platforms/SteamPad.cpp)
 set_source_files_properties(RSDKv5/main.cpp PROPERTIES COMPILE_DEFINITIONS SDL_MAIN_HANDLED)
 set(RETRO_SUBSYSTEM SDL2)
 target_include_directories(RetroEngine PRIVATE

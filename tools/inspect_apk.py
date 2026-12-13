@@ -10,19 +10,33 @@ import tempfile
 import zipfile
 
 
-ANDROID = {"libc.so", "libdl.so", "libm.so", "liblog.so", "libandroid.so",
-           "libOpenSLES.so", "libjnigraphics.so", "libaaudio.so"}
+ANDROID_FRONTEND = {"libandroid.so", "libOpenSLES.so", "libjnigraphics.so",
+                    "libaaudio.so", "libEGL.so", "libGLESv1_CM.so",
+                    "libGLESv2.so", "libGLESv3.so", "libnativewindow.so"}
+JNI_SYMBOLS = {"JNI_OnLoad", "JNI_OnUnload"}
 
 
 def classify(output):
     deps = sorted(set(re.findall(r"\(NEEDED\).*?\[([^]]+)\]", output)))
-    flags = sorted(ANDROID.intersection(deps))
-    if re.search(r"\b(Java_\w+|JNI_OnLoad)\b", output):
-        flags.append("JNI")
-    if not re.search(r"Machine:\s+AArch64\b", output):
-        flags.append("wrong architecture")
-    return {"needed": deps, "blockers": flags,
-            "decision": "requires port" if flags else "manual review"}
+    symbols = sorted(set(re.findall(
+        r"\b(?:GLOBAL|WEAK)\s+DEFAULT\s+\d+\s+(\S+)", output)))
+    jni = sorted(s for s in symbols if s in JNI_SYMBOLS or s.startswith("Java_"))
+    entrypoints = sorted(s for s in symbols if s in {
+        "JNI_OnLoad", "JNI_OnUnload", "SDL_main", "main",
+        "ANativeActivity_onCreate", "android_main", "LinkGameLogicDLL",
+        "app_dummy"})
+    frontend = sorted(ANDROID_FRONTEND.intersection(deps))
+    arm64 = bool(re.search(r"Machine:\s+AArch64\b", output))
+    if not arm64:
+        decision = "wrong architecture"
+    elif frontend or jni:
+        decision = "Android frontend or framework dependency"
+    else:
+        decision = "Bionic standalone candidate"
+    return {"architecture": "AArch64" if arm64 else "other",
+            "needed": deps, "framework_dependencies": frontend,
+            "jni_exports": jni, "entrypoint_exports": entrypoints,
+            "decision": decision}
 
 
 def inspect(path, sha256):
@@ -44,6 +58,28 @@ def inspect(path, sha256):
                 results[info.filename] = classify(elf)
     if not results:
         raise ValueError("no ARM64 libraries")
+    # APK-private libraries can hide Android frontend dependencies transitively.
+    by_soname = {Path(name).name: value for name, value in results.items()}
+    for value in results.values():
+        pending = list(value["needed"])
+        seen = set()
+        frameworks = set(value["framework_dependencies"])
+        jni = set(value["jni_exports"])
+        while pending:
+            soname = pending.pop()
+            if soname in seen:
+                continue
+            seen.add(soname)
+            dependency = by_soname.get(soname)
+            if dependency:
+                frameworks.update(dependency["framework_dependencies"])
+                jni.update(dependency["jni_exports"])
+                pending.extend(dependency["needed"])
+        value["apk_dependency_closure"] = sorted(seen.intersection(by_soname))
+        value["framework_dependencies"] = sorted(frameworks)
+        value["dependency_jni_exports"] = sorted(jni.difference(value["jni_exports"]))
+        if value["architecture"] == "AArch64" and (frameworks or jni):
+            value["decision"] = "Android frontend or framework dependency"
     return results
 
 

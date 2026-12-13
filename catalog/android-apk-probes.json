@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "note": "Download locally, verify the whole APK SHA-256, then run tools/inspect_apk.py. No APK or extracted game code is committed.",
+  "probes": [
+    {
+      "game": "prototype",
+      "release": "protodroid-v0.15",
+      "url": "https://github.com/Nazatric/ProtoDroid/releases/download/protodroid-v0.15/prototype.apk",
+      "sha256": "ff0f3ec6b5f979ac5cc4ba47a8bd61150ca2b1aa300243b9d14a7257a197c8c2",
+      "steam_appid": "10150"
+    },
+    {
+      "game": "sonic-mania",
+      "release": "v0.8.6",
+      "url": "https://github.com/awkto/sonicmania-mobile/releases/download/v0.8.6/mania-mobile-0.8.6.apk",
+      "sha256": "a81ee23a201ad68938910ad99bbac5e221df0f3eb2b26c461cacdbe69b99e69d",
+      "steam_appid": "584400"
+    },
+    {
+      "game": "caesar-3",
+      "release": "v1.8.0",
+      "url": "https://github.com/bvschaik/julius/releases/download/v1.8.0/julius-1.8.0-android.apk",
+      "sha256": "f5a0226e458da9f75efa4f704c0e654ed3ea764c468079b90c39cdf5d4856adb",
+      "steam_appid": "517790"
+    },
+    {
+      "game": "mdk-sdl",
+      "release": "v2.0.0",
+      "url": "https://github.com/nautilusbits/mdk-sdl/releases/download/v2.0.0/mdk-android.apk",
+      "sha256": "99fc6dc2448efd2bd3df37470129523af99e7943e8238c6f78687e57a484d54c",
+      "steam_appid": "38450"
+    },
+    {
+      "game": "raptor",
+      "release": "v0.8.2",
+      "url": "https://github.com/skynettx/raptor/releases/download/v0.8.2/raptor-0.8.2-android.apk",
+      "sha256": "ee9965da56eb3a8e69c71bbebbc56a35ab1e087a6076b686eee76f913531114f",
+      "steam_appid": "358360"
+    },
+    {
+      "game": "wolfenstein-3d-ecwolf-ibm-pc-ms-dos",
+      "release": "1.4.2",
+      "url": "https://github.com/ECWolfEngine/ECWolf/releases/download/1.4.2/ecwolf-1.4.2_arm64-v8a.apk",
+      "sha256": "fef7f04fb035c0bc0b3ec91c7b8c1c376366660b02442a11a8c0e4377c6d66b0",
+      "steam_appid": "2270"
+    },
+    {
+      "game": "openttd",
+      "release": "1.9.1.77",
+      "url": "https://github.com/pelya/openttd-android/releases/download/1.9.1.77/OpenTTD-1.9.1.77.apk",
+      "sha256": "48ad5e2cba167941d99aa4ac1a1e0a3a4f05bffa92c3f2622e7b2485eab58a4f",
+      "steam_appid": "1536610"
+    }
+  ]
+}

@@ -12,7 +12,9 @@ lists build and distribution status separately.
 The usual Steam path runs Linux ARM64 executables in DroidDeck's guest.
 The [Android ARM64 pilot](recipes/584400/bionic) runs Sonic Mania's APK
 game library through Android's system linker under Steam. It needs a
-matching Android host and a separate local build.
+matching Android host and a separate local build. The [APK library review](catalog/android-apk-review.md)
+compares seven pinned Android releases. The [Raptor Android recipe](recipes/358360/bionic)
+reached its setup menu on the Thor. It still needs a retail gameplay test.
 
 The curated index covers 27 Steam IDs. Five source builds and three checksum-pinned
 upstream imports are available locally. See [device results](catalog/validation.md)

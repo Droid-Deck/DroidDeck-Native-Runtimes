@@ -71,6 +71,12 @@ index 56680c2..bf8727a 100644
 -    renderer = SDL_CreateRenderer(window, -1, SDL_RENDERER_ACCELERATED);
 +    renderer = SDL_CreateRenderer(window, -1, SDL_RENDERER_SOFTWARE);
 
+@@ -1141,3 +1141,5 @@
+ bool RenderDevice::ProcessEvents()
+ {
++    extern void DroidDeckSteamPad();
++    DroidDeckSteamPad();
+     SDL_Event sdlEvent;
 diff --git a/RSDKv5/RSDK/Scene/Object.cpp b/RSDKv5/RSDK/Scene/Object.cpp
 index 8c60871..1f796a1 100644
 --- a/RSDKv5/RSDK/Scene/Object.cpp
