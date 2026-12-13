@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "system-shock",
+  "name": "System Shock",
+  "steam": {
+    "appid": null,
+    "supported_builds": [],
+    "target": null
+  },
+  "status": "experimental",
+  "game_data": {
+    "source": "local",
+    "mounts": [],
+    "sha256": {}
+  },
+  "saves": {
+    "strategy": "isolated"
+  },
+  "integration": {
+    "input": "sdl2",
+    "overlay": "unverified",
+    "cloud": "unverified",
+    "steam_stop": "unverified"
+  },
+  "fallback": {
+    "type": "proton"
+  },
+  "runtime": {
+    "type": "android-apk",
+    "architecture": "arm64-v8a",
+    "host": "bionic-sdl2-cxx",
+    "host_version": "1",
+    "library": "libmain.so",
+    "entrypoint": "SDL_main"
+  },
+  "source": {
+    "type": "github-release",
+    "repo": "raposomiguel50/system-shock-android",
+    "tag": "v1.0.0",
+    "asset": "SystemShock-Android-v1.0.0-arm64-v8a.apk",
+    "sha256": "a6dcb7f76374dd7d4f7e39f0ecc08446f2956a33bda7655d699d5ba639b8526f"
+  },
+  "extract": [
+    {
+      "from": "lib/arm64-v8a/libSDL2_mixer.so",
+      "to": "lib/libSDL2_mixer.so",
+      "sha256": "3e3680c45c417b87600adc22001d6758fc3a835b5cf17ef450a4c36986fcacdc"
+    },
+    {
+      "from": "lib/arm64-v8a/libmain.so",
+      "to": "lib/libmain.so",
+      "sha256": "e19a36aabdcc591fdfba7b10b94ff4b9bdc7358e6ac445c1310d8a9ffc01162d"
+    }
+  ],
+  "verification": {
+    "thor": "Missing res/data files · SIGSEGV after resource error"
+  }
+}

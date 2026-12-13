@@ -1,0 +1,97 @@
+[
+  {
+    "id": "bionic-sdl2",
+    "version": "1",
+    "asset": "bionic-sdl2-v1.tar.gz",
+    "sha256": "67615c8daec4d067baf54ad8f4210652abe31d831f3852281c3fab3278700b87",
+    "engine": "sdl-host",
+    "libraries": [
+      "libX11.so",
+      "libX11.so.6",
+      "libXau.so.6",
+      "libXext.so",
+      "libXext.so.6",
+      "libXfixes.so",
+      "libXi.so",
+      "libXrandr.so",
+      "libXrender.so.1",
+      "libandroid-sysvshm.so",
+      "libiconv.so",
+      "libxcb.so.1",
+      "libSDL2.so"
+    ]
+  },
+  {
+    "id": "bionic-sdl2-cxx",
+    "version": "1",
+    "asset": "bionic-sdl2-cxx-v1.tar.gz",
+    "sha256": "6e81d579a49bdb421475bdea57d81add5e312047a47981001b90477b04367041",
+    "engine": "sdl-host",
+    "libraries": [
+      "libX11.so",
+      "libX11.so.6",
+      "libXau.so.6",
+      "libXext.so",
+      "libXext.so.6",
+      "libXfixes.so",
+      "libXi.so",
+      "libXrandr.so",
+      "libXrender.so.1",
+      "libandroid-sysvshm.so",
+      "libiconv.so",
+      "libxcb.so.1",
+      "libSDL2.so",
+      "libc++_shared.so"
+    ]
+  },
+  {
+    "id": "bionic-sdl2-passage",
+    "version": "1",
+    "asset": "bionic-sdl2-passage-v1.tar.gz",
+    "sha256": "13bac9a9f92904bc6af03d92bbce68af63ecf154e67183c86a70a049461a5441",
+    "engine": "sdl-host",
+    "libraries": [
+      "libX11.so",
+      "libX11.so.6",
+      "libXau.so.6",
+      "libXext.so",
+      "libXext.so.6",
+      "libXfixes.so",
+      "libXi.so",
+      "libXrandr.so",
+      "libXrender.so.1",
+      "libandroid-sysvshm.so",
+      "libiconv.so",
+      "libxcb.so.1",
+      "libSDL2.so",
+      "libc++_shared.so"
+    ]
+  },
+  {
+    "id": "bionic-rsdk",
+    "version": "1",
+    "asset": "584400-host.tar.gz",
+    "sha256": "83cc6cc4797283f80d440c22ad54421c8024a95f376160aa6c491a1e51bf629f",
+    "engine": "mania-host",
+    "libraries": [
+      "libSDL2-2.0.so",
+      "libX11.so",
+      "libX11.so.6",
+      "libXau.so.6",
+      "libXext.so",
+      "libXext.so.6",
+      "libXfixes.so",
+      "libXi.so",
+      "libXrandr.so",
+      "libXrender.so.1",
+      "libandroid-sysvshm.so",
+      "libfakeinput.so",
+      "libiconv.so",
+      "libnotag.so",
+      "libogg.so.0",
+      "libtheoradec.so.1",
+      "libxcb.so.1"
+    ],
+    "actions_engine_sha256": "6e66134a359e5b62b6cd7bb39364d009140fcc0cc4c765d3ab87698e63e6e7e4"
+  }
+]

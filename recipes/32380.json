@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "openjkdf2",
+  "name": "Star Wars Jedi Knight: Dark Forces II",
+  "steam": {
+    "appid": "32380",
+    "supported_builds": [],
+    "target": null
+  },
+  "status": "experimental",
+  "game_data": {
+    "source": "steam-install",
+    "mounts": [],
+    "sha256": {}
+  },
+  "saves": {
+    "strategy": "isolated"
+  },
+  "integration": {
+    "input": "sdl2",
+    "overlay": "unverified",
+    "cloud": "unverified",
+    "steam_stop": "unverified"
+  },
+  "fallback": {
+    "type": "proton"
+  },
+  "runtime": {
+    "type": "android-apk",
+    "architecture": "arm64-v8a",
+    "host": "bionic-sdl2",
+    "host_version": "1",
+    "library": "libmain.so",
+    "entrypoint": "SDL_main"
+  },
+  "source": {
+    "type": "github-release",
+    "repo": "shinyquagsire23/OpenJKDF2",
+    "tag": "v0.9.9",
+    "asset": "android-OpenJKDF2-arm64-v8a.apk",
+    "sha256": "103c7138a648e1f50d3d87d3221101bc3871d02157ef22933fbf134573a73527"
+  },
+  "extract": [
+    {
+      "from": "lib/arm64-v8a/libSDL2_mixer.so",
+      "to": "lib/libSDL2_mixer.so",
+      "sha256": "72ca8c397aa67252ebaad3fb4bac469286c6e196a48e4233e8fe482459a3265a"
+    },
+    {
+      "from": "lib/arm64-v8a/libmain.so",
+      "to": "lib/libmain.so",
+      "sha256": "667d7c23ba421edab16c10cc8596d4f14758d452d3010383c05659d58b7253d5"
+    },
+    {
+      "from": "lib/arm64-v8a/libopenal.so",
+      "to": "lib/libopenal.so",
+      "sha256": "92ae9c55dba2cf04b2b8e0016787ed6d600d02dc520c529ea6bdaee64ce68305"
+    }
+  ],
+  "verification": {
+    "thor": "Window recreation logged · exit 255"
+  }
+}

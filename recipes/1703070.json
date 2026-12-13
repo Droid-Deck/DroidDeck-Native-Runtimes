@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "airborn-ranger",
+  "name": "Airborne Ranger",
+  "steam": {
+    "appid": "1703070",
+    "supported_builds": [],
+    "target": null
+  },
+  "status": "experimental",
+  "game_data": {
+    "source": "steam-install",
+    "mounts": [],
+    "sha256": {}
+  },
+  "saves": {
+    "strategy": "isolated"
+  },
+  "integration": {
+    "input": "sdl2",
+    "overlay": "unverified",
+    "cloud": "unverified",
+    "steam_stop": "unverified"
+  },
+  "fallback": {
+    "type": "proton"
+  },
+  "runtime": {
+    "type": "android-apk",
+    "architecture": "arm64-v8a",
+    "host": "bionic-sdl2",
+    "host_version": "1",
+    "library": "libmain.so",
+    "entrypoint": "SDL_main"
+  },
+  "source": {
+    "type": "github-release",
+    "repo": "xor2003/airborn-ranger",
+    "tag": "v0.3",
+    "asset": "app-debug.apk",
+    "sha256": "d19de05e7afcccfa2128451007ece884860226bb60f1cbd36f3935612ea0419d"
+  },
+  "extract": [
+    {
+      "from": "lib/arm64-v8a/libmain.so",
+      "to": "lib/libmain.so",
+      "sha256": "55ede92de18030fd336f79a04dcae078af38da1fd4e08a9c3c171f6cc02865f6"
+    }
+  ],
+  "verification": {
+    "thor": "Rendered list · 320×200, text unclear"
+  }
+}

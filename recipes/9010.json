@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "db:return-to-castle-wolfenstein-3drtcw-pc-windows",
+  "name": "Return to Castle Wolfenstein (3DRTCW)",
+  "steam": {
+    "appid": "9010",
+    "supported_builds": [],
+    "target": null
+  },
+  "status": "experimental",
+  "game_data": {
+    "source": "steam-install",
+    "mounts": [],
+    "sha256": {}
+  },
+  "saves": {
+    "strategy": "isolated"
+  },
+  "integration": {
+    "input": "sdl2",
+    "overlay": "unverified",
+    "cloud": "unverified",
+    "steam_stop": "unverified"
+  },
+  "fallback": {
+    "type": "proton"
+  },
+  "runtime": {
+    "type": "android-apk",
+    "architecture": "arm64-v8a",
+    "host": "bionic-sdl2",
+    "host_version": "1",
+    "library": "libmain.so",
+    "entrypoint": "SDL_main"
+  },
+  "source": {
+    "type": "github-release",
+    "repo": "Noneawe/3DsbsRTCW",
+    "tag": "v0.1",
+    "asset": "3DRTCW-0.1.apk",
+    "sha256": "a2992234bd2f8f2b938bd0c6ab68193c3c8166263c4a1cfd3426b6f9af9ffaa0"
+  },
+  "extract": [
+    {
+      "from": "lib/arm64-v8a/libGL.so",
+      "to": "lib/libGL.so",
+      "sha256": "6b94c6c89767f55b062c0e28b246f412439a58ecd2835e231a4281339903b61c"
+    },
+    {
+      "from": "lib/arm64-v8a/libmain.so",
+      "to": "lib/libmain.so",
+      "sha256": "baff997fb64afa76ee9c261fc0f44023d6f5515d7ddabcb224fe1ce62940ef37"
+    }
+  ],
+  "verification": {
+    "thor": "iortcw file search · exit 3"
+  }
+}

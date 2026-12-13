@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "yuno",
+  "name": "YU-NO: A Girl Who Chants Love at the Bound of this World",
+  "steam": {
+    "appid": null,
+    "supported_builds": [],
+    "target": null
+  },
+  "status": "experimental",
+  "game_data": {
+    "source": "local",
+    "mounts": [],
+    "sha256": {}
+  },
+  "saves": {
+    "strategy": "isolated"
+  },
+  "integration": {
+    "input": "sdl2",
+    "overlay": "unverified",
+    "cloud": "unverified",
+    "steam_stop": "unverified"
+  },
+  "fallback": {
+    "type": "proton"
+  },
+  "runtime": {
+    "type": "android-apk",
+    "architecture": "arm64-v8a",
+    "host": "bionic-sdl2",
+    "host_version": "1",
+    "library": "libmain.so",
+    "entrypoint": "SDL_main"
+  },
+  "source": {
+    "type": "github-release",
+    "repo": "fiksr/yuno-android",
+    "tag": "v1.0.2",
+    "asset": "YuNo.apk",
+    "sha256": "0e126ab0733596bfebe9a68c39eff4b0d94c888673c1fec7ec37e3dc457b804d"
+  },
+  "extract": [
+    {
+      "from": "lib/arm64-v8a/libSDL2_image.so",
+      "to": "lib/libSDL2_image.so",
+      "sha256": "2b12e8aeffc7c392007ece1b4a96ca38c98c0d03f0bc8cc96c796a863211cdd4"
+    },
+    {
+      "from": "lib/arm64-v8a/libSDL2_mixer.so",
+      "to": "lib/libSDL2_mixer.so",
+      "sha256": "c7d9d0d294b8585c8bf1ef78cd1c9543c665727a22d744ef2a09b1400d6655df"
+    },
+    {
+      "from": "lib/arm64-v8a/libSDL2_ttf.so",
+      "to": "lib/libSDL2_ttf.so",
+      "sha256": "8ff5967754a2a8f9d22911f554173676d72372b33d110096f485e681f4786354"
+    },
+    {
+      "from": "lib/arm64-v8a/libmain.so",
+      "to": "lib/libmain.so",
+      "sha256": "6570e15f1cf009b50085a4c1c9ee726b372fa2bdcf777e9dc8582f341d3377a4"
+    }
+  ],
+  "verification": {
+    "thor": "Missing AI5WIN.INI"
+  }
+}

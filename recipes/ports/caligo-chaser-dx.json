@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "caligo-chaser-dx",
+  "name": "Caligo Chaser",
+  "steam": {
+    "appid": null,
+    "supported_builds": [],
+    "target": null
+  },
+  "status": "experimental",
+  "game_data": {
+    "source": "local",
+    "mounts": [],
+    "sha256": {}
+  },
+  "saves": {
+    "strategy": "isolated"
+  },
+  "integration": {
+    "input": "sdl2",
+    "overlay": "unverified",
+    "cloud": "unverified",
+    "steam_stop": "unverified"
+  },
+  "fallback": {
+    "type": "proton"
+  },
+  "runtime": {
+    "type": "android-apk",
+    "architecture": "arm64-v8a",
+    "host": "bionic-sdl2",
+    "host_version": "1",
+    "library": "libmain.so",
+    "entrypoint": "SDL_main"
+  },
+  "source": {
+    "type": "github-release",
+    "repo": "rubble-za/Caligo-Chaser-DX",
+    "tag": "v0.6.5",
+    "asset": "CaligoChaserDX-v0.6.5-android-arm64.apk",
+    "sha256": "1f8ef01f51e3c6bf7f752885d3374ded978626167fac9ad0ec5919608febb9be"
+  },
+  "extract": [
+    {
+      "from": "lib/arm64-v8a/libc++_shared.so",
+      "to": "lib/libc++_shared.so",
+      "sha256": "83269b3124a287fac36b17c9fb64beb398c83dad6677b19ce63cf80d09966fd7"
+    },
+    {
+      "from": "lib/arm64-v8a/libmain.so",
+      "to": "lib/libmain.so",
+      "sha256": "127c56372ea7676e5bc86ce9f1b2def1d4d75260299d3cc476051ad98ad647be"
+    }
+  ],
+  "verification": {
+    "thor": "State directory initialized · exit 1"
+  }
+}

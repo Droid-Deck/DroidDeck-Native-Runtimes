@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "crispy-doom",
+  "name": "DOOM",
+  "steam": {
+    "appid": "2280",
+    "supported_builds": [],
+    "target": null
+  },
+  "status": "experimental",
+  "game_data": {
+    "source": "steam-install",
+    "mounts": [],
+    "sha256": {}
+  },
+  "saves": {
+    "strategy": "isolated"
+  },
+  "integration": {
+    "input": "sdl2",
+    "overlay": "unverified",
+    "cloud": "unverified",
+    "steam_stop": "unverified"
+  },
+  "fallback": {
+    "type": "proton"
+  },
+  "runtime": {
+    "type": "android-apk",
+    "architecture": "arm64-v8a",
+    "host": "bionic-sdl2",
+    "host_version": "1",
+    "library": "libcrispy.so",
+    "entrypoint": "SDL_main"
+  },
+  "source": {
+    "type": "github-release",
+    "repo": "CanavarIT/CrispyDoom-Android-port",
+    "tag": "V1.0",
+    "asset": "crispydoom.apk",
+    "sha256": "8280d59b7b53be7a385e421c5c6c0657cc2395d46ccfd237d5b43ea9147fe07d"
+  },
+  "extract": [
+    {
+      "from": "lib/arm64-v8a/libSDL2_mixer.so",
+      "to": "lib/libSDL2_mixer.so",
+      "sha256": "337cf110fbc443439caae713ba211a0655026c50c31a2c827a5faf8dea45f658"
+    },
+    {
+      "from": "lib/arm64-v8a/libcrispy.so",
+      "to": "lib/libcrispy.so",
+      "sha256": "57d5b62a3ad2475fbe1e4b2402f8bb16fa0dde3e680180e43f0c7a18ce942815"
+    }
+  ],
+  "verification": {
+    "thor": "No window at 2.4 s · terminated"
+  }
+}

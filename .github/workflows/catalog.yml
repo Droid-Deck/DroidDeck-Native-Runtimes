@@ -13,11 +13,15 @@ jobs:
       - run: |
           python3 tools/catalog.py --output "$RUNNER_TEMP/index.json"
           diff -u catalog/index.json "$RUNNER_TEMP/index.json"
+          python3 tools/runtime.py --output "$RUNNER_TEMP/runtime.json"
+          diff -u catalog/runtime.json "$RUNNER_TEMP/runtime.json"
           for recipe in recipes/*/build.sh; do bash -n "$recipe"; done
       - uses: actions/upload-artifact@v4
         with:
           name: steam-native-index
-          path: catalog/index.json
+          path: |
+            catalog/index.json
+            catalog/runtime.json
           if-no-files-found: error
   arm64:
     strategy:

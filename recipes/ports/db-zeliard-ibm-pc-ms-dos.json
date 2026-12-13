@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "db:zeliard-ibm-pc-ms-dos",
+  "name": "Zeliard",
+  "steam": {
+    "appid": null,
+    "supported_builds": [],
+    "target": null
+  },
+  "status": "experimental",
+  "game_data": {
+    "source": "local",
+    "mounts": [],
+    "sha256": {}
+  },
+  "saves": {
+    "strategy": "isolated"
+  },
+  "integration": {
+    "input": "sdl2",
+    "overlay": "unverified",
+    "cloud": "unverified",
+    "steam_stop": "unverified"
+  },
+  "fallback": {
+    "type": "proton"
+  },
+  "runtime": {
+    "type": "android-apk",
+    "architecture": "arm64-v8a",
+    "host": "bionic-sdl2",
+    "host_version": "1",
+    "library": "libmain.so",
+    "entrypoint": "SDL_main"
+  },
+  "source": {
+    "type": "github-release",
+    "repo": "awkto/zeliard-decomp",
+    "tag": "v0.18.0",
+    "asset": "zeliard-port-0.18.0-android-debug.apk",
+    "sha256": "fd41f4edf42fb66612c85f464d7c2462730b1d4cff1064e1223103b579dac050"
+  },
+  "extract": [
+    {
+      "from": "lib/arm64-v8a/libmain.so",
+      "to": "lib/libmain.so",
+      "sha256": "33abc68dea01f599d6321badbf9196c468d3810159f242bc0e3d8de79e44c877"
+    }
+  ],
+  "verification": {
+    "thor": "Missing ZELRES archives"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "proto-re",
+  "name": "Prototype",
+  "steam": {
+    "appid": "10150",
+    "supported_builds": [
+      "19788432"
+    ],
+    "target": "prototypef.exe"
+  },
+  "status": "enabled",
+  "game_data": {
+    "source": "steam-install",
+    "mounts": [
+      "prototypeenginef.dll",
+      "proto_uv.dat",
+      "art",
+      "audio",
+      "scripts",
+      "*.rcf",
+      "*.p3d"
+    ],
+    "sha256": {
+      "prototypeenginef.dll": "d331be205bdde99897952ee88261ab7e63c5c65e36a4660e2a367886a3537071"
+    }
+  },
+  "saves": {
+    "strategy": "isolated"
+  },
+  "integration": {
+    "input": "sdl2",
+    "overlay": "unverified",
+    "cloud": "unverified",
+    "steam_stop": "unverified"
+  },
+  "fallback": {
+    "type": "proton"
+  },
+  "local": {
+    "engine": "proto-native",
+    "direct_vulkan": true,
+    "defaults": {
+      "render_height": 540,
+      "texture_skip_mips": 1,
+      "texture_skip_min_size": 256,
+      "shadow_map_resolution": 512,
+      "fps_limit": 30,
+      "dxvk_config": "dxvk.numCompilerThreads = 1, d3d9.maxFrameLatency = 1"
+    },
+    "libraries": [
+      "libdxvk_d3d9.so.0",
+      "libFAudio.so.0",
+      "libstb.so.0"
+    ],
+    "type": "local-build"
+  }
+}

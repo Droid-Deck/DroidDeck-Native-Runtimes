@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "zeusdroid",
+  "name": "Zeus: Master of Olympus",
+  "steam": {
+    "appid": "566050",
+    "supported_builds": [],
+    "target": null
+  },
+  "status": "experimental",
+  "game_data": {
+    "source": "steam-install",
+    "mounts": [],
+    "sha256": {}
+  },
+  "saves": {
+    "strategy": "isolated"
+  },
+  "integration": {
+    "input": "sdl2",
+    "overlay": "unverified",
+    "cloud": "unverified",
+    "steam_stop": "unverified"
+  },
+  "fallback": {
+    "type": "proton"
+  },
+  "runtime": {
+    "type": "android-apk",
+    "architecture": "arm64-v8a",
+    "host": "bionic-sdl2-cxx",
+    "host_version": "1",
+    "library": "libmain.so",
+    "entrypoint": "SDL_main"
+  },
+  "source": {
+    "type": "github-release",
+    "repo": "mosestyle/ZeusDroid",
+    "tag": "v0.1.30",
+    "asset": "ZeusDroid-0.1.30.apk",
+    "sha256": "66afc8d63454b5a76379c2b04c846612748ed99d39fbc76b06473e8d4d9eddf5"
+  },
+  "extract": [
+    {
+      "from": "lib/arm64-v8a/libSDL2_image.so",
+      "to": "lib/libSDL2_image.so",
+      "sha256": "2435dd44116ab82db749444c867df9c3c67117d8227d60f43f041e267dedbd58"
+    },
+    {
+      "from": "lib/arm64-v8a/libSDL2_mixer.so",
+      "to": "lib/libSDL2_mixer.so",
+      "sha256": "13a40a785d5091687f2a3f61acd7311f050b6da6e52b080760ce399e6fc0a966"
+    },
+    {
+      "from": "lib/arm64-v8a/libSDL2_ttf.so",
+      "to": "lib/libSDL2_ttf.so",
+      "sha256": "705b689c340396ed1588b01456fad04d76eeb31f0370e588bc6b84c4f5bc49dd"
+    },
+    {
+      "from": "lib/arm64-v8a/libmain.so",
+      "to": "lib/libmain.so",
+      "sha256": "7f62f0b64826aa87bdb4b07a021f25aed496e73e21489ad4f2b9b99047668ad6"
+    }
+  ],
+  "verification": {
+    "thor": "NDK 30 resolves C++ load · no window, exit 1"
+  }
+}

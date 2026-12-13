@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "voyager-sp",
+  "name": "Star Trek: Voyager - Elite Force",
+  "steam": {
+    "appid": null,
+    "supported_builds": [],
+    "target": null
+  },
+  "status": "experimental",
+  "game_data": {
+    "source": "local",
+    "mounts": [],
+    "sha256": {}
+  },
+  "saves": {
+    "strategy": "isolated"
+  },
+  "integration": {
+    "input": "sdl2",
+    "overlay": "unverified",
+    "cloud": "unverified",
+    "steam_stop": "unverified"
+  },
+  "fallback": {
+    "type": "proton"
+  },
+  "runtime": {
+    "type": "android-apk",
+    "architecture": "arm64-v8a",
+    "host": "bionic-sdl2",
+    "host_version": "1",
+    "library": "libmain.so",
+    "entrypoint": "SDL_main"
+  },
+  "source": {
+    "type": "github-release",
+    "repo": "imjustadudegamer/VoyagerSP-Android",
+    "tag": "v1.3.0",
+    "asset": "VoyagerSP-Android-1.3.0.apk",
+    "sha256": "c78c562c6a0d8d04e5319fc88444814b9c9a37e09afe55d06926becc8545c346"
+  },
+  "extract": [
+    {
+      "from": "lib/arm64-v8a/libc++_shared.so",
+      "to": "lib/libc++_shared.so",
+      "sha256": "92ee8da641b969254cc8723f64aa115d36c8ffa87115e38bc9cb89e3eefee839"
+    },
+    {
+      "from": "lib/arm64-v8a/libmain.so",
+      "to": "lib/libmain.so",
+      "sha256": "0a23e4972077aeef81f20e06be12eba104a16e1c2ff37738e6da4160c4d90402"
+    }
+  ],
+  "verification": {
+    "thor": "No window · exit 3"
+  }
+}

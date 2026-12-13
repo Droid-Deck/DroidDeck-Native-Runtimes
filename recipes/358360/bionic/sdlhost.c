@@ -48,7 +48,14 @@ int SDL_AndroidGetExternalStorageState(void)
 
 int main(int argc, char **argv)
 {
-    void *lib = dlopen(GAME_LIBRARY, RTLD_NOW);
+#ifdef SHARED_HOST
+    const char *name = getenv("DD_GAME_LIBRARY");
+    if (!name || strncmp(name, "lib", 3) || strchr(name, '/') || !strstr(name, ".so"))
+        return 2;
+#else
+    const char *name = GAME_LIBRARY;
+#endif
+    void *lib = dlopen(name, RTLD_NOW);
     if (!lib) {
         fprintf(stderr, "%s\n", dlerror());
         return 1;

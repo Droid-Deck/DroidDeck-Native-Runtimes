@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "vakantieracer",
+  "name": "Vakantie racer",
+  "steam": {
+    "appid": null,
+    "supported_builds": [],
+    "target": null
+  },
+  "status": "experimental",
+  "game_data": {
+    "source": "local",
+    "mounts": [],
+    "sha256": {}
+  },
+  "saves": {
+    "strategy": "isolated"
+  },
+  "integration": {
+    "input": "sdl2",
+    "overlay": "unverified",
+    "cloud": "unverified",
+    "steam_stop": "unverified"
+  },
+  "fallback": {
+    "type": "proton"
+  },
+  "runtime": {
+    "type": "android-apk",
+    "architecture": "arm64-v8a",
+    "host": "bionic-sdl2",
+    "host_version": "1",
+    "library": "libmain.so",
+    "entrypoint": "SDL_main"
+  },
+  "source": {
+    "type": "github-release",
+    "repo": "larsvanbuuren/vakantieracer-android",
+    "tag": "v0.1.5",
+    "asset": "vakantieracer-android-v0.1.5.apk",
+    "sha256": "d6e8dce001ce54ebe65bf474198b8fde9f4398f0c20aa0cbb56fba4c06c9b251"
+  },
+  "extract": [
+    {
+      "from": "lib/arm64-v8a/libmain.so",
+      "to": "lib/libmain.so",
+      "sha256": "7ff2bf22bcdaa8311cd421545d426bb1b19f3580ebcbaa7f5b77153faac255f7"
+    }
+  ],
+  "verification": {
+    "thor": "Missing rcs.IMG and rcs.ind"
+  }
+}

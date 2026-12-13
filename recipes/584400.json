@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "sonic-mania",
+  "name": "Sonic Mania",
+  "steam": {
+    "appid": "584400",
+    "supported_builds": [
+      "3617885"
+    ],
+    "target": "SonicMania.exe"
+  },
+  "status": "enabled",
+  "game_data": {
+    "source": "steam-install",
+    "mounts": [
+      "Data.rsdk"
+    ],
+    "sha256": {
+      "Data.rsdk": "6375e8fa2b053e21b3b288c1532ac8384e9b9b87ae2583efaa741b355916ce65"
+    }
+  },
+  "saves": {
+    "strategy": "mania-cache-seed"
+  },
+  "integration": {
+    "input": "mania-actions",
+    "overlay": "unverified",
+    "cloud": "unverified",
+    "steam_stop": "verified"
+  },
+  "fallback": {
+    "type": "proton"
+  },
+  "local": {
+    "engine": "sonic-mania-native",
+    "libraries": [
+      "libogg.so.0",
+      "libtheora.so.1",
+      "libtheoradec.so.2",
+      "libtheoraenc.so.2"
+    ],
+    "type": "linux-arm64"
+  },
+  "runtime": {
+    "type": "android-apk",
+    "architecture": "arm64-v8a",
+    "host": "bionic-rsdk",
+    "host_version": "1",
+    "library": "libGame.so",
+    "entrypoint": "LinkGameLogicDLL"
+  },
+  "source": {
+    "type": "github-release",
+    "repo": "awkto/sonicmania-mobile",
+    "tag": "v0.8.6",
+    "asset": "mania-mobile-0.8.6.apk",
+    "sha256": "a81ee23a201ad68938910ad99bbac5e221df0f3eb2b26c461cacdbe69b99e69d"
+  },
+  "extract": [
+    {
+      "from": "lib/arm64-v8a/libGame.so",
+      "to": "lib/libGame.so",
+      "sha256": "1013ee965658d032e743bb552216f152029a9d7b2e62a898c91dfb26319405fb"
+    }
+  ],
+  "verification": {
+    "thor": "Steam gameplay · see validation.md"
+  }
+}

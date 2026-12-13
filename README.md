@@ -6,6 +6,13 @@ original Steam games to pinned upstream projects from the Recomps tab. A
 catalog match alone does not imply compatibility. The [index](catalog/index.json)
 lists build and distribution status separately.
 
+## Steam recipes
+
+[Runtime catalogue](catalog/runtime.json) contains every Android listing and
+port, including unverified and unavailable releases. The guest can list and
+inspect them without activating a game. [Recipe format and deployment](hosts/README.md)
+cover how a reviewed game graduates from local testing to Steam.
+
 ## Full Android catalog review
 
 [Browse Android results](catalog/android.md) · [Download the offline filter](https://raw.githubusercontent.com/Droid-Deck/DroidDeck-Native-Runtimes/main/catalog/android.html) · [Linux inventory](catalog/coverage.md)

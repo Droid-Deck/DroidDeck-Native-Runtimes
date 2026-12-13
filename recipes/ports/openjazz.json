@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "openjazz",
+  "name": "Jazz Jackrabbit",
+  "steam": {
+    "appid": null,
+    "supported_builds": [],
+    "target": null
+  },
+  "status": "experimental",
+  "game_data": {
+    "source": "local",
+    "mounts": [],
+    "sha256": {}
+  },
+  "saves": {
+    "strategy": "isolated"
+  },
+  "integration": {
+    "input": "sdl2",
+    "overlay": "unverified",
+    "cloud": "unverified",
+    "steam_stop": "unverified"
+  },
+  "fallback": {
+    "type": "proton"
+  },
+  "runtime": {
+    "type": "android-archive",
+    "architecture": "arm64-v8a",
+    "host": "bionic-sdl2",
+    "host_version": "1",
+    "library": "libOpenJazz.so",
+    "entrypoint": "SDL_main"
+  },
+  "source": {
+    "type": "github-release",
+    "repo": "AlisterT/openjazz",
+    "tag": "20260301",
+    "asset": "openjazz-android-debug.zip",
+    "sha256": "c556368a682429b3e378bc52703e43a56067b1138faaa67734df3b3c4b626ec8",
+    "member": "OJ-20260301-debug.apk",
+    "member_sha256": "a02ea860357fe3f361cc298a76a71f056be4a83ba990b038cbe8c86712b7ad8e"
+  },
+  "extract": [
+    {
+      "from": "lib/arm64-v8a/libOpenJazz.so",
+      "to": "lib/libOpenJazz.so",
+      "sha256": "bc76e66c80554dd2f0b528af06d788d4ee219bf05530537e106322929fd29fc7"
+    }
+  ],
+  "verification": {
+    "thor": "Empty openjazz.log · exit 255"
+  }
+}

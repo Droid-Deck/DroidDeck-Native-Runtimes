@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "raptor",
+  "name": "Raptor: Call of the Shadows",
+  "steam": {
+    "appid": "358360",
+    "supported_builds": [],
+    "target": null
+  },
+  "status": "experimental",
+  "game_data": {
+    "source": "steam-install",
+    "mounts": [],
+    "sha256": {}
+  },
+  "saves": {
+    "strategy": "isolated"
+  },
+  "integration": {
+    "input": "sdl2",
+    "overlay": "unverified",
+    "cloud": "unverified",
+    "steam_stop": "unverified"
+  },
+  "fallback": {
+    "type": "proton"
+  },
+  "runtime": {
+    "type": "android-apk",
+    "architecture": "arm64-v8a",
+    "host": "bionic-sdl2",
+    "host_version": "1",
+    "library": "libraptor.so",
+    "entrypoint": "SDL_main"
+  },
+  "source": {
+    "type": "github-release",
+    "repo": "skynettx/raptor",
+    "tag": "v0.8.2",
+    "asset": "raptor-0.8.2-android.apk",
+    "sha256": "ee9965da56eb3a8e69c71bbebbc56a35ab1e087a6076b686eee76f913531114f"
+  },
+  "extract": [
+    {
+      "from": "lib/arm64-v8a/libraptor.so",
+      "to": "lib/libraptor.so",
+      "sha256": "1cbe25e00206ff383a30f0d03509acd0b5eaf13d3ac0fe50598e6e0be40c082f"
+    }
+  ],
+  "verification": {
+    "thor": "Setup menu · 1280×720"
+  }
+}

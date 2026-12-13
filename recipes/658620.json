@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "openbgi-subahibi",
+  "name": "Wonderful Everyday/Subarashiki Hibi",
+  "steam": {
+    "appid": "658620",
+    "supported_builds": [],
+    "target": null
+  },
+  "status": "experimental",
+  "game_data": {
+    "source": "steam-install",
+    "mounts": [],
+    "sha256": {}
+  },
+  "saves": {
+    "strategy": "isolated"
+  },
+  "integration": {
+    "input": "sdl2",
+    "overlay": "unverified",
+    "cloud": "unverified",
+    "steam_stop": "unverified"
+  },
+  "fallback": {
+    "type": "proton"
+  },
+  "runtime": {
+    "type": "android-apk",
+    "architecture": "arm64-v8a",
+    "host": "bionic-sdl2",
+    "host_version": "1",
+    "library": "libmain.so",
+    "entrypoint": "SDL_main"
+  },
+  "source": {
+    "type": "github-release",
+    "repo": "nurwed/openbgi-subahibi-android",
+    "tag": "v1.0.0",
+    "asset": "SubaHibi.apk",
+    "sha256": "44d38a8917f0eeb0dc21be0be3bcc4f17851fdb7e65291a364edf490ee085ce6"
+  },
+  "extract": [
+    {
+      "from": "lib/arm64-v8a/libmain.so",
+      "to": "lib/libmain.so",
+      "sha256": "907a9810a9974476b27f6ea4199a6ded9bc3ce4ec4fc8006646a4910ed6cf6bb"
+    }
+  ],
+  "verification": {
+    "thor": "Missing system.arc or ipl._bp"
+  }
+}

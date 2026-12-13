@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "neutron1",
+  "name": "Jimmy Neutron: Boy Genius",
+  "steam": {
+    "appid": null,
+    "supported_builds": [],
+    "target": null
+  },
+  "status": "experimental",
+  "game_data": {
+    "source": "local",
+    "mounts": [],
+    "sha256": {}
+  },
+  "saves": {
+    "strategy": "isolated"
+  },
+  "integration": {
+    "input": "sdl2",
+    "overlay": "unverified",
+    "cloud": "unverified",
+    "steam_stop": "unverified"
+  },
+  "fallback": {
+    "type": "proton"
+  },
+  "runtime": {
+    "type": "android-apk",
+    "architecture": "arm64-v8a",
+    "host": "bionic-sdl2",
+    "host_version": "1",
+    "library": "libmain.so",
+    "entrypoint": "SDL_main"
+  },
+  "source": {
+    "type": "github-release",
+    "repo": "sirbilliams/neutron1-Android",
+    "tag": "v1.0.0",
+    "asset": "Jimmy-Neutron-Boy-Genius.apk",
+    "sha256": "a359cf68db74f7b95dc5052dc2ad6a2996b15516c16a273fe3c72db58f93df9d"
+  },
+  "extract": [
+    {
+      "from": "lib/arm64-v8a/libmain.so",
+      "to": "lib/libmain.so",
+      "sha256": "1381e5a3bc653b8575528b4a3aaafde2f5d3e8c24a2a7cd959c48e768c2c6d23"
+    }
+  ],
+  "verification": {
+    "thor": "Missing omt/level1.omt"
+  }
+}

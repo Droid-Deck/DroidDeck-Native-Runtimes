@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "db:tristan-tristan-native-port-ibm-pc-ms-dos",
+  "name": "Tristan",
+  "steam": {
+    "appid": null,
+    "supported_builds": [],
+    "target": null
+  },
+  "status": "experimental",
+  "game_data": {
+    "source": "local",
+    "mounts": [],
+    "sha256": {}
+  },
+  "saves": {
+    "strategy": "isolated"
+  },
+  "integration": {
+    "input": "sdl2",
+    "overlay": "unverified",
+    "cloud": "unverified",
+    "steam_stop": "unverified"
+  },
+  "fallback": {
+    "type": "proton"
+  },
+  "runtime": {
+    "type": "android-apk",
+    "architecture": "arm64-v8a",
+    "host": "bionic-sdl2",
+    "host_version": "1",
+    "library": "libmain.so",
+    "entrypoint": "SDL_main"
+  },
+  "source": {
+    "type": "github-release",
+    "repo": "ewing002/tristan-port",
+    "tag": "v1.0",
+    "asset": "Tristan.apk",
+    "sha256": "6b19018272ec9ea4f5e24293ac77fd6efd102bd81de4acba19106b1037e459ea"
+  },
+  "extract": [
+    {
+      "from": "lib/arm64-v8a/libmain.so",
+      "to": "lib/libmain.so",
+      "sha256": "94a5e8410a932b2c15335efed5d4396f87d5c8fa5c675f807d63c146fa260ee7"
+    }
+  ],
+  "verification": {
+    "thor": "No audio device · dummy audio reached TRISTAN path"
+  }
+}

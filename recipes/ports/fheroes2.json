@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "fheroes2",
+  "name": "Heroes of Might and Magic II",
+  "steam": {
+    "appid": null,
+    "supported_builds": [],
+    "target": null
+  },
+  "status": "experimental",
+  "game_data": {
+    "source": "local",
+    "mounts": [],
+    "sha256": {}
+  },
+  "saves": {
+    "strategy": "isolated"
+  },
+  "integration": {
+    "input": "sdl2",
+    "overlay": "unverified",
+    "cloud": "unverified",
+    "steam_stop": "unverified"
+  },
+  "fallback": {
+    "type": "proton"
+  },
+  "runtime": {
+    "type": "android-archive",
+    "architecture": "arm64-v8a",
+    "host": "bionic-sdl2",
+    "host_version": "1",
+    "library": "libmain.so",
+    "entrypoint": "SDL_main"
+  },
+  "source": {
+    "type": "github-release",
+    "repo": "ihhub/fheroes2",
+    "tag": "1.1.18",
+    "asset": "fheroes2_android.zip",
+    "sha256": "b76acc2c70acdaec6c66ad481c63c9e12c214c7707bd9b9d73c59b275f71dc63",
+    "member": "fheroes2.apk",
+    "member_sha256": "a57130e5ba2dd9646c3a8d605f1a2d4230254092dbfebc0673a33900ee5d9203"
+  },
+  "extract": [
+    {
+      "from": "lib/arm64-v8a/libSDL2_mixer.so",
+      "to": "lib/libSDL2_mixer.so",
+      "sha256": "862b83c4e3accb938bd3c9ba6e78f519ee6b666a3e35ff2cbaef8f0335b631a0"
+    },
+    {
+      "from": "lib/arm64-v8a/libc++_shared.so",
+      "to": "lib/libc++_shared.so",
+      "sha256": "92ee8da641b969254cc8723f64aa115d36c8ffa87115e38bc9cb89e3eefee839"
+    },
+    {
+      "from": "lib/arm64-v8a/libmain.so",
+      "to": "lib/libmain.so",
+      "sha256": "b97c9230dd7751db9151a6d24a63e6c7f1573e4b7a5360a805511d7b8e62019c"
+    }
+  ],
+  "verification": {
+    "thor": "Wrote fheroes2.cfg · exit 1"
+  }
+}
