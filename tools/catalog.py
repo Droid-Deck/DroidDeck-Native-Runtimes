@@ -13,7 +13,7 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 CATALOG = ROOT / "catalog" / "catalog.json"
 STATUSES = {"candidate", "buildable", "importable", "distributable"}
-SOURCE_TYPES = {"recomp", "decomp", "source-port"}
+SOURCE_TYPES = {"recomp", "decomp", "source-port", "android-port"}
 COMMIT = re.compile(r"^[0-9a-f]{40}$")
 
 
@@ -51,8 +51,11 @@ def validate(data: object) -> dict:
             raise CatalogError(f"{game_id}: source.repository must be owner/repository")
         if not isinstance(source_ref.get("tag"), str) or not source_ref["tag"]:
             raise CatalogError(f"{game_id}: source.tag must pin a release")
-        if not isinstance(source_ref.get("commit"), str) or not COMMIT.fullmatch(source_ref["commit"]):
-            raise CatalogError(f"{game_id}: source.commit must pin a 40 digit commit")
+        commit = source_ref.get("commit")
+        sha256_candidate = (game.get("status") == "candidate" and
+                            re.fullmatch("[0-9a-f]{64}", str(commit)))
+        if not isinstance(commit, str) or not (COMMIT.fullmatch(commit) or sha256_candidate):
+            raise CatalogError(f"{game_id}: source.commit must pin a full Git object ID")
         if source_ref.get("url") != f"https://github.com/{source_ref['repository']}/tree/{source_ref['commit']}":
             raise CatalogError(f"{game_id}: source.url must point at its pinned commit")
 
@@ -107,7 +110,12 @@ def validate(data: object) -> dict:
             if appid in appids:
                 raise CatalogError(f"duplicate Steam AppID: {appid}")
             appids.add(appid)
-            if item.get("evidence") != "verified_store_page" or item.get("store_url") != f"https://store.steampowered.com/app/{appid}/{item.get('store_url', '').rstrip('/').split('/')[-1]}/":
+            if item.get("evidence") == "steam_app_metadata":
+                if (status != "candidate" or not item.get("title")
+                        or item.get("metadata_url") != f"https://api.steamcmd.net/v1/info/{appid}"
+                        or item.get("store_url") != f"https://store.steampowered.com/app/{appid}/"):
+                    raise CatalogError(f"{game_id}: invalid Steam metadata candidate")
+            elif item.get("evidence") != "verified_store_page" or item.get("store_url") != f"https://store.steampowered.com/app/{appid}/{item.get('store_url', '').rstrip('/').split('/')[-1]}/":
                 raise CatalogError(f"{game_id}: Steam mapping needs its canonical store page as evidence")
         if build and (build.get("recipe") != f"recipes/{steam[0]['appid']}/build.sh"
                       or not (ROOT / build["recipe"]).is_file()):

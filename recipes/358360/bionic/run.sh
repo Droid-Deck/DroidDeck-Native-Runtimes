@@ -15,5 +15,8 @@ exec /system/bin/sh -c '
     export PATH=/system/bin HOME="$1/state" TMPDIR="$2/tmp"
     export SDL_VIDEODRIVER=x11 SDL_RENDER_DRIVER=software
     export LD_LIBRARY_PATH="$1/lib:/system/lib64"
+    if [ -f "$1/lib/libc++_shared.so" ]; then
+        export LD_PRELOAD="$1/lib/libc++_shared.so"
+    fi
     exec /system/bin/linker64 "$1/sdl-host"
 ' raptor "$runtime" "$DDNATV_ROOT"

@@ -8,7 +8,14 @@ lists build and distribution status separately.
 
 ## Full Android catalog review
 
-[Browse all 427 entries](catalog/coverage.md) or [inspect the evidence](catalog/inventory.json).
+[Browse Android results](catalog/android.md) · [Download the offline filter](https://raw.githubusercontent.com/Droid-Deck/DroidDeck-Native-Runtimes/main/catalog/android.html) · [Linux inventory](catalog/coverage.md)
+
+The Android review covers 427 listings and 478 port references. Of 476
+downloaded archives, 442 contained ARM64 libraries across 399 listings.
+The SDL2 host builds 23 local packages covering 22 listings. Eight have
+Steam matches. These packages are development probes and stay out of
+Steam's automatic launch path. See [Android evidence](catalog/README.md).
+
 The usual Steam path runs Linux ARM64 executables in DroidDeck's guest.
 The [Android ARM64 pilot](recipes/584400/bionic) runs Sonic Mania's APK
 game library through Android's system linker under Steam. It needs a
@@ -16,9 +23,31 @@ matching Android host and a separate local build. The [APK library review](catal
 compares seven pinned Android releases. The [Raptor Android recipe](recipes/358360/bionic)
 reached its setup menu on the Thor. It still needs a retail gameplay test.
 
-The curated index covers 27 Steam IDs. Five source builds and three checksum-pinned
+The curated index covers 213 Steam IDs. Five source builds and three checksum-pinned
 upstream imports are available locally. See [device results](catalog/validation.md)
 before selecting a game. None of the packages is published here.
+
+## Try an Android library locally
+
+On Linux with Python 3.11+, curl, tar, zstd and ANDROID_NDK_HOME set to
+NDK 27.2.12479018 (30.0.16248370 for Zeus), list or build an inspected port.
+This downloads pinned upstream files and compiles a small ARM64 host.
+
+```sh
+python3 tools/android.py
+python3 tools/android.py raptor
+python3 tools/android.py passage-android --data-dir dist/passage
+tar xzf dist/passage-android-078deb0b6e39.tar.gz -C dist/passage
+cp recipes/358360/bionic/run.sh dist/passage/
+```
+
+For Passage copy the resulting folder to a private location such as
+`/tmp/passage` in a no-proot DroidDeck guest. Run
+`cd /tmp/passage && SDL_AUDIODRIVER=dummy sh run.sh` in that session.
+This diagnostic mode is silent. Space starts play. The local assets folder
+must sit alongside sdl-host. Keep it private and reuse it on subsequent
+builds by omitting --data-dir. Other ports need their own data layouts.
+Only run upstream code you trust. A checksum verifies the file's identity.
 
 ## Build Prototype locally
 
@@ -79,6 +108,8 @@ for an example that needs a Linux source build.
 
 ```sh
 python3 tools/catalog.py --output catalog/index.json
+python3 tools/inventory.py
+python3 tools/android_catalog.py
 python3 -m unittest discover -s tests -v
 ```
 

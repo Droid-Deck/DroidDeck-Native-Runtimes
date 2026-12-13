@@ -1,6 +1,446 @@
 {
   "games": [
     {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "a-hat-in-time-android-port-pc-windows",
+      "source": {
+        "commit": "1559f5390fe2a3f46f4ad9384eb489a42ad6e2e9",
+        "repository": "zwaetschge/hatintime-android",
+        "tag": "v0.2.0",
+        "url": "https://github.com/zwaetschge/hatintime-android/tree/1559f5390fe2a3f46f4ad9384eb489a42ad6e2e9"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "253230"
+      ],
+      "title": "A Hat in Time",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "a-short-hike",
+      "source": {
+        "commit": "e23319eb5f6b3015d3da264d242aab58cdafb4b4",
+        "repository": "Juanmote/a-short-hike-android",
+        "tag": "v1.1",
+        "url": "https://github.com/Juanmote/a-short-hike-android/tree/e23319eb5f6b3015d3da264d242aab58cdafb4b4"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "1055540"
+      ],
+      "title": "A short hike",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "age-of-empires-ii-hd-edition-openaokhd-pc-windows",
+      "source": {
+        "commit": "33003f61cee7b1cb405492f9bc84ba52b35e91b8",
+        "repository": "Dreamaker12313/OpenAok-HD",
+        "tag": "v1.7",
+        "url": "https://github.com/Dreamaker12313/OpenAok-HD/tree/33003f61cee7b1cb405492f9bc84ba52b35e91b8"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "221380"
+      ],
+      "title": "Age of Empires II: HD Edition",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "airborn-ranger",
+      "source": {
+        "commit": "7a4234a83b5a0dc6952286d019a25253ffd10fa5",
+        "repository": "xor2003/airborn-ranger",
+        "tag": "v0.3",
+        "url": "https://github.com/xor2003/airborn-ranger/tree/7a4234a83b5a0dc6952286d019a25253ffd10fa5"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "1703070"
+      ],
+      "title": "Airborne Ranger",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "akane",
+      "source": {
+        "commit": "aef99c65ea9ba7d9ba9575c28a110d366666ab3c",
+        "repository": "Juanmote/akane-android",
+        "tag": "v1.0",
+        "url": "https://github.com/Juanmote/akane-android/tree/aef99c65ea9ba7d9ba9575c28a110d366666ab3c"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "884260"
+      ],
+      "title": "Akane",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "army-men-rts-android-evolved",
+      "source": {
+        "commit": "38a91fc12c9a3d72dad5afc97937f81eece0ef45",
+        "repository": "codepdbh/army-men-rts-android-evolved",
+        "tag": "v0.6.0",
+        "url": "https://github.com/codepdbh/army-men-rts-android-evolved/tree/38a91fc12c9a3d72dad5afc97937f81eece0ef45"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "694500"
+      ],
+      "title": "Army Men RTS Evolved",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "assassins-creed-2-android",
+      "source": {
+        "commit": "32fa6f38cabb63a30d62b622491a9d133e593e62",
+        "repository": "zwaetschge/assassins-creed-2-android",
+        "tag": "v0.1.18-lazy",
+        "url": "https://github.com/zwaetschge/assassins-creed-2-android/tree/32fa6f38cabb63a30d62b622491a9d133e593e62"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "33230"
+      ],
+      "title": "Assassin's Creed II",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "assassins-creed-android",
+      "source": {
+        "commit": "af2a906490a88b0562195f50d00f5969aebf74f7",
+        "repository": "zwaetschge/assassins-creed-android",
+        "tag": "v0.5.7-lazy",
+        "url": "https://github.com/zwaetschge/assassins-creed-android/tree/af2a906490a88b0562195f50d00f5969aebf74f7"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "15100"
+      ],
+      "title": "Assassin's Creed: Director's Cut",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "assassins-creed-brotherhood-android",
+      "source": {
+        "commit": "4c95c635b14a0a3b2712909b77220aa290b7d1c3",
+        "repository": "zwaetschge/assassins-creed-brotherhood-android",
+        "tag": "v0.1.14-lazy",
+        "url": "https://github.com/zwaetschge/assassins-creed-brotherhood-android/tree/4c95c635b14a0a3b2712909b77220aa290b7d1c3"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "48190"
+      ],
+      "title": "Assassin's Creed: Brotherhood",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "assassins-creed-revelations-android",
+      "source": {
+        "commit": "953f5dbbcaea65087a6b1dd7904d8278ab2eb532",
+        "repository": "zwaetschge/assassins-creed-revelations-android",
+        "tag": "v0.1.3-lazy",
+        "url": "https://github.com/zwaetschge/assassins-creed-revelations-android/tree/953f5dbbcaea65087a6b1dd7904d8278ab2eb532"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "201870"
+      ],
+      "title": "Assassin's Creed: Revelations",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "atmarecomp",
+      "source": {
+        "commit": "f18307f52cb6f91a36a1b31ad63b125f99bd2f8b",
+        "repository": "GeigeeTech/AtmaRecomp",
+        "tag": "v0.2.0",
+        "url": "https://github.com/GeigeeTech/AtmaRecomp/tree/f18307f52cb6f91a36a1b31ad63b125f99bd2f8b"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "382900"
+      ],
+      "title": "Final Fantasy VI",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "balatro-dualscreen",
+      "source": {
+        "commit": "2729e5e35d4858d6c779dc6fbf4588d71f96552a",
+        "repository": "rosbean/balatro-dualscreen",
+        "tag": "v1.0",
+        "url": "https://github.com/rosbean/balatro-dualscreen/tree/2729e5e35d4858d6c779dc6fbf4588d71f96552a"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "2379780"
+      ],
+      "title": "Balatro",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "baldurs-gate-3-android",
+      "source": {
+        "commit": "1f11d308765da3a362c79351f6d43e27b1500ff6",
+        "repository": "zwaetschge/baldurs-gate-3-android",
+        "tag": "v0.2.24-lazy",
+        "url": "https://github.com/zwaetschge/baldurs-gate-3-android/tree/1f11d308765da3a362c79351f6d43e27b1500ff6"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "1086940"
+      ],
+      "title": "Baldur's Gate 3",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "barony",
+      "source": {
+        "commit": "f71c5ab5ccc9a39df545a2382e9f90dad6114eae",
+        "repository": "DifferentNet/barony-android-port",
+        "tag": "5.0.2-android-beta11",
+        "url": "https://github.com/DifferentNet/barony-android-port/tree/f71c5ab5ccc9a39df545a2382e9f90dad6114eae"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "371970"
+      ],
+      "title": "Barony",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "batmanarkhamcityrecomp",
+      "source": {
+        "commit": "85a9b43d10fb8443e072e64e8501d75a8b825ea0",
+        "repository": "Plastiquewind/BatmanArkhamCityRecomp",
+        "tag": "v0.1.7",
+        "url": "https://github.com/Plastiquewind/BatmanArkhamCityRecomp/tree/85a9b43d10fb8443e072e64e8501d75a8b825ea0"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "200260"
+      ],
+      "title": "Batman: Arkham City GOTY",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "battlefront-eternal",
+      "source": {
+        "commit": "1059a85c6b7b5cc755836feebe3cdd4e98b24526",
+        "repository": "KameradIngvarr/battlefront-android-eternal",
+        "tag": "v0.1.0RPFQ",
+        "url": "https://github.com/KameradIngvarr/battlefront-android-eternal/tree/1059a85c6b7b5cc755836feebe3cdd4e98b24526"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "1058020"
+      ],
+      "title": "Star Wars: Battlefront",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "bo1-ascension-arm64",
+      "source": {
+        "commit": "68d8fd0cb62c65011905a24e7e89b13186e9b46b",
+        "repository": "Joolace/T5-Jool---Black-Ops-Recomp",
+        "tag": "alpha-v0.21",
+        "url": "https://github.com/Joolace/T5-Jool---Black-Ops-Recomp/tree/68d8fd0cb62c65011905a24e7e89b13186e9b46b"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "42700"
+      ],
+      "title": "Call of Duty: Black Ops 1",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "buckshot-roulette-mobile-port-pc-windows",
+      "source": {
+        "commit": "cb875a113b6b9a6c685a813f5cba865165f4dfca",
+        "repository": "officialmelon/Buckshot-Roulette-Mobile",
+        "tag": "v1.0.0",
+        "url": "https://github.com/officialmelon/Buckshot-Roulette-Mobile/tree/cb875a113b6b9a6c685a813f5cba865165f4dfca"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "2835570"
+      ],
+      "title": "Buckshot Roulette",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "bully-se-recompiled",
+      "source": {
+        "commit": "513dba3969d334a2b5f51e498489aa5b3fa40637",
+        "repository": "KMODs-dev/Bully-Scholarship-Edition-Recompiled-ARM64",
+        "tag": "Bully",
+        "url": "https://github.com/KMODs-dev/Bully-Scholarship-Edition-Recompiled-ARM64/tree/513dba3969d334a2b5f51e498489aa5b3fa40637"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "12200"
+      ],
+      "title": "Bully: Scholarship Edition",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "burnout-paradise-android",
+      "source": {
+        "commit": "a09d5e6910bc9745f3a68bd0db97ed1a218fd92e",
+        "repository": "zwaetschge/burnout-paradise-android",
+        "tag": "v0.2.15",
+        "url": "https://github.com/zwaetschge/burnout-paradise-android/tree/a09d5e6910bc9745f3a68bd0db97ed1a218fd92e"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "24740"
+      ],
+      "title": "Burnout Paradise: The Ultimate Box",
+      "verification": "unverified"
+    },
+    {
       "aliases": [
         "Caesar 3"
       ],
@@ -35,6 +475,28 @@
       "aliases": [],
       "build": null,
       "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "callofrecomp",
+      "source": {
+        "commit": "f493638462bb8c60e8b0f0cbb22a7f256c224a01",
+        "repository": "Dr3amyBerry/callofrecomp",
+        "tag": "v0.2.4",
+        "url": "https://github.com/Dr3amyBerry/callofrecomp/tree/f493638462bb8c60e8b0f0cbb22a7f256c224a01"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "2620"
+      ],
+      "title": "Call of Duty",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
         "reason": "Distribution review pending. Original game data required at runtime.",
         "status": "not_reviewed"
       },
@@ -51,6 +513,270 @@
         "282030"
       ],
       "title": "Carmageddon 2: Carpocalypse Now",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "cave-story-pc-windows-doukutsu-rs",
+      "source": {
+        "commit": "8d85b0f69fd5a293a32f5d632f83ce6a0759cf7c",
+        "repository": "doukutsu-rs/doukutsu-rs",
+        "tag": "1.0.0",
+        "url": "https://github.com/doukutsu-rs/doukutsu-rs/tree/8d85b0f69fd5a293a32f5d632f83ce6a0759cf7c"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "200900"
+      ],
+      "title": "Cave Story",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "celeste-android",
+      "source": {
+        "commit": "1f96129e79dc235c174a52a902a3ef26fc8fd2ff",
+        "repository": "BelmanteGu/CelesteAndroid",
+        "tag": "v1.1.0",
+        "url": "https://github.com/BelmanteGu/CelesteAndroid/tree/1f96129e79dc235c174a52a902a3ef26fc8fd2ff"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "504230"
+      ],
+      "title": "Celeste",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "chris-sawyer-s-locomotion-locomotion-for-android-pc-windows",
+      "source": {
+        "commit": "4044a20e26af6e3e7b4823b68104cb4c07cf3327",
+        "repository": "monizb/locomotion-android",
+        "tag": "v26.09-android.1",
+        "url": "https://github.com/monizb/locomotion-android/tree/4044a20e26af6e3e7b4823b68104cb4c07cf3327"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "356430"
+      ],
+      "title": "Chris Sawyer's Locomotion",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "cinderbox",
+      "source": {
+        "commit": "8ce244e67be8e666a4cad1c027ab520cbdf918bc",
+        "repository": "Ekyso/Cinderbox",
+        "tag": "0.8.1",
+        "url": "https://github.com/Ekyso/Cinderbox/tree/8ce244e67be8e666a4cad1c027ab520cbdf918bc"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "413150"
+      ],
+      "title": "Stardew Valley",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "cities-in-motion-opencim-pc-windows",
+      "source": {
+        "commit": "0d48567a2df4ba36e0646ce7a479ff127581678b",
+        "repository": "Pfahli/OpenCiM",
+        "tag": "v0.2.4",
+        "url": "https://github.com/Pfahli/OpenCiM/tree/0d48567a2df4ba36e0646ce7a479ff127581678b"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "73010"
+      ],
+      "title": "Cities in Motion",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "colin-mcrae-dirt-2-pc-windows",
+      "source": {
+        "commit": "29882f57b1b8e929139318d6d3c523372d9ea805",
+        "repository": "poglyadyi/dirt2-android-arm64",
+        "tag": "v0.1",
+        "url": "https://github.com/poglyadyi/dirt2-android-arm64/tree/29882f57b1b8e929139318d6d3c523372d9ea805"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "12840"
+      ],
+      "title": "Colin McRae: DiRT 2",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "command-conquer-red-alert-2-yuri-s-revenge-pc-windows",
+      "source": {
+        "commit": "a8cfdccfef8592c13a6517c3fb76d834b1534027",
+        "repository": "omarelarab/ra2-engine",
+        "tag": "v0.9.0",
+        "url": "https://github.com/omarelarab/ra2-engine/tree/a8cfdccfef8592c13a6517c3fb76d834b1534027"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "2229850"
+      ],
+      "title": "Command & Conquer: Red Alert 2 - Yuri's Revenge",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "command-conquer-red-alert-vanillara-pc-windows",
+      "source": {
+        "commit": "66710ed321c06dad097d2d5a1dba6fe6b131a30c",
+        "repository": "Psychoghost/Vanillara_android_port",
+        "tag": "v0.3.3",
+        "url": "https://github.com/Psychoghost/Vanillara_android_port/tree/66710ed321c06dad097d2d5a1dba6fe6b131a30c"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "2229840"
+      ],
+      "title": "Command & Conquer: Red Alert",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "corsixth",
+      "source": {
+        "commit": "e6204a135663cd623f4cd8f5a2ba35ed30488717",
+        "repository": "alanwoolley/CorsixTH-Android",
+        "tag": "1.0.0-SNAPSHOT",
+        "url": "https://github.com/alanwoolley/CorsixTH-Android/tree/e6204a135663cd623f4cd8f5a2ba35ed30488717"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "2229820"
+      ],
+      "title": "Theme Hospital",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "crossdroid",
+      "source": {
+        "commit": "9d9f80b3741be98df2de7df01002139b2587e4d4",
+        "repository": "dain98/CrossDroid",
+        "tag": "v2.0.2",
+        "url": "https://github.com/dain98/CrossDroid/tree/9d9f80b3741be98df2de7df01002139b2587e4d4"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "368340"
+      ],
+      "title": "CrossCode",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "cs16-client",
+      "source": {
+        "commit": "78601ea8d93a2a5feac06d7c39620456d212b393",
+        "repository": "FWGS/cs16-client",
+        "tag": "continuous",
+        "url": "https://github.com/FWGS/cs16-client/tree/78601ea8d93a2a5feac06d7c39620456d212b393"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "10"
+      ],
+      "title": "Cs 1.6",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "cyport",
+      "source": {
+        "commit": "f2d24b8ba55f6af751ff78c001bdda2777954e9a",
+        "repository": "xXJSONDeruloXx/cyport-android",
+        "tag": "v0.1.299-steam",
+        "url": "https://github.com/xXJSONDeruloXx/cyport-android/tree/f2d24b8ba55f6af751ff78c001bdda2777954e9a"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "1091500"
+      ],
+      "title": "Cyberpunk 2077",
       "verification": "unverified"
     },
     {
@@ -75,6 +801,204 @@
         "1812390"
       ],
       "title": "The Elder Scrolls II: Daggerfall",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "darkest-dungeon-porter",
+      "source": {
+        "commit": "9310218b56ad37fcbe28d668a6c9f46e33a75ec4",
+        "repository": "KatayR/darkest-dungeon-porter",
+        "tag": "v0.7.2",
+        "url": "https://github.com/KatayR/darkest-dungeon-porter/tree/9310218b56ad37fcbe28d668a6c9f46e33a75ec4"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "262060"
+      ],
+      "title": "Darkest Dungeon",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "dead-estate-android",
+      "source": {
+        "commit": "63acf677d6ca576cf2e9328002f1f850faebcc7e",
+        "repository": "zwaetschge/dead-estate-android",
+        "tag": "v0.3.5",
+        "url": "https://github.com/zwaetschge/dead-estate-android/tree/63acf677d6ca576cf2e9328002f1f850faebcc7e"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "1484720"
+      ],
+      "title": "Dead Estate",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "dead-island-android",
+      "source": {
+        "commit": "7095912207790cb48bb60ae7567122c736d96123",
+        "repository": "zwaetschge/dead-island-android",
+        "tag": "v0.1.0",
+        "url": "https://github.com/zwaetschge/dead-island-android/tree/7095912207790cb48bb60ae7567122c736d96123"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "383150"
+      ],
+      "title": "Dead Island: Definitive Edition",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "demons-with-shotguns-android-port",
+      "source": {
+        "commit": "de3fff5080ac085c81d61c44951f88b517f073bc",
+        "repository": "Juanmote/demons-with-shotguns-android-port",
+        "tag": "v1.0.105",
+        "url": "https://github.com/Juanmote/demons-with-shotguns-android-port/tree/de3fff5080ac085c81d61c44951f88b517f073bc"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "370940"
+      ],
+      "title": "Demons with Shotguns",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "descent",
+      "source": {
+        "commit": "18784a463778d8d30602aed4e4f1d9fa1a5946b1",
+        "repository": "wootbeer/Descent-Android",
+        "tag": "v0.10",
+        "url": "https://github.com/wootbeer/Descent-Android/tree/18784a463778d8d30602aed4e4f1d9fa1a5946b1"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "273570"
+      ],
+      "title": "Descent",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "descent2",
+      "source": {
+        "commit": "b1c4c82523ded893428be2987d35faa6290c77df",
+        "repository": "wootbeer/Descent2-Android",
+        "tag": "v0.12",
+        "url": "https://github.com/wootbeer/Descent2-Android/tree/b1c4c82523ded893428be2987d35faa6290c77df"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "273580"
+      ],
+      "title": "Descent 2",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "deus-ex-dx-rust-pc-windows",
+      "source": {
+        "commit": "e9c79a3f1585e1f789068994394f1d126f99c9e3",
+        "repository": "Grissyelda/dx-rust",
+        "tag": "v0.14.0",
+        "url": "https://github.com/Grissyelda/dx-rust/tree/e9c79a3f1585e1f789068994394f1d126f99c9e3"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "6910"
+      ],
+      "title": "Deus Ex (DX RUST)",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "devil-may-cry-3-recomp",
+      "source": {
+        "commit": "9a4cbfe3e6c7663911d967b65a7d8eb08f8d8607",
+        "repository": "nicolasspaiva/dmc3-android",
+        "tag": "v1.1",
+        "url": "https://github.com/nicolasspaiva/dmc3-android/tree/9a4cbfe3e6c7663911d967b65a7d8eb08f8d8607"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "6550"
+      ],
+      "title": "Devil May Cry 3 Special Edition",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "dispatch-dispatch-tv-pc-windows",
+      "source": {
+        "commit": "c1fad28e6f756c6319855f9a10fdc65ff52ca1a9",
+        "repository": "Chebestia/dispatch-tv-port",
+        "tag": "v1.0",
+        "url": "https://github.com/Chebestia/dispatch-tv-port/tree/c1fad28e6f756c6319855f9a10fdc65ff52ca1a9"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "2592160"
+      ],
+      "title": "Dispatch",
       "verification": "unverified"
     },
     {
@@ -114,6 +1038,50 @@
       "aliases": [],
       "build": null,
       "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "dualsouls",
+      "source": {
+        "commit": "5c22451435b772acde0c7e6456f9019bc1baef73",
+        "repository": "igawa6/dualsouls",
+        "tag": "1.0.3",
+        "url": "https://github.com/igawa6/dualsouls/tree/5c22451435b772acde0c7e6456f9019bc1baef73"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "367520"
+      ],
+      "title": "Hollow Knight",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "eaw-browser-edition",
+      "source": {
+        "commit": "1aaa4c571a859213d281e6aab887b74c6f0758e1",
+        "repository": "Glenn332/Empire-At-War-Browser-Edition",
+        "tag": "v0.1.41",
+        "url": "https://github.com/Glenn332/Empire-At-War-Browser-Edition/tree/1aaa4c571a859213d281e6aab887b74c6f0758e1"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "32470"
+      ],
+      "title": "Star Wars: Empire at War",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
         "reason": "Distribution review pending. Original game data required at runtime.",
         "status": "not_reviewed"
       },
@@ -136,6 +1104,732 @@
       "aliases": [],
       "build": null,
       "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "ecstatica",
+      "source": {
+        "commit": "eeae882052e9dec5da88c6c2f12e34f6aba04fcc",
+        "repository": "Thesoim/Ecstatica-1994---Port-Android-",
+        "tag": "1.0",
+        "url": "https://github.com/Thesoim/Ecstatica-1994---Port-Android-/tree/eeae882052e9dec5da88c6c2f12e34f6aba04fcc"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "4834840"
+      ],
+      "title": "Ecstatica",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "endless-mobile",
+      "source": {
+        "commit": "e97bd6d0358bf8775343ca00c81a7f48f2b3d3eb",
+        "repository": "thewierdnut/endless-mobile",
+        "tag": "64",
+        "url": "https://github.com/thewierdnut/endless-mobile/tree/e97bd6d0358bf8775343ca00c81a7f48f2b3d3eb"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "404410"
+      ],
+      "title": "Endless Sky",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "enhanced-cosmo",
+      "source": {
+        "commit": "397639cf19bbfa737f2a11cfcb71690753c5571f",
+        "repository": "GITitdoneboi/enhanced-cosmo",
+        "tag": "v0.5.3",
+        "url": "https://github.com/GITitdoneboi/enhanced-cosmo/tree/397639cf19bbfa737f2a11cfcb71690753c5571f"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "358250"
+      ],
+      "title": "Cosmo's Cosmic Adventure",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "fallout-android",
+      "source": {
+        "commit": "e73d948d0f1c9d468c4a75cfb84883279cbe33da",
+        "repository": "ttom795/Fallout_Android",
+        "tag": "0.10.3",
+        "url": "https://github.com/ttom795/Fallout_Android/tree/e73d948d0f1c9d468c4a75cfb84883279cbe33da"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "22370"
+      ],
+      "title": "Fallout 3 & New Vegas",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "fallout1-ce",
+      "source": {
+        "commit": "a8c37ea47f3dd1c60bd1fa56b82e688ab4643856",
+        "repository": "alexbatalov/fallout1-ce",
+        "tag": "v1.1.0",
+        "url": "https://github.com/alexbatalov/fallout1-ce/tree/a8c37ea47f3dd1c60bd1fa56b82e688ab4643856"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "38400"
+      ],
+      "title": "Fallout",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "fallout2-ce",
+      "source": {
+        "commit": "82661ffb6dfc96d557a67a8abc68b889b0e231a1",
+        "repository": "imbaner/fallout2-ce-mobile",
+        "tag": "v1.3.0-mobile.12",
+        "url": "https://github.com/imbaner/fallout2-ce-mobile/tree/82661ffb6dfc96d557a67a8abc68b889b0e231a1"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "38410"
+      ],
+      "title": "Fallout 2",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "far-cry-3-android",
+      "source": {
+        "commit": "225026776cb1d174dd13d80ef7610f8c2119717c",
+        "repository": "zwaetschge/far-cry-3-android",
+        "tag": "v0.1.9-lazy",
+        "url": "https://github.com/zwaetschge/far-cry-3-android/tree/225026776cb1d174dd13d80ef7610f8c2119717c"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "220240"
+      ],
+      "title": "Far Cry 3",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "farcry2-android",
+      "source": {
+        "commit": "99f4c6f20f816b92c4bf5afcbc7f511967e2e263",
+        "repository": "zwaetschge/far-cry-2-android",
+        "tag": "v0.1.16-lazy",
+        "url": "https://github.com/zwaetschge/far-cry-2-android/tree/99f4c6f20f816b92c4bf5afcbc7f511967e2e263"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "19900"
+      ],
+      "title": "Far Cry 2",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "fear-and-hunger-2-termina-mobile",
+      "source": {
+        "commit": "f1129710934be98c2b67702c819738aa1aa4c948",
+        "repository": "Chokage/Fear-and-Hunger-2-Termina-Mobile",
+        "tag": "v1.0.0",
+        "url": "https://github.com/Chokage/Fear-and-Hunger-2-Termina-Mobile/tree/f1129710934be98c2b67702c819738aa1aa4c948"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "2171440"
+      ],
+      "title": "Fear and Hunger 2: Termina",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "fear-hunger-android-port-pc-windows",
+      "source": {
+        "commit": "8cacdc4a13c510f9941d72c1a95fba265b785b41",
+        "repository": "Michu117/fear-decomp",
+        "tag": "v1.1.0",
+        "url": "https://github.com/Michu117/fear-decomp/tree/8cacdc4a13c510f9941d72c1a95fba265b785b41"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "1002300"
+      ],
+      "title": "Fear & Hunger",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "ff7-recomp",
+      "source": {
+        "commit": "8b487613efa8cad9551448399623fab5cdcfdff9",
+        "repository": "bhuiyah/ff7-recomp-android",
+        "tag": "v2.0.40",
+        "url": "https://github.com/bhuiyah/ff7-recomp-android/tree/8b487613efa8cad9551448399623fab5cdcfdff9"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "39140"
+      ],
+      "title": "Final Fantasy VII",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "ff8-recomp",
+      "source": {
+        "commit": "451f805fe0977b995b2edeec7e2a64d3240d0f61",
+        "repository": "bhuiyah/ff8-recomp-android",
+        "tag": "v0.4.19",
+        "url": "https://github.com/bhuiyah/ff8-recomp-android/tree/451f805fe0977b995b2edeec7e2a64d3240d0f61"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "39150"
+      ],
+      "title": "Final Fantasy VIII",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "ff9-recomp",
+      "source": {
+        "commit": "eb46b6d94085dc43e39cdaecb7a3b4c9499c6588",
+        "repository": "bhuiyah/ff9-recomp-android",
+        "tag": "v1.0.35",
+        "url": "https://github.com/bhuiyah/ff9-recomp-android/tree/eb46b6d94085dc43e39cdaecb7a3b4c9499c6588"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "377840"
+      ],
+      "title": "Final Fantasy IX",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "fightnrage",
+      "source": {
+        "commit": "5629461619a063da1a137f8414b7ce1cf31764ca",
+        "repository": "Juanmote/fightnrage-android",
+        "tag": "v1.0",
+        "url": "https://github.com/Juanmote/fightnrage-android/tree/5629461619a063da1a137f8414b7ce1cf31764ca"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "674520"
+      ],
+      "title": "Fight'N Rage",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "flatout2-portmaster",
+      "source": {
+        "commit": "06a8c88e2024384ba098fa22fa58891e487fa3e6",
+        "repository": "deivid22srk/flatout2-portmaster",
+        "tag": "android-v1.0.0.2",
+        "url": "https://github.com/deivid22srk/flatout2-portmaster/tree/06a8c88e2024384ba098fa22fa58891e487fa3e6"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "2990"
+      ],
+      "title": "FlatOut2",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "fnaf-redone-again",
+      "source": {
+        "commit": "345c230e945b52c11c17eb0f61a0d973d617a571",
+        "repository": "Maddex712/fnaf-redone-again",
+        "tag": "v0.1.5-preview",
+        "url": "https://github.com/Maddex712/fnaf-redone-again/tree/345c230e945b52c11c17eb0f61a0d973d617a571"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "319510"
+      ],
+      "title": "Five Nights at Freddy's",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "fnaf2-redone",
+      "source": {
+        "commit": "6d99a443f6812d5f55ecb90e5167ebedd5e814a5",
+        "repository": "Maddex712/fnaf2-redone",
+        "tag": "v0.3.13",
+        "url": "https://github.com/Maddex712/fnaf2-redone/tree/6d99a443f6812d5f55ecb90e5167ebedd5e814a5"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "332800"
+      ],
+      "title": "Five Nights at Freddy's 2",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "fnaf3-redone",
+      "source": {
+        "commit": "a8890d92d103c351348741f6d984a12d289068ae",
+        "repository": "Maddex712/fnaf3-redone",
+        "tag": "v1.1.1",
+        "url": "https://github.com/Maddex712/fnaf3-redone/tree/a8890d92d103c351348741f6d984a12d289068ae"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "354140"
+      ],
+      "title": "Five Nights at Freddy's 3",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "fsnr-native",
+      "source": {
+        "commit": "af3ae6943ee2688ef80acd79951d33fbb21a30d8",
+        "repository": "hakobi0/fsnr-native",
+        "tag": "v0.10",
+        "url": "https://github.com/hakobi0/fsnr-native/tree/af3ae6943ee2688ef80acd79951d33fbb21a30d8"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "2396980"
+      ],
+      "title": "Fate/stay night REMASTERED",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "ftl-faster-than-light-vortex-pc-windows",
+      "source": {
+        "commit": "4a413096ac971235295bc7fcc96c9a579a2a6f22",
+        "repository": "workarcho/vortex",
+        "tag": "v0.9.0",
+        "url": "https://github.com/workarcho/vortex/tree/4a413096ac971235295bc7fcc96c9a579a2a6f22"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "212680"
+      ],
+      "title": "FTL: Faster Than Light (Vortex)",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "gdroid",
+      "source": {
+        "commit": "7dd06ab0c3f0516c52840fe8e7f190c28c41760e",
+        "repository": "tinsarfal/GDroid",
+        "tag": "0.1.31",
+        "url": "https://github.com/tinsarfal/GDroid/tree/7dd06ab0c3f0516c52840fe8e7f190c28c41760e"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "4000"
+      ],
+      "title": "garry's mod",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "generals-zh",
+      "source": {
+        "commit": "aeaaf33727eef5e4ba4ab11ccc9a3f7a75867a7e",
+        "repository": "MYSOREZ/GeneralsZH-Android-Port",
+        "tag": "v1.4.3",
+        "url": "https://github.com/MYSOREZ/GeneralsZH-Android-Port/tree/aeaaf33727eef5e4ba4ab11ccc9a3f7a75867a7e"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "2732960"
+      ],
+      "title": "Command & Conquer: Generals - Zero Hour",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "geometry-dash-opendash-pc-windows",
+      "source": {
+        "commit": "c3feba1cd13a3b9dc6128548d5e6d4cc792055fb",
+        "repository": "teradyte12/OpenDash",
+        "tag": "0.1.3",
+        "url": "https://github.com/teradyte12/OpenDash/tree/c3feba1cd13a3b9dc6128548d5e6d4cc792055fb"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "322170"
+      ],
+      "title": "Geometry Dash",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "gish-pc-windows",
+      "source": {
+        "commit": "151e8b6be6c825b2912076ed9850e2013366ac3b",
+        "repository": "EXL/Gish",
+        "tag": "v1.2",
+        "url": "https://github.com/EXL/Gish/tree/151e8b6be6c825b2912076ed9850e2013366ac3b"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "9500"
+      ],
+      "title": "Gish",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "god-of-thunder",
+      "source": {
+        "commit": "894ac7661e344cc425f0a9ebf5d310b253a5864e",
+        "repository": "wootbeer/gotandroid",
+        "tag": "v0.2",
+        "url": "https://github.com/wootbeer/gotandroid/tree/894ac7661e344cc425f0a9ebf5d310b253a5864e"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "738470"
+      ],
+      "title": "God of Thunder",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "grand-theft-auto-2-recompiled",
+      "source": {
+        "commit": "26c3e11ea99500796743435064c1533aaf0fc045",
+        "repository": "almost-drowned-rat/Grand-Theft-Auto-2-Recompiled-Android",
+        "tag": "v0.9.4",
+        "url": "https://github.com/almost-drowned-rat/Grand-Theft-Auto-2-Recompiled-Android/tree/26c3e11ea99500796743435064c1533aaf0fc045"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "12180"
+      ],
+      "title": "GTA 2",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "grand-theft-auto-gta-classic-android-ibm-pc-ms-dos",
+      "source": {
+        "commit": "1d95591a10c82ae4b351c549f331e5459f0005c8",
+        "repository": "armac911/GTA-Classic-Android",
+        "tag": "v0.7.1",
+        "url": "https://github.com/armac911/GTA-Classic-Android/tree/1d95591a10c82ae4b351c549f331e5459f0005c8"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "12170"
+      ],
+      "title": "Grand Theft Auto",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "grand-theft-auto-v-xhyn-v-pc-windows",
+      "source": {
+        "commit": "df527e0479a483a35d8a19ad91419dcc799701fb",
+        "repository": "XHYN-PH/XHYN-V-reborn",
+        "tag": "v0.3-preview4",
+        "url": "https://github.com/XHYN-PH/XHYN-V-reborn/tree/df527e0479a483a35d8a19ad91419dcc799701fb"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "271590"
+      ],
+      "title": "Grand Theft Auto V",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "gzselaco",
+      "source": {
+        "commit": "07cc7cddfb5969cabc5c3cf01a0b439daf5175a8",
+        "repository": "danillogical/GZSelaco-android",
+        "tag": "v0.4.0",
+        "url": "https://github.com/danillogical/GZSelaco-android/tree/07cc7cddfb5969cabc5c3cf01a0b439daf5175a8"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "1592280"
+      ],
+      "title": "Selaco",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "heroes-of-might-and-magic-v-tribes-of-the-east-pc-windows",
+      "source": {
+        "commit": "791d260e98e1d89e5e93c131bf6ed358aaa1cf30",
+        "repository": "phys-winner/pc_decomp_homm5",
+        "tag": "v0.9.4-dev",
+        "url": "https://github.com/phys-winner/pc_decomp_homm5/tree/791d260e98e1d89e5e93c131bf6ed358aaa1cf30"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "15370"
+      ],
+      "title": "Heroes of Might and Magic V: Tribes of the East",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "hitman-blood-money-open-blood-money-pc-windows",
+      "source": {
+        "commit": "f40ab0820e820c83eb506d3ef79828565fd41d0d",
+        "repository": "RobiasTheTieper/open-blood-money",
+        "tag": "v0.1.1",
+        "url": "https://github.com/RobiasTheTieper/open-blood-money/tree/f40ab0820e820c83eb506d3ef79828565fd41d0d"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "6860"
+      ],
+      "title": "Hitman: Blood Money",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "hylics-android-port",
+      "source": {
+        "commit": "9537a5154855fd2fe51f484a73f140f597cf863e",
+        "repository": "NuggerTime/Hylics_Android_Port",
+        "tag": "V1.0.0",
+        "url": "https://github.com/NuggerTime/Hylics_Android_Port/tree/9537a5154855fd2fe51f484a73f140f597cf863e"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "397740"
+      ],
+      "title": "Hylics",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "idtech4a",
+      "source": {
+        "commit": "ce49510f3b0c04969eab8ebe8238416e84e4f0bb",
+        "repository": "glKarin/com.n0n3m4.diii4a",
+        "tag": "v1.1.0harmattan73",
+        "url": "https://github.com/glKarin/com.n0n3m4.diii4a/tree/ce49510f3b0c04969eab8ebe8238416e84e4f0bb"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "9050"
+      ],
+      "title": "DOOM 3",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
         "reason": "Distribution review pending. Original game data required at runtime.",
         "status": "not_reviewed"
       },
@@ -152,6 +1846,72 @@
         "577990"
       ],
       "title": "Ignition",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "intravenous",
+      "source": {
+        "commit": "742728d53e36f1013867415f72f51ba5978447d8",
+        "repository": "Juanmote/intravenous",
+        "tag": "v1.1.1",
+        "url": "https://github.com/Juanmote/intravenous/tree/742728d53e36f1013867415f72f51ba5978447d8"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "1486630"
+      ],
+      "title": "Intravenous",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "isaac-recomp",
+      "source": {
+        "commit": "40fa1534bf1f83e9546dbabfc5245782c8056db8",
+        "repository": "whylurking/IsaacRecomp",
+        "tag": "v1.8.0",
+        "url": "https://github.com/whylurking/IsaacRecomp/tree/40fa1534bf1f83e9546dbabfc5245782c8056db8"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "113200"
+      ],
+      "title": "The Binding of Isaac",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "ivan",
+      "source": {
+        "commit": "3e11f5bf8db7ce37b8302b321628bc2f65ea3cf3",
+        "repository": "harminoff/ivan",
+        "tag": "android-0.59-android.6",
+        "url": "https://github.com/harminoff/ivan/tree/3e11f5bf8db7ce37b8302b321628bc2f65ea3cf3"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "4890840"
+      ],
+      "title": "Iter Vehemens as Necem",
       "verification": "unverified"
     },
     {
@@ -209,6 +1969,50 @@
     },
     {
       "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "lms-android",
+      "source": {
+        "commit": "015831aa7b7736e3796a61eef6a3325cbafe262f",
+        "repository": "ttom795/LMS_Android",
+        "tag": "0.4.7",
+        "url": "https://github.com/ttom795/LMS_Android/tree/015831aa7b7736e3796a61eef6a3325cbafe262f"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "249130"
+      ],
+      "title": "Lego Marvel Super Heroes",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "mafia2-re",
+      "source": {
+        "commit": "11993a48ee6e1b1768034bafb6b9e766f352ded9",
+        "repository": "VinTeRuS/mafia2-re",
+        "tag": "v0.2.0",
+        "url": "https://github.com/VinTeRuS/mafia2-re/tree/11993a48ee6e1b1768034bafb6b9e766f352ded9"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "50130"
+      ],
+      "title": "Mafia II",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
       "build": {
         "architecture": "aarch64-linux-gnu",
         "archive_sha256": "12033aeef1f3106fd97fb818c9f337c2189fa3e3320df344eedfabcf3500fb12",
@@ -242,6 +2046,226 @@
       "aliases": [],
       "build": null,
       "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "megarocket",
+      "source": {
+        "commit": "674736a1d201e32852162542dcb6901097c031cc",
+        "repository": "CrossplayGaming/megarocket",
+        "tag": "v2.0.0",
+        "url": "https://github.com/CrossplayGaming/megarocket/tree/674736a1d201e32852162542dcb6901097c031cc"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "9180"
+      ],
+      "title": "Commander Keen Collection",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "metal-unit",
+      "source": {
+        "commit": "f58afcde8e3ebd84c2058b67ea21fb582d5fd527",
+        "repository": "Juanmote/metal-unit-android",
+        "tag": "1.0.2",
+        "url": "https://github.com/Juanmote/metal-unit-android/tree/f58afcde8e3ebd84c2058b67ea21fb582d5fd527"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "1173200"
+      ],
+      "title": "Metal unit",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "mewgenics-android",
+      "source": {
+        "commit": "e6e07821b7aa86367d80735733a79a4cdbfdf1f1",
+        "repository": "zwaetschge/mewgenics-android",
+        "tag": "v0.3.7-lazy",
+        "url": "https://github.com/zwaetschge/mewgenics-android/tree/e6e07821b7aa86367d80735733a79a4cdbfdf1f1"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "686060"
+      ],
+      "title": "Mewgenics",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "monomoon-android",
+      "source": {
+        "commit": "294c516ee8e3d581021b8f9c775d8f5a13869981d6d1efb675adde9f06b3e5f2",
+        "repository": "clankerlicious/monomoon-android-unofficial",
+        "tag": "v0.8.1",
+        "url": "https://github.com/clankerlicious/monomoon-android-unofficial/tree/294c516ee8e3d581021b8f9c775d8f5a13869981d6d1efb675adde9f06b3e5f2"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "3285880"
+      ],
+      "title": "MONOMOON",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "mount-blade-warband-pc-windows",
+      "source": {
+        "commit": "2797afa175ae1763635f265fa348798770cb7e1e",
+        "repository": "remixer-dec/MNBTool",
+        "tag": "launcher-release",
+        "url": "https://github.com/remixer-dec/MNBTool/tree/2797afa175ae1763635f265fa348798770cb7e1e"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "48700"
+      ],
+      "title": "Mount & Blade: Warband",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "mousedroid",
+      "source": {
+        "commit": "02a767a6c3963576a17c29f92a1e173f5a747870",
+        "repository": "cybric7/MouseDroid",
+        "tag": "v0.1.0",
+        "url": "https://github.com/cybric7/MouseDroid/tree/02a767a6c3963576a17c29f92a1e173f5a747870"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "2416450"
+      ],
+      "title": "Mouse P.I For Hire",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "mw2-android",
+      "source": {
+        "commit": "3f3f5690699df1d27682b6a279901627771e4764",
+        "repository": "CyberLifeYT/mw2-crossplay",
+        "tag": "v0.1.0-alpha.13",
+        "url": "https://github.com/CyberLifeYT/mw2-crossplay/tree/3f3f5690699df1d27682b6a279901627771e4764"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "10180"
+      ],
+      "title": "Call of Duty: Modern Warfare 2",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "no-im-not-a-human-android",
+      "source": {
+        "commit": "76cdf0d47fcef862a150556660b0c8df49497002",
+        "repository": "zwaetschge/no-im-not-a-human-android",
+        "tag": "v0.2.2",
+        "url": "https://github.com/zwaetschge/no-im-not-a-human-android/tree/76cdf0d47fcef862a150556660b0c8df49497002"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "3180070"
+      ],
+      "title": "No, I'm not a Human",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "noitadroid",
+      "source": {
+        "commit": "d09e0ce75dc8866ac6230d78c194ac19cfbd0d67",
+        "repository": "zhouwuqi/noitadroid",
+        "tag": "v0.3.0",
+        "url": "https://github.com/zhouwuqi/noitadroid/tree/d09e0ce75dc8866ac6230d78c194ac19cfbd0d67"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "881100"
+      ],
+      "title": "Noita",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "notahero",
+      "source": {
+        "commit": "7689667686d3cc96f5cc250d691fc6c4da59b288",
+        "repository": "Juanmote/Notahero-Android",
+        "tag": "v1.0",
+        "url": "https://github.com/Juanmote/Notahero-Android/tree/7689667686d3cc96f5cc250d691fc6c4da59b288"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "274270"
+      ],
+      "title": "Not a hero",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
         "reason": "Distribution review pending. Original game data required at runtime.",
         "status": "not_reviewed"
       },
@@ -258,6 +2282,182 @@
         "299030"
       ],
       "title": "Blood: One Unit Whole Blood",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "oblivion-android",
+      "source": {
+        "commit": "70cc0f78b0309c44e87f34045b65489ed6899a47",
+        "repository": "ttom795/Oblivion_Android",
+        "tag": "0.2.7",
+        "url": "https://github.com/ttom795/Oblivion_Android/tree/70cc0f78b0309c44e87f34045b65489ed6899a47"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "22330"
+      ],
+      "title": "The Elder Scrolls IV: Oblivion",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "open-amalur",
+      "source": {
+        "commit": "c923a52bd5cfcb8d62d4a7ddd49ccd8cb96ae3d0",
+        "repository": "Mokomis/open-amalur-android",
+        "tag": "v0.1.46",
+        "url": "https://github.com/Mokomis/open-amalur-android/tree/c923a52bd5cfcb8d62d4a7ddd49ccd8cb96ae3d0"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "1041720"
+      ],
+      "title": "Kingdoms of Amalur: Re-Reckoning",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "open-rune",
+      "source": {
+        "commit": "f4792c52e2a4c0d42bf0d4467bdb2400fbd3a488",
+        "repository": "Mokomis/open-rune",
+        "tag": "v1.2.17",
+        "url": "https://github.com/Mokomis/open-rune/tree/f4792c52e2a4c0d42bf0d4467bdb2400fbd3a488"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "210950"
+      ],
+      "title": "Rune Classic",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "openba",
+      "source": {
+        "commit": "6e6587dd76c6fe22d154ba002552f4055d40ccc8",
+        "repository": "fran-cap/OpenBA",
+        "tag": "v1.0.4",
+        "url": "https://github.com/fran-cap/OpenBA/tree/6e6587dd76c6fe22d154ba002552f4055d40ccc8"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "242920"
+      ],
+      "title": "Banished",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "openbgi-subahibi",
+      "source": {
+        "commit": "27002202e1ce94b2f774a0522b9b925efb28ea1c",
+        "repository": "nurwed/openbgi-subahibi-android",
+        "tag": "v1.0.0",
+        "url": "https://github.com/nurwed/openbgi-subahibi-android/tree/27002202e1ce94b2f774a0522b9b925efb28ea1c"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "658620"
+      ],
+      "title": "Wonderful Everyday/Subarashiki Hibi",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "openblood2",
+      "source": {
+        "commit": "8f3a3e3169b1e8ddb9bd34577957b0c1dd5e7be6",
+        "repository": "demonixis/OpenBlood2",
+        "tag": "v0.6.2",
+        "url": "https://github.com/demonixis/OpenBlood2/tree/8f3a3e3169b1e8ddb9bd34577957b0c1dd5e7be6"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "299050"
+      ],
+      "title": "Blood II: The Chosen",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "openbonk",
+      "source": {
+        "commit": "cf09575be9a96c393451b38784e32cdbb694dce3",
+        "repository": "martin2844/OpenBonk",
+        "tag": "v0.1.45-beta",
+        "url": "https://github.com/martin2844/OpenBonk/tree/cf09575be9a96c393451b38784e32cdbb694dce3"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "3405340"
+      ],
+      "title": "Megabonk",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "openff3-enhanced",
+      "source": {
+        "commit": "f8ad1cad93f6bd887c9c43a8ab18ecbc711e43f6",
+        "repository": "ausnick2001/OpenFF3-Enhanced",
+        "tag": "v1.1.6",
+        "url": "https://github.com/ausnick2001/OpenFF3-Enhanced/tree/f8ad1cad93f6bd887c9c43a8ab18ecbc711e43f6"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "239120"
+      ],
+      "title": "Final Fantasy III (3D Remake)",
       "verification": "unverified"
     },
     {
@@ -339,6 +2539,28 @@
       "aliases": [],
       "build": null,
       "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "opennevada",
+      "source": {
+        "commit": "4d63f4b1efc56f0e02ccf80ed15c0dbed80d38d4",
+        "repository": "ImpulsiveFun/Impulse-FONV",
+        "tag": "v0.2-soource-preview",
+        "url": "https://github.com/ImpulsiveFun/Impulse-FONV/tree/4d63f4b1efc56f0e02ccf80ed15c0dbed80d38d4"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "22380"
+      ],
+      "title": "Fallout: New Vegas",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
         "reason": "Distribution review pending. Original game data required at runtime.",
         "status": "not_reviewed"
       },
@@ -380,6 +2602,28 @@
         "285330"
       ],
       "title": "RollerCoaster Tycoon 2",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "openstarbound-mobile",
+      "source": {
+        "commit": "7ed625012e5e1a9f856ee47d2dbe38ee4bbfe68c",
+        "repository": "RohanBhattacharyya/oSBM",
+        "tag": "v1.1",
+        "url": "https://github.com/RohanBhattacharyya/oSBM/tree/7ed625012e5e1a9f856ee47d2dbe38ee4bbfe68c"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "211820"
+      ],
+      "title": "Starbound",
       "verification": "unverified"
     },
     {
@@ -432,6 +2676,534 @@
       "verification": "unverified"
     },
     {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "openxiii",
+      "source": {
+        "commit": "e4de2e32312e30f7f3bad48f411f3a74a696ac32",
+        "repository": "sawtoothcurtis/OpenXIII",
+        "tag": "v0.1.10",
+        "url": "https://github.com/sawtoothcurtis/OpenXIII/tree/e4de2e32312e30f7f3bad48f411f3a74a696ac32"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "1170760"
+      ],
+      "title": "XIII",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "openxray",
+      "source": {
+        "commit": "cbc216bbb63a260ad5f260d8b2461ef2ccfef050",
+        "repository": "rolipayr15/OpenXray16-Android-Port",
+        "tag": "v0.7.3",
+        "url": "https://github.com/rolipayr15/OpenXray16-Android-Port/tree/cbc216bbb63a260ad5f260d8b2461ef2ccfef050"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "4500"
+      ],
+      "title": "S.T.A.L.K.E.R.: Shadow of Chernobyl",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "outlast-outlast-android-pc-windows",
+      "source": {
+        "commit": "50cb8a07ef7ad44e5920ccd4b279ed9769baeb08",
+        "repository": "PopeyeP1ay/Outlast-Android",
+        "tag": "v0.1-alpha",
+        "url": "https://github.com/PopeyeP1ay/Outlast-Android/tree/50cb8a07ef7ad44e5920ccd4b279ed9769baeb08"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "238320"
+      ],
+      "title": "Outlast",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "oxydroid",
+      "source": {
+        "commit": "6795bf730fc0f85e1536dfcd7333d8a07bbb1fb5",
+        "repository": "udarmolota/OxyDroid",
+        "tag": "0.1.1",
+        "url": "https://github.com/udarmolota/OxyDroid/tree/6795bf730fc0f85e1536dfcd7333d8a07bbb1fb5"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "457140"
+      ],
+      "title": "Oxygen Not Included",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "party-port",
+      "source": {
+        "commit": "a37f12821be5115c878874ea27e2e097df42ae52",
+        "repository": "Deez-coder/machine-party-android-port",
+        "tag": "v1.1.0",
+        "url": "https://github.com/Deez-coder/machine-party-android-port/tree/a37f12821be5115c878874ea27e2e097df42ae52"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "4108000"
+      ],
+      "title": "Machine Party",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "pc-decomp-bs1",
+      "source": {
+        "commit": "993ddae9f2037b67d96486a130e82408a626798c",
+        "repository": "phys-winner/pc_decomp_bs1",
+        "tag": "v0.3.3-dev",
+        "url": "https://github.com/phys-winner/pc_decomp_bs1/tree/993ddae9f2037b67d96486a130e82408a626798c"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "7670"
+      ],
+      "title": "Bioshock",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "pc-decomp-cdre",
+      "source": {
+        "commit": "2fe887401b0d936b30c7442f6cdd94a857920e6c",
+        "repository": "phys-winner/pc_decomp_cdre",
+        "tag": "v0.4.1-dev",
+        "url": "https://github.com/phys-winner/pc_decomp_cdre/tree/2fe887401b0d936b30c7442f6cdd94a857920e6c"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "508980"
+      ],
+      "title": "Crashday Redline Edition",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "pc-decomp-frstp",
+      "source": {
+        "commit": "32953c68962a5fadadbeebe96d7b6790e9a4e426",
+        "repository": "phys-winner/pc_decomp_frstp",
+        "tag": "0.5-dev",
+        "url": "https://github.com/phys-winner/pc_decomp_frstp/tree/32953c68962a5fadadbeebe96d7b6790e9a4e426"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "323190"
+      ],
+      "title": "Frostpunk",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "pc-decomp-pk",
+      "source": {
+        "commit": "52331234ea1ad285f9be908b32480bc1a1ab373a",
+        "repository": "phys-winner/pc_decomp_pk",
+        "tag": "v1.0.0-release",
+        "url": "https://github.com/phys-winner/pc_decomp_pk/tree/52331234ea1ad285f9be908b32480bc1a1ab373a"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "39530"
+      ],
+      "title": "Painkiller Black Edition",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "pc-decomp-pr-2k17",
+      "source": {
+        "commit": "53a49747a12e8c4c9df9df52be5501ed242e75b5",
+        "repository": "phys-winner/pc_decomp_pr_2k17",
+        "tag": "v0.1.3-dev",
+        "url": "https://github.com/phys-winner/pc_decomp_pr_2k17/tree/53a49747a12e8c4c9df9df52be5501ed242e75b5"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "480490"
+      ],
+      "title": "Prey",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "pc-decomp-strhld",
+      "source": {
+        "commit": "3fac0075033415ba624f0e4ca87207605295a170",
+        "repository": "phys-winner/pc_decomp_strhld",
+        "tag": "v1.2.1-release",
+        "url": "https://github.com/phys-winner/pc_decomp_strhld/tree/3fac0075033415ba624f0e4ca87207605295a170"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "40970"
+      ],
+      "title": "Stronghold Crusaders Stronghold Crusader HD / Extreme HD",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "pc-decomp-ut3",
+      "source": {
+        "commit": "e02a45bd96e2ef6ed84b3a43dc14f3d477d6fbe0",
+        "repository": "phys-winner/pc_decomp_ut3",
+        "tag": "v0.6-dev",
+        "url": "https://github.com/phys-winner/pc_decomp_ut3/tree/e02a45bd96e2ef6ed84b3a43dc14f3d477d6fbe0"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "13210"
+      ],
+      "title": "Unreal Tournament 3",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "pc-decomp-void",
+      "source": {
+        "commit": "aaa4b8e315ab3ad3cfccc9d8ef6e1c153ad834bd",
+        "repository": "phys-winner/pc_decomp_void",
+        "tag": "v0.5-dev",
+        "url": "https://github.com/phys-winner/pc_decomp_void/tree/aaa4b8e315ab3ad3cfccc9d8ef6e1c153ad834bd"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "37000"
+      ],
+      "title": "The Void/Tension",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "pizza-tower-android",
+      "source": {
+        "commit": "06ede0ce1fbaa91c01f5a7862d684c5be0e90c5a",
+        "repository": "zwaetschge/pizza-tower-android",
+        "tag": "v0.3.1",
+        "url": "https://github.com/zwaetschge/pizza-tower-android/tree/06ede0ce1fbaa91c01f5a7862d684c5be0e90c5a"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "2231450"
+      ],
+      "title": "Pizza Tower",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "pocket-foundry",
+      "source": {
+        "commit": "982ff536e6a31c5b3e292f3df98daf73cb3bf4f5",
+        "repository": "JulioFerrero/pocket-foundry",
+        "tag": "v0.9.6",
+        "url": "https://github.com/JulioFerrero/pocket-foundry/tree/982ff536e6a31c5b3e292f3df98daf73cb3bf4f5"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "427520"
+      ],
+      "title": "Factorio",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "pop-sot",
+      "source": {
+        "commit": "f8f494cfb1d082c871e468dbf200f16e5d19af5c",
+        "repository": "Cleverdee/pop-sot-android",
+        "tag": "v0.1.2",
+        "url": "https://github.com/Cleverdee/pop-sot-android/tree/f8f494cfb1d082c871e468dbf200f16e5d19af5c"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "13600"
+      ],
+      "title": "Prince of Persia: The Sands of Time",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "pop-t2t",
+      "source": {
+        "commit": "d2430e84d14a7e009ae044de138fe3a75d0ff031",
+        "repository": "Cleverdee/pop-t2t-android",
+        "tag": "v0.1.8",
+        "url": "https://github.com/Cleverdee/pop-t2t-android/tree/d2430e84d14a7e009ae044de138fe3a75d0ff031"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "13530"
+      ],
+      "title": "Prince of Persia The Two Thrones",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "pop-ww",
+      "source": {
+        "commit": "ce73c2e4bf67f4f7262d962678f491d9cb59a0c9",
+        "repository": "Cleverdee/pop-ww-android",
+        "tag": "v0.1.8",
+        "url": "https://github.com/Cleverdee/pop-ww-android/tree/ce73c2e4bf67f4f7262d962678f491d9cb59a0c9"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "13500"
+      ],
+      "title": "Prince of Persia Warrior Within",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "postal1",
+      "source": {
+        "commit": "b9190e03b5d615c4b45d90d54b7e6106d08349b7",
+        "repository": "SDKflux11/Postal1-android",
+        "tag": "v1.1",
+        "url": "https://github.com/SDKflux11/Postal1-android/tree/b9190e03b5d615c4b45d90d54b7e6106d08349b7"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "232770"
+      ],
+      "title": "Postal",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "postvoidmobile",
+      "source": {
+        "commit": "a5260dd0ec678dd64c2b7554952e26415bb79a40",
+        "repository": "SanGraphic/PostVoidMobile",
+        "tag": "nightly",
+        "url": "https://github.com/SanGraphic/PostVoidMobile/tree/a5260dd0ec678dd64c2b7554952e26415bb79a40"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "1285670"
+      ],
+      "title": "Post Void",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "pre2",
+      "source": {
+        "commit": "4fab2054bb581ee7ed7523dee2f2e949de06cd29",
+        "repository": "missingno7/pre2_port",
+        "tag": "v0.4.0",
+        "url": "https://github.com/missingno7/pre2_port/tree/4fab2054bb581ee7ed7523dee2f2e949de06cd29"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "749140"
+      ],
+      "title": "Prehistorik 2",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "pridroid",
+      "source": {
+        "commit": "a5d807b296cc18703895416dc9d8e2235b913adf",
+        "repository": "udarmolota/pridroid",
+        "tag": "0.1.4",
+        "url": "https://github.com/udarmolota/pridroid/tree/a5d807b296cc18703895416dc9d8e2235b913adf"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "233450"
+      ],
+      "title": "Prison Architect",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "project-biohazard",
+      "source": {
+        "commit": "0455789d0ae9533ca2aa2d5dd596ab3c63a66de5",
+        "repository": "XHYN-PH/project-biohazard",
+        "tag": "v0.3.5",
+        "url": "https://github.com/XHYN-PH/project-biohazard/tree/0455789d0ae9533ca2aa2d5dd596ab3c63a66de5"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "418370"
+      ],
+      "title": "Resident Evil 7: Biohazard",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "project-peninsula",
+      "source": {
+        "commit": "0cc1dd1086f8b3b53d738eda99af349e7d3c1f58",
+        "repository": "XHYN-PH/project-peninsula",
+        "tag": "v0.2.6",
+        "url": "https://github.com/XHYN-PH/project-peninsula/tree/0cc1dd1086f8b3b53d738eda99af349e7d3c1f58"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "242760"
+      ],
+      "title": "The Forest",
+      "verification": "unverified"
+    },
+    {
       "aliases": [
         "Prototype Recomp"
       ],
@@ -468,6 +3240,28 @@
     },
     {
       "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "pvz-portable",
+      "source": {
+        "commit": "e8c1431375c41d269badfdbfa0aee2d4f97a77ec",
+        "repository": "wszqkzqk/PvZ-Portable",
+        "tag": "0.3.2",
+        "url": "https://github.com/wszqkzqk/PvZ-Portable/tree/e8c1431375c41d269badfdbfa0aee2d4f97a77ec"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "3590"
+      ],
+      "title": "Plants vs. Zombies",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
       "build": {
         "architecture": "aarch64-linux-gnu",
         "archive_sha256": "790986861e1e10df05112986cbcf7beab6d2c43f32527598f3530423ab53634e",
@@ -499,6 +3293,72 @@
     },
     {
       "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "r-e-p-o-e-v-r",
+      "source": {
+        "commit": "a03fc71c2650b9bf94bb92e61f072ba8d8be1db4",
+        "repository": "Zhes-20/R.E.P.O.E.V.R",
+        "tag": "R.E.P.O.E.V.R.-1.0.0",
+        "url": "https://github.com/Zhes-20/R.E.P.O.E.V.R/tree/a03fc71c2650b9bf94bb92e61f072ba8d8be1db4"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "3241660"
+      ],
+      "title": "R.E.P.O.",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "raft-raft-recomp-pc-windows",
+      "source": {
+        "commit": "c7cd1e3f48a1a0691688296c2f3c78d49e516673",
+        "repository": "arieco57/raft-recomp",
+        "tag": "v0.1.0",
+        "url": "https://github.com/arieco57/raft-recomp/tree/c7cd1e3f48a1a0691688296c2f3c78d49e516673"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "648800"
+      ],
+      "title": "Raft",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "rainworldandroid",
+      "source": {
+        "commit": "e28ff541c3281f18a088ae221b93d3261f3a7d9f",
+        "repository": "BelmanteGu/RainWorldAndroid",
+        "tag": "v0.2.0",
+        "url": "https://github.com/BelmanteGu/RainWorldAndroid/tree/e28ff541c3281f18a088ae221b93d3261f3a7d9f"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "312520"
+      ],
+      "title": "Rain World",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
       "build": {
         "architecture": "aarch64-linux-gnu",
         "files": [
@@ -525,6 +3385,314 @@
       ],
       "title": "Raptor: Call of the Shadows (1994 Classic Edition)",
       "verification": "guest_graphics_init"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "ravendroid",
+      "source": {
+        "commit": "97c6a199db5f319e482932dbab001bb01c487d76",
+        "repository": "Sp4wnE/RavenDroid",
+        "tag": "v0.22",
+        "url": "https://github.com/Sp4wnE/RavenDroid/tree/97c6a199db5f319e482932dbab001bb01c487d76"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "636480"
+      ],
+      "title": "RavenField",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "rayman-origins-pc",
+      "source": {
+        "commit": "ec99d78843559fbd816f928bde275dcea7bdc91f",
+        "repository": "BelmanteGu/RaymanOriginsPCRecomp",
+        "tag": "v1.3.1",
+        "url": "https://github.com/BelmanteGu/RaymanOriginsPCRecomp/tree/ec99d78843559fbd816f928bde275dcea7bdc91f"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "207490"
+      ],
+      "title": "Rayman Origins",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "re2-recomp",
+      "source": {
+        "commit": "c71a8823290e475508517c2cd9cbee39a538102c",
+        "repository": "RetroWave64/re2-recomp",
+        "tag": "v0.1.0",
+        "url": "https://github.com/RetroWave64/re2-recomp/tree/c71a8823290e475508517c2cd9cbee39a538102c"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "4249110"
+      ],
+      "title": "Resident Evil 2",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "re3-android-evolved",
+      "source": {
+        "commit": "2573ffd9edfbe24859955880c52da9181c94d73e",
+        "repository": "codepdbh/re3-android-port-evolved",
+        "tag": "v1.0.7",
+        "url": "https://github.com/codepdbh/re3-android-port-evolved/tree/2573ffd9edfbe24859955880c52da9181c94d73e"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "12100"
+      ],
+      "title": "Grand Theft Auto III",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "re3-recomp",
+      "source": {
+        "commit": "fe2b7f97cb99574c84a10a97ff04da5f456effdd",
+        "repository": "RetroWave64/re3-recomp",
+        "tag": "v1.3.0",
+        "url": "https://github.com/RetroWave64/re3-recomp/tree/fe2b7f97cb99574c84a10a97ff04da5f456effdd"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "4249120"
+      ],
+      "title": "Resident Evil 3: Nemesis",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "re5-recomp",
+      "source": {
+        "commit": "7930eebc2267f4d7b142a671756a757dca49d06f",
+        "repository": "PedroCavalcanti-coder/RE5-SteamVersion-RecompAndroid",
+        "tag": "v0.2.1",
+        "url": "https://github.com/PedroCavalcanti-coder/RE5-SteamVersion-RecompAndroid/tree/7930eebc2267f4d7b142a671756a757dca49d06f"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "21690"
+      ],
+      "title": "Resident Evil 5: Gold Edition",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "resa-android-evolved",
+      "source": {
+        "commit": "3a2de7c098b110c5aca23e47d348b7d995999f71",
+        "repository": "codepdbh/resa-android-evolved",
+        "tag": "v0.4.1",
+        "url": "https://github.com/codepdbh/resa-android-evolved/tree/3a2de7c098b110c5aca23e47d348b7d995999f71"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "12120"
+      ],
+      "title": "Grand Theft Auto: San Andreas",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "resident-evil-2-android",
+      "source": {
+        "commit": "316a16531a3a5e77cec0fc103b82149538727ffa",
+        "repository": "zwaetschge/resident-evil-2-android",
+        "tag": "v0.3.13",
+        "url": "https://github.com/zwaetschge/resident-evil-2-android/tree/316a16531a3a5e77cec0fc103b82149538727ffa"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "883710"
+      ],
+      "title": "Resident Evil 2 (2019)",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "residentevil1996android",
+      "source": {
+        "commit": "a166ec64239c16c8648ff5e0510225ae5bdadbf7",
+        "repository": "RE4LeonMeow/ResidentEvil1996Android",
+        "tag": "v1.11",
+        "url": "https://github.com/RE4LeonMeow/ResidentEvil1996Android/tree/a166ec64239c16c8648ff5e0510225ae5bdadbf7"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "4249100"
+      ],
+      "title": "Resident Evil 1",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "return-to-castle-wolfenstein-3drtcw-pc-windows",
+      "source": {
+        "commit": "a96888bbd3c1ac42e7300d2526c4f71194371ed2",
+        "repository": "Noneawe/3DsbsRTCW",
+        "tag": "v0.1",
+        "url": "https://github.com/Noneawe/3DsbsRTCW/tree/a96888bbd3c1ac42e7300d2526c4f71194371ed2"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "9010"
+      ],
+      "title": "Return to Castle Wolfenstein (3DRTCW)",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "revc-enhanced",
+      "source": {
+        "commit": "f8fea9709a8f3a32de65ac1035f40d253428ad77",
+        "repository": "codepdbh/revc-android-port-evolved",
+        "tag": "v1.0.11",
+        "url": "https://github.com/codepdbh/revc-android-port-evolved/tree/f8fea9709a8f3a32de65ac1035f40d253428ad77"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "12110"
+      ],
+      "title": "Grand Theft Auto: Vice City",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "rimdroid",
+      "source": {
+        "commit": "2267dc40a586bcecf60a1851e498734c88f926e7",
+        "repository": "udarmolota/RimDroid",
+        "tag": "0.3.4",
+        "url": "https://github.com/udarmolota/RimDroid/tree/2267dc40a586bcecf60a1851e498734c88f926e7"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "294100"
+      ],
+      "title": "RimWorld",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "rota-bend-gravity-pc-windows",
+      "source": {
+        "commit": "a9b33ac127d4e8f1e965a483172561f8b8baaced",
+        "repository": "HarmonyHoney/ROTA",
+        "tag": "2026.03.12",
+        "url": "https://github.com/HarmonyHoney/ROTA/tree/a9b33ac127d4e8f1e965a483172561f8b8baaced"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "1993830"
+      ],
+      "title": "ROTA: Bend Gravity",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "schedule-1-android",
+      "source": {
+        "commit": "6103a84875f7f1ec8271096e977cffd8ae497e92",
+        "repository": "zwaetschge/schedule-1-android",
+        "tag": "v0.4.10",
+        "url": "https://github.com/zwaetschge/schedule-1-android/tree/6103a84875f7f1ec8271096e977cffd8ae497e92"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "3164500"
+      ],
+      "title": "Schedule I",
+      "verification": "unverified"
     },
     {
       "aliases": [],
@@ -597,6 +3765,204 @@
       "verification": "unverified"
     },
     {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "shattered-pixel-dungeon-pc-windows",
+      "source": {
+        "commit": "0fbf411d7e785c4cd99e2459d5361e2c534d65f6",
+        "repository": "00-Evan/shattered-pixel-dungeon",
+        "tag": "v4.0.3",
+        "url": "https://github.com/00-Evan/shattered-pixel-dungeon/tree/0fbf411d7e785c4cd99e2459d5361e2c534d65f6"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "1769170"
+      ],
+      "title": "Shattered Pixel Dungeon",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "shovelknight-pc",
+      "source": {
+        "commit": "126c1990c5e78d31fab03a23e9f3c9d7ae5dc560",
+        "repository": "BelmanteGu/ShovelKnight-PC",
+        "tag": "v1.0",
+        "url": "https://github.com/BelmanteGu/ShovelKnight-PC/tree/126c1990c5e78d31fab03a23e9f3c9d7ae5dc560"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "250760"
+      ],
+      "title": "shovel knight treasure trove",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "silksong-android",
+      "source": {
+        "commit": "5494e4b66ca124f74a0263c3ffe1320cd471a35e",
+        "repository": "jakobkhansen/SilksongAndroid",
+        "tag": "v2.4.0",
+        "url": "https://github.com/jakobkhansen/SilksongAndroid/tree/5494e4b66ca124f74a0263c3ffe1320cd471a35e"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "1030300"
+      ],
+      "title": "Hollow Knight: Silksong",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "simpsons-hit-and-run",
+      "source": {
+        "commit": "2dca8ce71e030413074d728a1df8bc0501ccbd45",
+        "repository": "Carlox33/The-Simpsons-Hit-and-Run-Android",
+        "tag": "v0.94",
+        "url": "https://github.com/Carlox33/The-Simpsons-Hit-and-Run-Android/tree/2dca8ce71e030413074d728a1df8bc0501ccbd45"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "4231510"
+      ],
+      "title": "The Simpsons: Hit & Run",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "sims-legacy-android",
+      "source": {
+        "commit": "b27e49dc5558ecdb735f1f4d7c6062ddc0f83a0c",
+        "repository": "zwaetschge/sims-legacy-android",
+        "tag": "v0.1.1-lazy",
+        "url": "https://github.com/zwaetschge/sims-legacy-android/tree/b27e49dc5558ecdb735f1f4d7c6062ddc0f83a0c"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "3314060"
+      ],
+      "title": "The Sims: Legacy Collection",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "singularity-recompiled",
+      "source": {
+        "commit": "94e85d845be08639ae0890ebb07ba9f9c8e8af84966418629b84f8398b56b73b",
+        "repository": "cosmo-jar/Singularity-recompiled",
+        "tag": "0.2.16",
+        "url": "https://github.com/cosmo-jar/Singularity-recompiled/tree/94e85d845be08639ae0890ebb07ba9f9c8e8af84966418629b84f8398b56b73b"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "42670"
+      ],
+      "title": "Singularity",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "skyrim-android",
+      "source": {
+        "commit": "70700b03ac6ec44130383bbc1bfb225788449f09",
+        "repository": "ttom795/Skyrim_Android",
+        "tag": "0.60.1",
+        "url": "https://github.com/ttom795/Skyrim_Android/tree/70700b03ac6ec44130383bbc1bfb225788449f09"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "72850"
+      ],
+      "title": "Elder Scrolls V : Skyrim",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "slaytheamethystmodded",
+      "source": {
+        "commit": "2c25e9bffe8b73cf4cb6b0df18b9ee7375003112",
+        "repository": "ModinMobileSTS/SlayTheAmethystModded",
+        "tag": "v1.6.9",
+        "url": "https://github.com/ModinMobileSTS/SlayTheAmethystModded/tree/2c25e9bffe8b73cf4cb6b0df18b9ee7375003112"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "646570"
+      ],
+      "title": "Slay the Spire",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "sonic-cd-rsdkv3",
+      "source": {
+        "commit": "6ecf9590d1610a79f09c047d3d3789a1ffac2eea",
+        "repository": "RSDKModding/RSDKv3-Decompilation",
+        "tag": "1.3.3",
+        "url": "https://github.com/RSDKModding/RSDKv3-Decompilation/tree/6ecf9590d1610a79f09c047d3d3789a1ffac2eea"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "200940"
+      ],
+      "title": "Sonic CD",
+      "verification": "unverified"
+    },
+    {
       "aliases": [
         "Sonic Mania (RSDKv5)"
       ],
@@ -641,6 +4007,380 @@
       "aliases": [],
       "build": null,
       "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "space-rangers-hd",
+      "source": {
+        "commit": "0d4b3fa2ed0be0795aa1ceef3f5c6970dfd4f7d0",
+        "repository": "pakompom/SpaceRangersHD_FPC",
+        "tag": "build-20261212-155340-0d4b3fa2ed0b",
+        "url": "https://github.com/pakompom/SpaceRangersHD_FPC/tree/0d4b3fa2ed0be0795aa1ceef3f5c6970dfd4f7d0"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "214730"
+      ],
+      "title": "Space Rangers HD: A War Apart",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "space-station-14-mobile",
+      "source": {
+        "commit": "dc4cbf1a234c388ca841a8981551fc726a5d23d0",
+        "repository": "SolomonNumb1/space-station-14-mobile",
+        "tag": "v1.5.1",
+        "url": "https://github.com/SolomonNumb1/space-station-14-mobile/tree/dc4cbf1a234c388ca841a8981551fc726a5d23d0"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "1255460"
+      ],
+      "title": "Space Station 14",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "spore-re",
+      "source": {
+        "commit": "772b89072d9e6873a1564ca60c49ba5c23ede294",
+        "repository": "VinTeRuS/spore-re",
+        "tag": "v0.1.1",
+        "url": "https://github.com/VinTeRuS/spore-re/tree/772b89072d9e6873a1564ca60c49ba5c23ede294"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "17390"
+      ],
+      "title": "Spore",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "stormdroid",
+      "source": {
+        "commit": "5f73eb12d83b3b564efb1418e39fac62091cdda6",
+        "repository": "udarmolota/StormDroid",
+        "tag": "0.1.2",
+        "url": "https://github.com/udarmolota/StormDroid/tree/5f73eb12d83b3b564efb1418e39fac62091cdda6"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "1336490"
+      ],
+      "title": "Against the Storm",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "street-legal-racing-redline-pc-windows",
+      "source": {
+        "commit": "cb3820b6323e86b95b462e05f0c7ddf831ed87ef",
+        "repository": "nedobylskiy/SLRR_rev",
+        "tag": "latest",
+        "url": "https://github.com/nedobylskiy/SLRR_rev/tree/cb3820b6323e86b95b462e05f0c7ddf831ed87ef"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "497180"
+      ],
+      "title": "Street Legal Racing: Redline",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "sts2-mobile",
+      "source": {
+        "commit": "2dbcc7b0b2643625c76e3242e864a8240b808071",
+        "repository": "ModinMobileSTS/Sts2MobileLauncher",
+        "tag": "v0.1.15",
+        "url": "https://github.com/ModinMobileSTS/Sts2MobileLauncher/tree/2dbcc7b0b2643625c76e3242e864a8240b808071"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "2868840"
+      ],
+      "title": "Slay the Spire 2",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "supaplex",
+      "source": {
+        "commit": "2458f7805adeeb8ba5790f95a9ccef63e9b845db",
+        "repository": "SlopPort/supaplex-android",
+        "tag": "v1.4",
+        "url": "https://github.com/SlopPort/supaplex-android/tree/2458f7805adeeb8ba5790f95a9ccef63e9b845db"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "833140"
+      ],
+      "title": "Supaplex",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "superhot",
+      "source": {
+        "commit": "4c4129979d38018851a4651a6f06676ca1a4ea77",
+        "repository": "zwaetschge/superhot-android",
+        "tag": "v0.1.2",
+        "url": "https://github.com/zwaetschge/superhot-android/tree/4c4129979d38018851a4651a6f06676ca1a4ea77"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "322500"
+      ],
+      "title": "SUPERHOT",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "syxdroid",
+      "source": {
+        "commit": "88b8cb3ab8e9b027f08e9a552ac5f04aa3b2e01f",
+        "repository": "shagaabi/SyxDroid",
+        "tag": "v1.0.5",
+        "url": "https://github.com/shagaabi/SyxDroid/tree/88b8cb3ab8e9b027f08e9a552ac5f04aa3b2e01f"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "1162750"
+      ],
+      "title": "Songs of Syx",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "t6requiem-apk",
+      "source": {
+        "commit": "f1776e3b9ea91b827fa8427618d2b3c72a1af06a",
+        "repository": "SoldadoGhost/T6Requiem-APK",
+        "tag": "v2.4.1-beta",
+        "url": "https://github.com/SoldadoGhost/T6Requiem-APK/tree/f1776e3b9ea91b827fa8427618d2b3c72a1af06a"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "202970"
+      ],
+      "title": "Call of Duty: Black Ops 2",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "team-fortress-classic-tf15-client-pc-windows",
+      "source": {
+        "commit": "cba4f956b34f4570b78350355dcc98aa8e0d908d",
+        "repository": "Velaron/tf15-client",
+        "tag": "continuous",
+        "url": "https://github.com/Velaron/tf15-client/tree/cba4f956b34f4570b78350355dcc98aa8e0d908d"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "20"
+      ],
+      "title": "Team Fortress Classic (TF15-Client)",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "the-cabin-factory-android",
+      "source": {
+        "commit": "61d41c60a7cab36378d2e982dec069607fe50c56",
+        "repository": "zwaetschge/the-cabin-factory-android",
+        "tag": "v0.1.3",
+        "url": "https://github.com/zwaetschge/the-cabin-factory-android/tree/61d41c60a7cab36378d2e982dec069607fe50c56"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "3311740"
+      ],
+      "title": "The Cabin Factory",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "the-jolly-gang-s-misadventures-in-africa-android-port",
+      "source": {
+        "commit": "302b0cee9e15c1534a6a46f96802b80e23c3fb5b",
+        "repository": "base64E/The-Jolly-Gang-s-Misadventures-in-Africa-Android-port",
+        "tag": "0.7",
+        "url": "https://github.com/base64E/The-Jolly-Gang-s-Misadventures-in-Africa-Android-port/tree/302b0cee9e15c1534a6a46f96802b80e23c3fb5b"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "1048920"
+      ],
+      "title": "The Jolly Gang's Misadventures in Africa",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "thor-halflife",
+      "source": {
+        "commit": "2952a84392e6238d2066b34fa5c8edb7b7caa153",
+        "repository": "harmssi/thor-halflife",
+        "tag": "v0.2.0",
+        "url": "https://github.com/harmssi/thor-halflife/tree/2952a84392e6238d2066b34fa5c8edb7b7caa153"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "70"
+      ],
+      "title": "Half-Life",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "thor-raider-1-3",
+      "source": {
+        "commit": "adadd3251cd911277bb05f19788d36bb55c70a08",
+        "repository": "NiceKaleido/Thor-Raider-1-3",
+        "tag": "v1.0.0",
+        "url": "https://github.com/NiceKaleido/Thor-Raider-1-3/tree/adadd3251cd911277bb05f19788d36bb55c70a08"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "2478970"
+      ],
+      "title": "Tomb Raider I-III Remastered Collection",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "tiberian-dawn",
+      "source": {
+        "commit": "f80b8aef0877ed0fc6ca7ca5771f4ca217327c6c",
+        "repository": "Cesarus85/Tiberian-Dawn-for-Android-and-Meta-Quest",
+        "tag": "v0.2.3-preview.20",
+        "url": "https://github.com/Cesarus85/Tiberian-Dawn-for-Android-and-Meta-Quest/tree/f80b8aef0877ed0fc6ca7ca5771f4ca217327c6c"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "2229830"
+      ],
+      "title": "Command & Conquer",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "timegateclassicreborn",
+      "source": {
+        "commit": "bdf1b2df771cdef873c9257460d9a1b2e03497fc",
+        "repository": "nayo186/TimeGateClassicReborn",
+        "tag": "v1.0.8",
+        "url": "https://github.com/nayo186/TimeGateClassicReborn/tree/bdf1b2df771cdef873c9257460d9a1b2e03497fc"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "781280"
+      ],
+      "title": "Time Gate: Knight's Chase",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
         "reason": "Distribution review pending. Original game data required at runtime.",
         "status": "not_reviewed"
       },
@@ -663,6 +4403,270 @@
       "aliases": [],
       "build": null,
       "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "tml-pocket-launcher",
+      "source": {
+        "commit": "7c7e7595f8c293bbad3c78d006169b951a4260ab",
+        "repository": "FireworkSky/tML-Pocket-Launcher",
+        "tag": "v0.2.0",
+        "url": "https://github.com/FireworkSky/tML-Pocket-Launcher/tree/7c7e7595f8c293bbad3c78d006169b951a4260ab"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "105600"
+      ],
+      "title": "Terraria",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "torchlight-torchlight-rekindled-pc-windows",
+      "source": {
+        "commit": "aea47fe30b786c6c9f7286ac20afded9699cad57",
+        "repository": "GreenSwampDweller/torchlight-rekindled",
+        "tag": "1.2.1",
+        "url": "https://github.com/GreenSwampDweller/torchlight-rekindled/tree/aea47fe30b786c6c9f7286ac20afded9699cad57"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "41500"
+      ],
+      "title": "Torchlight",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "trackmania-turbo-android",
+      "source": {
+        "commit": "07fb7e58f87dbea2ecbfe4f303bb9b8688798ef7",
+        "repository": "zwaetschge/trackmania-turbo-android",
+        "tag": "v0.15.8",
+        "url": "https://github.com/zwaetschge/trackmania-turbo-android/tree/07fb7e58f87dbea2ecbfe4f303bb9b8688798ef7"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "375900"
+      ],
+      "title": "Trackmania Turbo",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "twicebaked",
+      "source": {
+        "commit": "ae012db10981dca52dd369f908e129bf4fcc7d0d",
+        "repository": "minic00pers/TwiceBaked",
+        "tag": "v0.2.1",
+        "url": "https://github.com/minic00pers/TwiceBaked/tree/ae012db10981dca52dd369f908e129bf4fcc7d0d"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "1942280"
+      ],
+      "title": "Brotato",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "ultima5",
+      "source": {
+        "commit": "d3fd282c7b788773788363dcbdf79b259598164f",
+        "repository": "synthwave-pixel/ultima5",
+        "tag": "v1.1.260",
+        "url": "https://github.com/synthwave-pixel/ultima5/tree/d3fd282c7b788773788363dcbdf79b259598164f"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "3067520"
+      ],
+      "title": "Ultima V: Warriors of Destiny",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "unreal",
+      "source": {
+        "commit": "02195d5e099cdeb2bc4e3b46a05db41b43779bd3",
+        "repository": "Andiweli/Unreal-Android",
+        "tag": "v2.3.1",
+        "url": "https://github.com/Andiweli/Unreal-Android/tree/02195d5e099cdeb2bc4e3b46a05db41b43779bd3"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "13250"
+      ],
+      "title": "Unreal",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "uqm-megamod-archived",
+      "source": {
+        "commit": "4de9df0d5584c16bf267929c2bc12efb206ab8c6",
+        "repository": "JHGuitarFreak/UQM-MegaMod-Archived",
+        "tag": "0.8.0.84",
+        "url": "https://github.com/JHGuitarFreak/UQM-MegaMod-Archived/tree/4de9df0d5584c16bf267929c2bc12efb206ab8c6"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "2645580"
+      ],
+      "title": "The Ur-Quan Masters",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "usf4-pc-recomp",
+      "source": {
+        "commit": "f2023f7d7b8d1438391028b1d9cea2bbbd9f8ef1",
+        "repository": "BelmanteGu/UltraStreetFighterIVPCRecomp",
+        "tag": "v1.0",
+        "url": "https://github.com/BelmanteGu/UltraStreetFighterIVPCRecomp/tree/f2023f7d7b8d1438391028b1d9cea2bbbd9f8ef1"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "45760"
+      ],
+      "title": "Ultra Street Fighter IV",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "ut99",
+      "source": {
+        "commit": "53a2360eb0c0666a73fa9e13735d9b2270cc6e7f",
+        "repository": "Andiweli/UT99-Android",
+        "tag": "v2.3.3",
+        "url": "https://github.com/Andiweli/UT99-Android/tree/53a2360eb0c0666a73fa9e13735d9b2270cc6e7f"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "13240"
+      ],
+      "title": "Unreal Tournament",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "valdroid",
+      "source": {
+        "commit": "5da2aebd6f0796e401c0d8811a447023c6cd99e8",
+        "repository": "udarmolota/ValDroid",
+        "tag": "0.2.2",
+        "url": "https://github.com/udarmolota/ValDroid/tree/5da2aebd6f0796e401c0d8811a447023c6cd99e8"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "892970"
+      ],
+      "title": "Valheim",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "watch-dogs-android",
+      "source": {
+        "commit": "91ff85f9330007a298ea382efb104e84a40eb413",
+        "repository": "zwaetschge/watch-dogs-android",
+        "tag": "v0.1.2-lazy",
+        "url": "https://github.com/zwaetschge/watch-dogs-android/tree/91ff85f9330007a298ea382efb104e84a40eb413"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "243470"
+      ],
+      "title": "Watch_Dogs",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "wildermyth",
+      "source": {
+        "commit": "6f1acbd7cd2cebceec17d938828b92687cf9fdd1",
+        "repository": "hung-eggie-do-covergo/wildermyth-android",
+        "tag": "v0.9.7",
+        "url": "https://github.com/hung-eggie-do-covergo/wildermyth-android/tree/6f1acbd7cd2cebceec17d938828b92687cf9fdd1"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "763890"
+      ],
+      "title": "Wildermyth",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
         "reason": "Distribution review pending. Original game data required at runtime.",
         "status": "not_reviewed"
       },
@@ -679,6 +4683,94 @@
         "2270"
       ],
       "title": "Wolfenstein 3D",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "xash3d-fwgs-cof",
+      "source": {
+        "commit": "0a5520669b0a7c790d1811d9a004f257e4abebf7",
+        "repository": "SiemON-SMX/xash3d-fwgs-COF",
+        "tag": "continuous",
+        "url": "https://github.com/SiemON-SMX/xash3d-fwgs-COF/tree/0a5520669b0a7c790d1811d9a004f257e4abebf7"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "223710"
+      ],
+      "title": "Cry Of Fear",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "zeusdroid",
+      "source": {
+        "commit": "cfe659ef9bbe569099a385dd744fb67bc75551b1",
+        "repository": "mosestyle/ZeusDroid",
+        "tag": "v0.1.30",
+        "url": "https://github.com/mosestyle/ZeusDroid/tree/cfe659ef9bbe569099a385dd744fb67bc75551b1"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "566050"
+      ],
+      "title": "Zeus: Master of Olympus",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "zomdroid",
+      "source": {
+        "commit": "0d5cbd05f18958cfd8a1a2e3113f2e487788fb73",
+        "repository": "udarmolota/zomdroid",
+        "tag": "v1.5.5",
+        "url": "https://github.com/udarmolota/zomdroid/tree/0d5cbd05f18958cfd8a1a2e3113f2e487788fb73"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "108600"
+      ],
+      "title": "Project Zomboid",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "zuma-deluxe",
+      "source": {
+        "commit": "89a67540f59529ffa7642f734810dce1ef830d37",
+        "repository": "astola-studio/ZumaDeluxeAndroid",
+        "tag": "english-v3",
+        "url": "https://github.com/astola-studio/ZumaDeluxeAndroid/tree/89a67540f59529ffa7642f734810dce1ef830d37"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "3330"
+      ],
+      "title": "Zuma Deluxe",
       "verification": "unverified"
     }
   ],

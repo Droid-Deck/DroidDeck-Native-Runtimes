@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DroidDeck · Android ARM64</title>
+<style>
+*{box-sizing:border-box}body{background:#11151b;color:#edf1f7;font:15px/1.5 system-ui;margin:0 auto;max-width:1340px;padding:3vw}
+header,form,article{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header{justify-content:space-between}h1{font-size:clamp(24px,4vw,40px);letter-spacing:-.04em;margin:4px 0}
+header b,a,output{color:#7fe2c2}p,small{color:#acb9cc;margin:4px 0}small{font-size:13px}
+form{padding:20px 0;position:sticky;top:0;background:#11151b;z-index:1}
+input,select{padding:12px;background:#202833;border:1px solid #3c495c;border-radius:8px;font:inherit;color:inherit;max-width:100%}
+input[type=search]{flex:1;min-width:180px}input[type=checkbox]{accent-color:#7fe2c2}label{white-space:nowrap}
+article{border-top:1px solid #303a49;padding:16px 0;align-items:start;overflow-wrap:anywhere}
+article div{flex:1;min-width:190px}article div:first-child{flex:1.15}
+a{text-decoration:none}a:hover{text-decoration:underline}strong{font-size:17px}
+output{font-weight:650;font-variant-numeric:tabular-nums}code{color:#c4cafc}em{color:#f6c67c;font-style:normal}
+@media(max-width:650px){form{position:static}article div{min-width:100%}article{gap:5px}}
+</style>
+<header><div><b>DROIDDECK &nbsp; / &nbsp; RECOMPS</b><h1>Android ARM64 catalogue</h1></div><output id="count"></output></header>
+<p>Steam IDs identify games. A local package can still fail at launch. Thor results are direct tests unless marked Steam.</p>
+<form onsubmit="return false">
+<input type="search" id="query" aria-label="Search games" placeholder="Search titles, AppIDs, repos or test results">
+<select id="route" aria-label="Adapter"><option value="">All routes</option></select>
+<label><input type="checkbox" id="steam"> Steam match</label>
+<label><input type="checkbox" id="tested"> Thor tested</label>
+</form>
+<main></main>
+<script type="application/json" id="data">__CATALOG__</script>
+<script>
+const $=id=>document.getElementById(id), games=JSON.parse($('data').textContent);
+const ports=games.flatMap(g=>g.ports.map(p=>({...g,...p,ports:undefined}))).sort((a,b)=>a.game.localeCompare(b.game));
+for(const r of [...new Set(ports.map(p=>p.route))].sort()) $('route').add(new Option(r,r));
+function node(parent,tag,text,url){
+ const n=document.createElement(tag);n.textContent=text;if(url)n.href=url;parent.append(n);return n;
+}
+function render(){
+ const hits=ports.filter(p=>(!$('steam').checked||p.steam.length)&&(!$('tested').checked||p.thor)&&
+ (!$('route').value||p.route===$('route').value)&&JSON.stringify(p).toLowerCase().includes($('query').value.toLowerCase().trim()));
+ $('count').textContent=new Set(hits.map(p=>p.id)).size+' listings · '+hits.length+' ports';
+ const list=document.createDocumentFragment();
+ for(const p of hits){
+ const row=node(list,'article',''),title=node(row,'div',''),source=node(row,'div',''),route=node(row,'div',''),test=node(row,'div','');
+ node(title,'strong',p.game);node(title,'p',p.id);
+ for(const id of p.steam)node(title,'a','Steam '+id+' ','https://store.steampowered.com/app/'+id+'/');
+ node(source,'a',p.repo,'https://github.com/'+p.repo);node(source,'p',p.tag);
+ node(source,'small',p.sha256?'SHA-256 · '+p.sha256.slice(0,12):'No archive');
+ node(route,'code',p.route);node(route,'p',p.detail);
+ node(test,p.thor?'em':'small',p.thor||'Untested');
+ }
+ if(!hits.length)node(list,'p','No matching ports. Clear a filter or try another title.');
+ document.querySelector('main').replaceChildren(list);
+}
+document.querySelector('form').oninput=render;render();
+</script></html>

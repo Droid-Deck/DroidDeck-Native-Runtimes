@@ -24,7 +24,7 @@ class RuntimeCatalogTest(unittest.TestCase):
             {"10150", "584400", "517790", "1812390", "285330", "2310", "398000", "38450", "358360"},
             {appid for game in index["games"] for appid in game["steam_appids"]},
         )
-        self.assertTrue(all(len(g["source"]["commit"]) == 40 for g in index["games"]))
+        self.assertTrue(all(len(g["source"]["commit"]) in (40, 64) for g in index["games"]))
 
     def test_index_is_stable_and_preserves_source_build_recipe(self):
         first = json.dumps(make_index(self.catalog), sort_keys=True, indent=2)
@@ -33,6 +33,13 @@ class RuntimeCatalogTest(unittest.TestCase):
         self.assertIn('"recipe": "recipes/10150/build.sh"', first)
         self.assertNotIn("releases/download", first)
         self.assertNotIn(".apk", first)
+
+    def test_metadata_matches_require_corresponding_steam_id(self):
+        steam = next(g["steam"][0] for g in self.catalog["games"]
+                     if g["steam"][0]["evidence"] == "steam_app_metadata")
+        steam["metadata_url"] = "https://api.steamcmd.net/v1/info/0"
+        with self.assertRaisesRegex(CatalogError, "metadata candidate"):
+            validate(self.catalog)
 
     def test_candidate_cannot_claim_recipe_or_distribution(self):
         bad = copy.deepcopy(self.catalog)
