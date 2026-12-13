@@ -1,0 +1,140 @@
+{
+  "games": [
+    {
+      "aliases": [
+        "Caesar 3"
+      ],
+      "build": {
+        "architecture": "aarch64-linux-gnu",
+        "files": [
+          "julius"
+        ],
+        "recipe": "recipes/517790/build.sh",
+        "requires_local_game_files": false
+      },
+      "distribution": {
+        "reason": "ARM64 source build only. Corresponding source packaging, saves and Steam launch integration need review.",
+        "status": "local_only"
+      },
+      "id": "caesar-3",
+      "source": {
+        "commit": "127b5ddb4a80d6fc6b11b19fe8d8c22db2459c78",
+        "repository": "bvschaik/julius",
+        "tag": "v1.8.0",
+        "url": "https://github.com/bvschaik/julius/tree/127b5ddb4a80d6fc6b11b19fe8d8c22db2459c78"
+      },
+      "source_type": "recomp",
+      "status": "buildable",
+      "steam_appids": [
+        "517790"
+      ],
+      "title": "Caesar III"
+    },
+    {
+      "aliases": [
+        "Daggerfall Unity"
+      ],
+      "build": null,
+      "distribution": {
+        "reason": "A Linux runtime recipe and redistribution review are pending.",
+        "status": "not_reviewed"
+      },
+      "id": "daggerfall-unity",
+      "source": {
+        "commit": "0fa65294523a132a0e5389d125f58d6566a1e815",
+        "repository": "Vwing/daggerfall-unity-android",
+        "tag": "v1.1.1.9",
+        "url": "https://github.com/Vwing/daggerfall-unity-android/tree/0fa65294523a132a0e5389d125f58d6566a1e815"
+      },
+      "source_type": "source-port",
+      "status": "candidate",
+      "steam_appids": [
+        "1812390"
+      ],
+      "title": "The Elder Scrolls II: Daggerfall"
+    },
+    {
+      "aliases": [
+        "OpenRCT2",
+        "RollerCoaster Tycoon 2: Triple Thrill Pack"
+      ],
+      "build": null,
+      "distribution": {
+        "reason": "A Linux runtime recipe and redistribution review are pending.",
+        "status": "not_reviewed"
+      },
+      "id": "openrct2",
+      "source": {
+        "commit": "7a2f140c39b66336139468ed0892de1d1b1fc6a0",
+        "repository": "OpenRCT2/OpenRCT2",
+        "tag": "v0.5.8",
+        "url": "https://github.com/OpenRCT2/OpenRCT2/tree/7a2f140c39b66336139468ed0892de1d1b1fc6a0"
+      },
+      "source_type": "source-port",
+      "status": "candidate",
+      "steam_appids": [
+        "285330"
+      ],
+      "title": "RollerCoaster Tycoon 2"
+    },
+    {
+      "aliases": [
+        "Prototype Recomp"
+      ],
+      "build": {
+        "architecture": "aarch64-linux-gnu",
+        "files": [
+          "proto-native",
+          "lib/libdxvk_d3d9.so.0",
+          "lib/libFAudio.so.0",
+          "lib/libstb.so.0"
+        ],
+        "recipe": "recipes/10150/build.sh",
+        "requires_local_game_files": true,
+        "steam_build": "19788432"
+      },
+      "distribution": {
+        "reason": "Game data and generated code are user-provided build inputs. Runtime redistribution rights have not been reviewed.",
+        "status": "local_only"
+      },
+      "id": "prototype",
+      "source": {
+        "commit": "18ba66bd0945e405aaded0de5ff8848a8cd07932",
+        "repository": "Nazatric/ProtoDroid",
+        "tag": "protodroid-v0.15",
+        "url": "https://github.com/Nazatric/ProtoDroid/tree/18ba66bd0945e405aaded0de5ff8848a8cd07932"
+      },
+      "source_type": "recomp",
+      "status": "buildable",
+      "steam_appids": [
+        "10150"
+      ],
+      "title": "Prototype"
+    },
+    {
+      "aliases": [
+        "Sonic Mania (RSDKv5)"
+      ],
+      "build": null,
+      "distribution": {
+        "reason": "A Linux runtime recipe and redistribution review are pending.",
+        "status": "not_reviewed"
+      },
+      "id": "sonic-mania",
+      "source": {
+        "commit": "bd5939658fa9987bd2d4384799cacd57aa432eec",
+        "repository": "RSDKModding/RSDKv5-Decompilation",
+        "tag": "v1.1.1",
+        "url": "https://github.com/RSDKModding/RSDKv5-Decompilation/tree/bd5939658fa9987bd2d4384799cacd57aa432eec"
+      },
+      "source_type": "decomp",
+      "status": "candidate",
+      "steam_appids": [
+        "584400"
+      ],
+      "title": "Sonic Mania"
+    }
+  ],
+  "schema_version": 1,
+  "source_catalog": "https://recompa.app/index.json"
+}

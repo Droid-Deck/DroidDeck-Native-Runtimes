@@ -1,0 +1,66 @@
+# DroidDeck Native runtimes
+
+Linux ARM64 source builds for [DroidDeck](https://github.com/Droid-Deck/DroidDeck)'s
+experimental Steam compatibility tool. The [catalog](catalog/catalog.json) maps
+original Steam games to pinned upstream projects from the Recomps tab. A
+catalog match alone does not imply compatibility. The [index](catalog/index.json)
+lists build and distribution status separately.
+
+## Build Prototype locally
+
+Use the [recipe prerequisites](recipes/10150/README.md) and your own Steam
+installation of build 19788432. Run these commands from the repository root.
+
+```sh
+python3 tools/catalog.py --check
+python3 tools/build.py 10150 --game-dir "/path/to/steamapps/common/Prototype"
+```
+
+The build prints the SHA-256 and filename of an archive in `dist/`. Transfer
+that archive to your own DroidDeck Linux guest. With the native tool installed,
+replace the two placeholders below with the archive path and the checksum
+printed by your build.
+
+```sh
+droiddeck-native 10150 /path/to/runtime.tar.gz --sha256 CHECKSUM
+```
+
+In Steam select Prototype → Properties → Compatibility → DroidDeck Native.
+Steam keeps its original install. Return to Proton by changing the same
+selection. The pilot has separate local saves. Do not rely on cloud sync
+or session snapshots for the local engine.
+
+## Build Julius locally
+
+On ARM64 Ubuntu with CMake, Git and libsdl2-dev, run
+`python3 tools/build.py 517790`. See the [Julius recipe](recipes/517790/)
+for cross compilation. CI builds the executable without proprietary data
+and discards it. Playing requires the original Caesar III files. Steam
+launch support is pending because Julius writes saves into its data directory.
+
+## Distribution
+
+Prototype involves statically translated game code. Keep the resulting
+archive local. No game files, generated translations, or runtime binaries
+are checked in here. The catalog workflow uploads only metadata. A future
+public runtime must have a data-free build, an approved distribution review
+including upstream license obligations, and a matching release pin in the
+app. The app verifies the pinned archive digest before installing anything.
+
+## Development
+
+1. Check the original game ID, upstream tag and resolved source commit.
+   Document the evidence in the [catalog](catalog/README.md).
+2. Add an isolated recipe under `recipes/APPID/build.sh`. Declare only
+   necessary Linux ARM64 executables and shared libraries. Build output
+   must go into the directory passed as the final argument.
+3. Regenerate the index and run the checks.
+
+```sh
+python3 tools/catalog.py --output catalog/index.json
+python3 -m unittest discover -s tests -v
+```
+
+The packager emits a deterministic archive for identical input files. It
+rejects links, missing files and unexpected ELF architectures. Changes to
+source pins or build flags can still change the executable bytes.

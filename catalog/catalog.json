@@ -1,0 +1,189 @@
+{
+  "schema_version": 1,
+  "catalog_source": {
+    "name": "DroidDeck Recomps",
+    "url": "https://recompa.app/index.json",
+    "checked_at": "2026-12-12"
+  },
+  "steam_id_evidence": "Each Steam ID is cross-referenced with its canonical Steam store page. IDs represent the original PC game; the Android recomp or port is not a Steam app.",
+  "games": [
+    {
+      "id": "prototype",
+      "catalog_id": "proto-re",
+      "title": "Prototype",
+      "aliases": ["Prototype Recomp"],
+      "source_type": "recomp",
+      "source": {
+        "repository": "Nazatric/ProtoDroid",
+        "tag": "protodroid-v0.15",
+        "commit": "18ba66bd0945e405aaded0de5ff8848a8cd07932",
+        "url": "https://github.com/Nazatric/ProtoDroid/tree/18ba66bd0945e405aaded0de5ff8848a8cd07932"
+      },
+      "steam": [
+        {
+          "appid": "10150",
+          "title": "Prototype",
+          "store_url": "https://store.steampowered.com/app/10150/Prototype/",
+          "evidence": "verified_store_page"
+        }
+      ],
+      "status": "buildable",
+      "build": {
+        "recipe": "recipes/10150/build.sh",
+        "files": ["proto-native", "lib/libdxvk_d3d9.so.0", "lib/libFAudio.so.0", "lib/libstb.so.0"],
+        "architecture": "aarch64-linux-gnu",
+        "requires_local_game_files": true,
+        "steam_build": "19788432"
+      },
+      "distribution": {
+        "status": "local_only",
+        "reason": "Game data and generated code are user-provided build inputs. Runtime redistribution rights have not been reviewed."
+      },
+      "evidence": {
+        "catalog": "https://recompa.app/index.json",
+        "entry": "ports[id=proto-re]",
+        "source_path": "ports[id=proto-re].forks[repo=Nazatric/ProtoDroid].release.tag",
+        "steam_path": "https://store.steampowered.com/app/10150/Prototype/",
+        "notes": "Build was tested against the Thor installation. Steam cloud save compatibility was not tested."
+      }
+    },
+    {
+      "id": "sonic-mania",
+      "catalog_id": "sonic-mania",
+      "title": "Sonic Mania",
+      "aliases": ["Sonic Mania (RSDKv5)"],
+      "source_type": "decomp",
+      "source": {
+        "repository": "RSDKModding/RSDKv5-Decompilation",
+        "tag": "v1.1.1",
+        "commit": "bd5939658fa9987bd2d4384799cacd57aa432eec",
+        "url": "https://github.com/RSDKModding/RSDKv5-Decompilation/tree/bd5939658fa9987bd2d4384799cacd57aa432eec"
+      },
+      "steam": [
+        {
+          "appid": "584400",
+          "title": "Sonic Mania",
+          "store_url": "https://store.steampowered.com/app/584400/SONIC_MANIA/",
+          "evidence": "verified_store_page"
+        }
+      ],
+      "status": "candidate",
+      "build": null,
+      "distribution": {
+        "status": "not_reviewed",
+        "reason": "A Linux runtime recipe and redistribution review are pending."
+      },
+      "evidence": {
+        "catalog": "https://recompa.app/index.json",
+        "entry": "ports[id=sonic-mania]",
+        "source_path": "ports[id=sonic-mania].upstream",
+        "steam_path": "https://store.steampowered.com/app/584400/SONIC_MANIA/",
+        "notes": "Recompa classifies this entry as a decompilation."
+      }
+    },
+    {
+      "id": "caesar-3",
+      "catalog_id": "julius",
+      "title": "Caesar III",
+      "aliases": ["Caesar 3"],
+      "source_type": "recomp",
+      "source": {
+        "repository": "bvschaik/julius",
+        "tag": "v1.8.0",
+        "commit": "127b5ddb4a80d6fc6b11b19fe8d8c22db2459c78",
+        "url": "https://github.com/bvschaik/julius/tree/127b5ddb4a80d6fc6b11b19fe8d8c22db2459c78"
+      },
+      "steam": [
+        {
+          "appid": "517790",
+          "title": "Caesar III",
+          "store_url": "https://store.steampowered.com/app/517790/Caesar_3/",
+          "evidence": "verified_store_page"
+        }
+      ],
+      "status": "buildable",
+      "build": {
+        "recipe": "recipes/517790/build.sh",
+        "files": ["julius"],
+        "architecture": "aarch64-linux-gnu",
+        "requires_local_game_files": false
+      },
+      "distribution": {
+        "status": "local_only",
+        "reason": "ARM64 source build only. Corresponding source packaging, saves and Steam launch integration need review."
+      },
+      "evidence": {
+        "catalog": "https://recompa.app/index.json",
+        "entry": "ports[id=julius]",
+        "source_path": "ports[id=julius].forks[repo=bvschaik/julius].release.tag",
+        "steam_path": "https://store.steampowered.com/app/517790/Caesar_3/"
+      }
+    },
+    {
+      "id": "daggerfall-unity",
+      "catalog_id": "daggerfall-unity",
+      "title": "The Elder Scrolls II: Daggerfall",
+      "aliases": ["Daggerfall Unity"],
+      "source_type": "source-port",
+      "source": {
+        "repository": "Vwing/daggerfall-unity-android",
+        "tag": "v1.1.1.9",
+        "commit": "0fa65294523a132a0e5389d125f58d6566a1e815",
+        "url": "https://github.com/Vwing/daggerfall-unity-android/tree/0fa65294523a132a0e5389d125f58d6566a1e815"
+      },
+      "steam": [
+        {
+          "appid": "1812390",
+          "title": "The Elder Scrolls II: Daggerfall",
+          "store_url": "https://store.steampowered.com/app/1812390/The_Elder_Scrolls_II_Daggerfall/",
+          "evidence": "verified_store_page"
+        }
+      ],
+      "status": "candidate",
+      "build": null,
+      "distribution": {
+        "status": "not_reviewed",
+        "reason": "A Linux runtime recipe and redistribution review are pending."
+      },
+      "evidence": {
+        "catalog": "https://recompa.app/index.json",
+        "entry": "ports[id=daggerfall-unity]",
+        "source_path": "ports[id=daggerfall-unity].forks[repo=Vwing/daggerfall-unity-android].release.tag",
+        "steam_path": "https://store.steampowered.com/app/1812390/The_Elder_Scrolls_II_Daggerfall/"
+      }
+    },
+    {
+      "id": "openrct2",
+      "catalog_id": "openrct2",
+      "title": "RollerCoaster Tycoon 2",
+      "aliases": ["OpenRCT2", "RollerCoaster Tycoon 2: Triple Thrill Pack"],
+      "source_type": "source-port",
+      "source": {
+        "repository": "OpenRCT2/OpenRCT2",
+        "tag": "v0.5.8",
+        "commit": "7a2f140c39b66336139468ed0892de1d1b1fc6a0",
+        "url": "https://github.com/OpenRCT2/OpenRCT2/tree/7a2f140c39b66336139468ed0892de1d1b1fc6a0"
+      },
+      "steam": [
+        {
+          "appid": "285330",
+          "title": "RollerCoaster Tycoon 2: Triple Thrill Pack",
+          "store_url": "https://store.steampowered.com/app/285330/RollerCoaster_Tycoon_2_Triple_Thrill_Pack/",
+          "evidence": "verified_store_page"
+        }
+      ],
+      "status": "candidate",
+      "build": null,
+      "distribution": {
+        "status": "not_reviewed",
+        "reason": "A Linux runtime recipe and redistribution review are pending."
+      },
+      "evidence": {
+        "catalog": "https://recompa.app/index.json",
+        "entry": "ports[id=openrct2]",
+        "source_path": "ports[id=openrct2].upstream",
+        "steam_path": "https://store.steampowered.com/app/285330/RollerCoaster_Tycoon_2_Triple_Thrill_Pack/"
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+/dist/
+*.tar.gz
+*.so
+*.so.*
+*.dll
+*.exe
+*.apk
+*.rcf
+*.p3d
+proto-native
+julius

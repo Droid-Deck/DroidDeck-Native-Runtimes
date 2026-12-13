@@ -1,0 +1,32 @@
+name: Validate native runtimes
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  catalog:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s tests -v
+      - run: |
+          python3 tools/catalog.py --output "$RUNNER_TEMP/index.json"
+          diff -u catalog/index.json "$RUNNER_TEMP/index.json"
+          for recipe in recipes/*/build.sh; do bash -n "$recipe"; done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: steam-native-index
+          path: catalog/index.json
+          if-no-files-found: error
+  julius:
+    needs: catalog
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: sudo apt-get update && sudo apt-get install -y cmake libsdl2-dev
+      - run: python3 tools/build.py 517790
+      - run: tar -tzf dist/517790-*-aarch64.tar.gz | grep -Fx julius
