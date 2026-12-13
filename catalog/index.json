@@ -28,7 +28,30 @@
       "steam_appids": [
         "517790"
       ],
-      "title": "Caesar III"
+      "title": "Caesar III",
+      "verification": "guest_usage"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "Distribution review pending. Original game data required at runtime.",
+        "status": "not_reviewed"
+      },
+      "id": "carpocalypse2",
+      "source": {
+        "commit": "dbe50604a21df448b4a93086d2e5f0d182829a40",
+        "repository": "Link4Electronics/Carpocalypse2",
+        "tag": "0.81",
+        "url": "https://github.com/Link4Electronics/Carpocalypse2/tree/dbe50604a21df448b4a93086d2e5f0d182829a40"
+      },
+      "source_type": "source-port",
+      "status": "candidate",
+      "steam_appids": [
+        "282030"
+      ],
+      "title": "Carmageddon 2: Carpocalypse Now",
+      "verification": "unverified"
     },
     {
       "aliases": [
@@ -51,7 +74,288 @@
       "steam_appids": [
         "1812390"
       ],
-      "title": "The Elder Scrolls II: Daggerfall"
+      "title": "The Elder Scrolls II: Daggerfall",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [
+        "DOOM (1993)",
+        "DOOM II: Hell on Earth",
+        "Crispy Doom"
+      ],
+      "build": {
+        "architecture": "aarch64-linux-gnu",
+        "files": [
+          "crispy-doom"
+        ],
+        "recipe": "recipes/2280/build.sh",
+        "requires_local_game_files": false
+      },
+      "distribution": {
+        "reason": "Cross-build proof only; target runtime and gameplay validation are pending. User-provided IWAD game data is required and is not included.",
+        "status": "local_only"
+      },
+      "id": "doom",
+      "source": {
+        "commit": "fdeabe4c23a833534b70aa84a22f1685aae7125d",
+        "repository": "fabiangreffrath/crispy-doom",
+        "tag": "crispy-doom-7.2",
+        "url": "https://github.com/fabiangreffrath/crispy-doom/tree/fdeabe4c23a833534b70aa84a22f1685aae7125d"
+      },
+      "source_type": "source-port",
+      "status": "buildable",
+      "steam_appids": [
+        "2280"
+      ],
+      "title": "DOOM + DOOM II",
+      "verification": "guest_version"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "Distribution review pending. Original game data required at runtime.",
+        "status": "not_reviewed"
+      },
+      "id": "ec7wolf",
+      "source": {
+        "commit": "e5b4165c0df1913a759d68fc5d9d85aafad44b38",
+        "repository": "jeddhor/EC7Wolf",
+        "tag": "v1.0-beta324",
+        "url": "https://github.com/jeddhor/EC7Wolf/tree/e5b4165c0df1913a759d68fc5d9d85aafad44b38"
+      },
+      "source_type": "source-port",
+      "status": "candidate",
+      "steam_appids": [
+        "1341890"
+      ],
+      "title": "Corridor 7: Alien Invasion",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "Distribution review pending. Original game data required at runtime.",
+        "status": "not_reviewed"
+      },
+      "id": "ignition",
+      "source": {
+        "commit": "b7244fc104df1d12abf140c5711492f4de681efd",
+        "repository": "xesf/ignition",
+        "tag": "v0.6.2",
+        "url": "https://github.com/xesf/ignition/tree/b7244fc104df1d12abf140c5711492f4de681efd"
+      },
+      "source_type": "source-port",
+      "status": "candidate",
+      "steam_appids": [
+        "577990"
+      ],
+      "title": "Ignition",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "Distribution review pending. Original game data required at runtime.",
+        "status": "not_reviewed"
+      },
+      "id": "ja2-reborn",
+      "source": {
+        "commit": "11e9430b67d788b73f7a57d22166e8b500c23dab",
+        "repository": "ja2-stracciatella/ja2-stracciatella",
+        "tag": "v0.22.1",
+        "url": "https://github.com/ja2-stracciatella/ja2-stracciatella/tree/11e9430b67d788b73f7a57d22166e8b500c23dab"
+      },
+      "source_type": "source-port",
+      "status": "candidate",
+      "steam_appids": [
+        "1620"
+      ],
+      "title": "Jagged Alliance 2 Gold",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": {
+        "architecture": "aarch64-linux-gnu",
+        "archive_sha256": "2035640c8d77ff635199c054855d065442574c1a0eac7e40cf596905a351c2e1",
+        "asset": "lba2cc-0.13.2-linux-aarch64.tar.gz",
+        "files": [
+          "lba2cc"
+        ],
+        "recipe": "recipes/398000/build.sh",
+        "requires_local_game_files": false
+      },
+      "distribution": {
+        "reason": "Distribution review pending. Original game data required at runtime.",
+        "status": "local_only"
+      },
+      "id": "lba2-classic",
+      "source": {
+        "commit": "ebc48ca40eefac261e471bce7fd96db53e1f76e1",
+        "repository": "LBALab/lba2-classic-community",
+        "tag": "v0.13.2",
+        "url": "https://github.com/LBALab/lba2-classic-community/tree/ebc48ca40eefac261e471bce7fd96db53e1f76e1"
+      },
+      "source_type": "source-port",
+      "status": "importable",
+      "steam_appids": [
+        "398000"
+      ],
+      "title": "Little Big Adventure 2",
+      "verification": "guest_usage"
+    },
+    {
+      "aliases": [],
+      "build": {
+        "architecture": "aarch64-linux-gnu",
+        "archive_sha256": "12033aeef1f3106fd97fb818c9f337c2189fa3e3320df344eedfabcf3500fb12",
+        "asset": "mdk-linux-arm64.tar.gz",
+        "files": [
+          "mdk-sdl"
+        ],
+        "recipe": "recipes/38450/build.sh",
+        "requires_local_game_files": false
+      },
+      "distribution": {
+        "reason": "Distribution review pending. Original game data required at runtime.",
+        "status": "local_only"
+      },
+      "id": "mdk-sdl",
+      "source": {
+        "commit": "367cc6fcddf34de3195a0ece71a010deb06820fd",
+        "repository": "nautilusbits/mdk-sdl",
+        "tag": "v2.0.0",
+        "url": "https://github.com/nautilusbits/mdk-sdl/tree/367cc6fcddf34de3195a0ece71a010deb06820fd"
+      },
+      "source_type": "source-port",
+      "status": "importable",
+      "steam_appids": [
+        "38450"
+      ],
+      "title": "MDK",
+      "verification": "guest_usage"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "Distribution review pending. Original game data required at runtime.",
+        "status": "not_reviewed"
+      },
+      "id": "notblood-chosen",
+      "source": {
+        "commit": "b28464b9fc72a940fac41e50286a2d226272d9b8",
+        "repository": "AdrianPol-projects/NotBlood-Chosen",
+        "tag": "v1.4",
+        "url": "https://github.com/AdrianPol-projects/NotBlood-Chosen/tree/b28464b9fc72a940fac41e50286a2d226272d9b8"
+      },
+      "source_type": "source-port",
+      "status": "candidate",
+      "steam_appids": [
+        "299030"
+      ],
+      "title": "Blood: One Unit Whole Blood",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [
+        "Gothic",
+        "OpenGothic"
+      ],
+      "build": null,
+      "distribution": {
+        "reason": "Linux ARM64 build feasibility, local game-data handling, and redistribution rights are pending review.",
+        "status": "not_reviewed"
+      },
+      "id": "opengothic",
+      "source": {
+        "commit": "c7acf79119935d7750dde06edf6c40232bdc8279",
+        "repository": "Solessfir/OpenGothic",
+        "tag": "launcher-0.8.5",
+        "url": "https://github.com/Solessfir/OpenGothic/tree/c7acf79119935d7750dde06edf6c40232bdc8279"
+      },
+      "source_type": "source-port",
+      "status": "candidate",
+      "steam_appids": [
+        "65540",
+        "39510"
+      ],
+      "title": "Gothic I and II",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [
+        "Jedi Knight",
+        "OpenJKDF2"
+      ],
+      "build": null,
+      "distribution": {
+        "reason": "Linux ARM64 build feasibility, local game-data handling, and redistribution rights are pending review.",
+        "status": "not_reviewed"
+      },
+      "id": "openjkdf2-dark-forces-ii",
+      "source": {
+        "commit": "814b684c0d06bbfc6e1121941fc8a9e88e3aede7",
+        "repository": "shinyquagsire23/OpenJKDF2",
+        "tag": "v0.9.9",
+        "url": "https://github.com/shinyquagsire23/OpenJKDF2/tree/814b684c0d06bbfc6e1121941fc8a9e88e3aede7"
+      },
+      "source_type": "source-port",
+      "status": "candidate",
+      "steam_appids": [
+        "32380"
+      ],
+      "title": "STAR WARS Jedi Knight: Dark Forces II",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [
+        "OpenMW"
+      ],
+      "build": null,
+      "distribution": {
+        "reason": "Linux ARM64 build feasibility, local game-data handling, and redistribution rights are pending review.",
+        "status": "not_reviewed"
+      },
+      "id": "openmw-morrowind",
+      "source": {
+        "commit": "07c35f1c54b1ce7b4acf7342d068dfe65131bd86",
+        "repository": "Andiweli/OpenMW-Android",
+        "tag": "0.51.0-23",
+        "url": "https://github.com/Andiweli/OpenMW-Android/tree/07c35f1c54b1ce7b4acf7342d068dfe65131bd86"
+      },
+      "source_type": "source-port",
+      "status": "candidate",
+      "steam_appids": [
+        "22320"
+      ],
+      "title": "The Elder Scrolls III: Morrowind",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "Distribution review pending. Original game data required at runtime.",
+        "status": "not_reviewed"
+      },
+      "id": "openomsi",
+      "source": {
+        "commit": "41d69ab19043656b49d6cad0c34f85f3178503b8",
+        "repository": "openOMSI-org/openOMSI",
+        "tag": "v0.3.52",
+        "url": "https://github.com/openOMSI-org/openOMSI/tree/41d69ab19043656b49d6cad0c34f85f3178503b8"
+      },
+      "source_type": "source-port",
+      "status": "candidate",
+      "steam_appids": [
+        "252530"
+      ],
+      "title": "OMSI 2: Steam Edition",
+      "verification": "unverified"
     },
     {
       "aliases": [
@@ -75,7 +379,57 @@
       "steam_appids": [
         "285330"
       ],
-      "title": "RollerCoaster Tycoon 2"
+      "title": "RollerCoaster Tycoon 2",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [
+        "Transport Tycoon Deluxe"
+      ],
+      "build": null,
+      "distribution": {
+        "reason": "Linux ARM64 build feasibility, local game-data handling, and redistribution rights are pending review.",
+        "status": "not_reviewed"
+      },
+      "id": "openttd",
+      "source": {
+        "commit": "5c5eebcd5c234ee98db20f0fb75ae65452ca63dc",
+        "repository": "pelya/openttd-android",
+        "tag": "1.9.1.77",
+        "url": "https://github.com/pelya/openttd-android/tree/5c5eebcd5c234ee98db20f0fb75ae65452ca63dc"
+      },
+      "source_type": "source-port",
+      "status": "candidate",
+      "steam_appids": [
+        "1536610"
+      ],
+      "title": "OpenTTD",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [
+        "UFO: Enemy Unknown",
+        "OpenXcom"
+      ],
+      "build": null,
+      "distribution": {
+        "reason": "Linux ARM64 build feasibility, local game-data handling, and redistribution rights are pending review.",
+        "status": "not_reviewed"
+      },
+      "id": "openxcom-ufo-defense",
+      "source": {
+        "commit": "04ec4c6b16c036050ebafc4d1f8d881f2a30906d",
+        "repository": "sfalexrog/openxcom-android",
+        "tag": "v0.2",
+        "url": "https://github.com/sfalexrog/openxcom-android/tree/04ec4c6b16c036050ebafc4d1f8d881f2a30906d"
+      },
+      "source_type": "source-port",
+      "status": "candidate",
+      "steam_appids": [
+        "7760"
+      ],
+      "title": "X-COM: UFO Defense",
+      "verification": "unverified"
     },
     {
       "aliases": [
@@ -109,16 +463,164 @@
       "steam_appids": [
         "10150"
       ],
-      "title": "Prototype"
+      "title": "Prototype",
+      "verification": "steam_gameplay"
+    },
+    {
+      "aliases": [],
+      "build": {
+        "architecture": "aarch64-linux-gnu",
+        "archive_sha256": "790986861e1e10df05112986cbcf7beab6d2c43f32527598f3530423ab53634e",
+        "asset": "quake-source-port-v0.2.3-linux-arm64.tar.gz",
+        "files": [
+          "quake-source-port"
+        ],
+        "recipe": "recipes/2310/build.sh",
+        "requires_local_game_files": false
+      },
+      "distribution": {
+        "reason": "Distribution review pending. Original game data required at runtime.",
+        "status": "local_only"
+      },
+      "id": "quake-quake-source-port-ibm-pc-ms-dos",
+      "source": {
+        "commit": "13eaa21c66e5b88a661a5db46944da52c7664e99",
+        "repository": "marcinkoza0922/quake-source-port",
+        "tag": "v0.2.3",
+        "url": "https://github.com/marcinkoza0922/quake-source-port/tree/13eaa21c66e5b88a661a5db46944da52c7664e99"
+      },
+      "source_type": "source-port",
+      "status": "importable",
+      "steam_appids": [
+        "2310"
+      ],
+      "title": "Quake",
+      "verification": "guest_data_prompt"
+    },
+    {
+      "aliases": [],
+      "build": {
+        "architecture": "aarch64-linux-gnu",
+        "files": [
+          "raptor"
+        ],
+        "recipe": "recipes/358360/build.sh",
+        "requires_local_game_files": false
+      },
+      "distribution": {
+        "reason": "Distribution review pending. Original game data required at runtime.",
+        "status": "local_only"
+      },
+      "id": "raptor",
+      "source": {
+        "commit": "746c35a256bfa2afc6732c7923be9e2e777d6bf0",
+        "repository": "skynettx/raptor",
+        "tag": "v0.8.2",
+        "url": "https://github.com/skynettx/raptor/tree/746c35a256bfa2afc6732c7923be9e2e777d6bf0"
+      },
+      "source_type": "source-port",
+      "status": "buildable",
+      "steam_appids": [
+        "358360"
+      ],
+      "title": "Raptor: Call of the Shadows (1994 Classic Edition)",
+      "verification": "guest_graphics_init"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "Distribution review pending. Original game data required at runtime.",
+        "status": "not_reviewed"
+      },
+      "id": "seawolves",
+      "source": {
+        "commit": "149f18342777d23e2fd8f58303edb8db8eb58f9d",
+        "repository": "maxyo/seawolves",
+        "tag": "v1.0.0-alpha.3",
+        "url": "https://github.com/maxyo/seawolves/tree/149f18342777d23e2fd8f58303edb8db8eb58f9d"
+      },
+      "source_type": "source-port",
+      "status": "candidate",
+      "steam_appids": [
+        "223330"
+      ],
+      "title": "Sea Dogs: To Each His Own",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [
+        "Serious Sam TFE"
+      ],
+      "build": null,
+      "distribution": {
+        "reason": "Linux ARM64 build feasibility, local game-data handling, and redistribution rights are pending review.",
+        "status": "not_reviewed"
+      },
+      "id": "serious-sam-tfe",
+      "source": {
+        "commit": "73e53c4faad83d25899d5d5d0090e6cb90eea0d7",
+        "repository": "Skyrimus/Serious-Sam-Android",
+        "tag": "v1.05.3",
+        "url": "https://github.com/Skyrimus/Serious-Sam-Android/tree/73e53c4faad83d25899d5d5d0090e6cb90eea0d7"
+      },
+      "source_type": "source-port",
+      "status": "candidate",
+      "steam_appids": [
+        "41050"
+      ],
+      "title": "Serious Sam Classic: The First Encounter",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [
+        "Serious Sam TSE"
+      ],
+      "build": null,
+      "distribution": {
+        "reason": "Linux ARM64 build feasibility, local game-data handling, and redistribution rights are pending review.",
+        "status": "not_reviewed"
+      },
+      "id": "serious-sam-tse",
+      "source": {
+        "commit": "73e53c4faad83d25899d5d5d0090e6cb90eea0d7",
+        "repository": "Skyrimus/Serious-Sam-Android",
+        "tag": "v1.05.3",
+        "url": "https://github.com/Skyrimus/Serious-Sam-Android/tree/73e53c4faad83d25899d5d5d0090e6cb90eea0d7"
+      },
+      "source_type": "source-port",
+      "status": "candidate",
+      "steam_appids": [
+        "41060"
+      ],
+      "title": "Serious Sam Classic: The Second Encounter",
+      "verification": "unverified"
     },
     {
       "aliases": [
         "Sonic Mania (RSDKv5)"
       ],
-      "build": null,
+      "build": {
+        "architecture": "aarch64-linux-gnu",
+        "files": [
+          "sonic-mania-native",
+          "lib/libogg.so.0",
+          "lib/libtheora.so.1",
+          "lib/libtheoradec.so.2",
+          "lib/libtheoraenc.so.2"
+        ],
+        "game_logic_source": {
+          "commit": "a6daef9262660291bcb52571c52eb57bf19ee60c",
+          "repository": "RSDKModding/Sonic-Mania-Decompilation",
+          "url": "https://github.com/RSDKModding/Sonic-Mania-Decompilation/tree/a6daef9262660291bcb52571c52eb57bf19ee60c"
+        },
+        "recipe": "recipes/584400/build.sh",
+        "requires_local_game_files": false,
+        "steam_build": "3617885"
+      },
       "distribution": {
-        "reason": "A Linux runtime recipe and redistribution review are pending.",
-        "status": "not_reviewed"
+        "reason": "Upstream decompilation licenses prohibit commercial use and require attribution; official Data.rsdk is user-provided; runtime integration and distribution rights need review.",
+        "status": "local_only"
       },
       "id": "sonic-mania",
       "source": {
@@ -128,11 +630,56 @@
         "url": "https://github.com/RSDKModding/RSDKv5-Decompilation/tree/bd5939658fa9987bd2d4384799cacd57aa432eec"
       },
       "source_type": "decomp",
-      "status": "candidate",
+      "status": "buildable",
       "steam_appids": [
         "584400"
       ],
-      "title": "Sonic Mania"
+      "title": "Sonic Mania",
+      "verification": "steam_gameplay"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "Distribution review pending. Original game data required at runtime.",
+        "status": "not_reviewed"
+      },
+      "id": "titanic-godot",
+      "source": {
+        "commit": "c82969419c1a5669daa3981a0d6a2843b5b79d1e",
+        "repository": "itskenny0/titanic-godot",
+        "tag": "v0.8.0",
+        "url": "https://github.com/itskenny0/titanic-godot/tree/c82969419c1a5669daa3981a0d6a2843b5b79d1e"
+      },
+      "source_type": "source-port",
+      "status": "candidate",
+      "steam_appids": [
+        "785480"
+      ],
+      "title": "Titanic: Adventure Out of Time",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "Distribution review pending. Original game data required at runtime.",
+        "status": "not_reviewed"
+      },
+      "id": "wolfenstein-3d-ecwolf-ibm-pc-ms-dos",
+      "source": {
+        "commit": "ca1143ef008869f05c9db112289f561a3c9aa1c3",
+        "repository": "ECWolfEngine/ECWolf",
+        "tag": "1.4.2",
+        "url": "https://github.com/ECWolfEngine/ECWolf/tree/ca1143ef008869f05c9db112289f561a3c9aa1c3"
+      },
+      "source_type": "source-port",
+      "status": "candidate",
+      "steam_appids": [
+        "2270"
+      ],
+      "title": "Wolfenstein 3D",
+      "verification": "unverified"
     }
   ],
   "schema_version": 1,

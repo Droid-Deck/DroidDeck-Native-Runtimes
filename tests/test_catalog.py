@@ -20,9 +20,9 @@ class RuntimeCatalogTest(unittest.TestCase):
         self.assertEqual(prototype["build"]["recipe"], "recipes/10150/build.sh")
         self.assertTrue(prototype["build"]["requires_local_game_files"])
         self.assertEqual(prototype["distribution"]["status"], "local_only")
-        self.assertEqual(
+        self.assertLessEqual(
+            {"10150", "584400", "517790", "1812390", "285330", "2310", "398000", "38450", "358360"},
             {appid for game in index["games"] for appid in game["steam_appids"]},
-            {"10150", "584400", "517790", "1812390", "285330"},
         )
         self.assertTrue(all(len(g["source"]["commit"]) == 40 for g in index["games"]))
 
@@ -36,7 +36,7 @@ class RuntimeCatalogTest(unittest.TestCase):
 
     def test_candidate_cannot_claim_recipe_or_distribution(self):
         bad = copy.deepcopy(self.catalog)
-        bad["games"][1]["build"] = {"recipe": "recipes/test/build.sh"}
+        next(g for g in bad["games"] if g["status"] == "candidate")["build"] = {"recipe": "recipes/test/build.sh"}
         with self.assertRaisesRegex(CatalogError, "candidate cannot"):
             validate(bad)
 

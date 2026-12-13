@@ -1,7 +1,8 @@
 # Steam native runtime catalog
 
-`catalog.json` is a small, reviewed mapping from Steam app IDs to Android
-recompilation and source port projects listed in the DroidDeck Recomps feed.
+`catalog.json` maps Steam app IDs to Android recompilation and source port
+projects from Recompa and Decomp Buddy. [Full coverage](coverage.md) includes
+the projects without a confirmed Steam mapping.
 Steam IDs link to the original PC game. Each mapping has a canonical store
 page as evidence. Source refs point to resolved upstream commits. No Android
 APK URLs or binaries are published in the generated runtime index.
@@ -12,18 +13,21 @@ Status means:
   Linux runtime recipe has been established.
 - `buildable` means a checked-in recipe builds a Linux runtime from pinned
   source. The build record states whether original files are required at build time.
-- `distributable`: build and redistribution rights were reviewed and approved.
+- `importable` means the recipe downloads an upstream Linux ARM64 archive,
+  checks its pinned SHA-256 and extracts an explicitly named executable.
+- `distributable` requires an approved distribution review.
 
-The Prototype recipe runs locally because its generated game code and game
-files remain user inputs. That does not grant rights to redistribute its
-result. Other entries stay candidates until a separate build and license
-review is complete.
+The Prototype recipe checks an installed game DLL and compiles generated
+C already present upstream. Its output stays local. All build and import
+statuses describe packaging only. [Validation](validation.md) records launch
+and gameplay separately.
 
 Validate and emit the stable index with:
 
 ```sh
 python3 tools/catalog.py --check
 python3 tools/catalog.py --output catalog/index.json
+python3 tools/inventory.py
 python3 -m unittest tests.test_catalog -v
 ```
 

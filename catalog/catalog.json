@@ -3,7 +3,8 @@
   "catalog_source": {
     "name": "DroidDeck Recomps",
     "url": "https://recompa.app/index.json",
-    "checked_at": "2026-12-12"
+    "checked_at": "2026-12-13",
+    "secondary_url": "https://tanookistudios.com/decomp-buddy/catalog.json"
   },
   "steam_id_evidence": "Each Steam ID is cross-referenced with its canonical Steam store page. IDs represent the original PC game; the Android recomp or port is not a Steam app.",
   "games": [
@@ -11,7 +12,9 @@
       "id": "prototype",
       "catalog_id": "proto-re",
       "title": "Prototype",
-      "aliases": ["Prototype Recomp"],
+      "aliases": [
+        "Prototype Recomp"
+      ],
       "source_type": "recomp",
       "source": {
         "repository": "Nazatric/ProtoDroid",
@@ -30,7 +33,12 @@
       "status": "buildable",
       "build": {
         "recipe": "recipes/10150/build.sh",
-        "files": ["proto-native", "lib/libdxvk_d3d9.so.0", "lib/libFAudio.so.0", "lib/libstb.so.0"],
+        "files": [
+          "proto-native",
+          "lib/libdxvk_d3d9.so.0",
+          "lib/libFAudio.so.0",
+          "lib/libstb.so.0"
+        ],
         "architecture": "aarch64-linux-gnu",
         "requires_local_game_files": true,
         "steam_build": "19788432"
@@ -45,13 +53,16 @@
         "source_path": "ports[id=proto-re].forks[repo=Nazatric/ProtoDroid].release.tag",
         "steam_path": "https://store.steampowered.com/app/10150/Prototype/",
         "notes": "Build was tested against the Thor installation. Steam cloud save compatibility was not tested."
-      }
+      },
+      "verification": "steam_gameplay"
     },
     {
       "id": "sonic-mania",
       "catalog_id": "sonic-mania",
       "title": "Sonic Mania",
-      "aliases": ["Sonic Mania (RSDKv5)"],
+      "aliases": [
+        "Sonic Mania (RSDKv5)"
+      ],
       "source_type": "decomp",
       "source": {
         "repository": "RSDKModding/RSDKv5-Decompilation",
@@ -67,25 +78,45 @@
           "evidence": "verified_store_page"
         }
       ],
-      "status": "candidate",
-      "build": null,
+      "status": "buildable",
+      "build": {
+        "recipe": "recipes/584400/build.sh",
+        "files": [
+          "sonic-mania-native",
+          "lib/libogg.so.0",
+          "lib/libtheora.so.1",
+          "lib/libtheoradec.so.2",
+          "lib/libtheoraenc.so.2"
+        ],
+        "architecture": "aarch64-linux-gnu",
+        "requires_local_game_files": false,
+        "game_logic_source": {
+          "repository": "RSDKModding/Sonic-Mania-Decompilation",
+          "commit": "a6daef9262660291bcb52571c52eb57bf19ee60c",
+          "url": "https://github.com/RSDKModding/Sonic-Mania-Decompilation/tree/a6daef9262660291bcb52571c52eb57bf19ee60c"
+        },
+        "steam_build": "3617885"
+      },
       "distribution": {
-        "status": "not_reviewed",
-        "reason": "A Linux runtime recipe and redistribution review are pending."
+        "status": "local_only",
+        "reason": "Upstream decompilation licenses prohibit commercial use and require attribution; official Data.rsdk is user-provided; runtime integration and distribution rights need review."
       },
       "evidence": {
         "catalog": "https://recompa.app/index.json",
         "entry": "ports[id=sonic-mania]",
         "source_path": "ports[id=sonic-mania].upstream",
         "steam_path": "https://store.steampowered.com/app/584400/SONIC_MANIA/",
-        "notes": "Recompa classifies this entry as a decompilation."
-      }
+        "notes": "Steam tracked the combined RSDKv5U and Mania AArch64 process on the Thor through Green Hill Zone 1. D-pad movement worked. Keyboard confirmation and pause were needed. Data.rsdk is required at runtime."
+      },
+      "verification": "steam_gameplay"
     },
     {
       "id": "caesar-3",
       "catalog_id": "julius",
       "title": "Caesar III",
-      "aliases": ["Caesar 3"],
+      "aliases": [
+        "Caesar 3"
+      ],
       "source_type": "recomp",
       "source": {
         "repository": "bvschaik/julius",
@@ -104,7 +135,9 @@
       "status": "buildable",
       "build": {
         "recipe": "recipes/517790/build.sh",
-        "files": ["julius"],
+        "files": [
+          "julius"
+        ],
         "architecture": "aarch64-linux-gnu",
         "requires_local_game_files": false
       },
@@ -117,13 +150,16 @@
         "entry": "ports[id=julius]",
         "source_path": "ports[id=julius].forks[repo=bvschaik/julius].release.tag",
         "steam_path": "https://store.steampowered.com/app/517790/Caesar_3/"
-      }
+      },
+      "verification": "guest_usage"
     },
     {
       "id": "daggerfall-unity",
       "catalog_id": "daggerfall-unity",
       "title": "The Elder Scrolls II: Daggerfall",
-      "aliases": ["Daggerfall Unity"],
+      "aliases": [
+        "Daggerfall Unity"
+      ],
       "source_type": "source-port",
       "source": {
         "repository": "Vwing/daggerfall-unity-android",
@@ -150,13 +186,17 @@
         "entry": "ports[id=daggerfall-unity]",
         "source_path": "ports[id=daggerfall-unity].forks[repo=Vwing/daggerfall-unity-android].release.tag",
         "steam_path": "https://store.steampowered.com/app/1812390/The_Elder_Scrolls_II_Daggerfall/"
-      }
+      },
+      "verification": "unverified"
     },
     {
       "id": "openrct2",
       "catalog_id": "openrct2",
       "title": "RollerCoaster Tycoon 2",
-      "aliases": ["OpenRCT2", "RollerCoaster Tycoon 2: Triple Thrill Pack"],
+      "aliases": [
+        "OpenRCT2",
+        "RollerCoaster Tycoon 2: Triple Thrill Pack"
+      ],
       "source_type": "source-port",
       "source": {
         "repository": "OpenRCT2/OpenRCT2",
@@ -183,7 +223,811 @@
         "entry": "ports[id=openrct2]",
         "source_path": "ports[id=openrct2].upstream",
         "steam_path": "https://store.steampowered.com/app/285330/RollerCoaster_Tycoon_2_Triple_Thrill_Pack/"
-      }
+      },
+      "verification": "unverified"
+    },
+    {
+      "id": "mdk-sdl",
+      "catalog_id": "mdk-sdl",
+      "title": "MDK",
+      "aliases": [],
+      "source_type": "source-port",
+      "source": {
+        "repository": "nautilusbits/mdk-sdl",
+        "tag": "v2.0.0",
+        "commit": "367cc6fcddf34de3195a0ece71a010deb06820fd",
+        "url": "https://github.com/nautilusbits/mdk-sdl/tree/367cc6fcddf34de3195a0ece71a010deb06820fd"
+      },
+      "steam": [
+        {
+          "appid": "38450",
+          "title": "MDK",
+          "store_url": "https://store.steampowered.com/app/38450/MDK/",
+          "evidence": "verified_store_page"
+        }
+      ],
+      "status": "importable",
+      "build": {
+        "recipe": "recipes/38450/build.sh",
+        "files": [
+          "mdk-sdl"
+        ],
+        "architecture": "aarch64-linux-gnu",
+        "requires_local_game_files": false,
+        "archive_sha256": "12033aeef1f3106fd97fb818c9f337c2189fa3e3320df344eedfabcf3500fb12",
+        "asset": "mdk-linux-arm64.tar.gz"
+      },
+      "distribution": {
+        "status": "local_only",
+        "reason": "Distribution review pending. Original game data required at runtime."
+      },
+      "evidence": {
+        "catalog": "https://recompa.app/index.json",
+        "entry": "mdk-sdl",
+        "source_path": "nautilusbits/mdk-sdl@v2.0.0",
+        "steam_path": "https://store.steampowered.com/app/38450/MDK/",
+        "notes": "Upstream ARM64 help ran in QEMU. Requires MDKD3D.exe and TRAVERSE/TRAVSPRT.BNI."
+      },
+      "verification": "guest_usage"
+    },
+    {
+      "id": "raptor",
+      "catalog_id": "raptor",
+      "title": "Raptor: Call of the Shadows (1994 Classic Edition)",
+      "aliases": [],
+      "source_type": "source-port",
+      "source": {
+        "repository": "skynettx/raptor",
+        "tag": "v0.8.2",
+        "commit": "746c35a256bfa2afc6732c7923be9e2e777d6bf0",
+        "url": "https://github.com/skynettx/raptor/tree/746c35a256bfa2afc6732c7923be9e2e777d6bf0"
+      },
+      "steam": [
+        {
+          "appid": "358360",
+          "title": "Raptor: Call of the Shadows (1994 Classic Edition)",
+          "store_url": "https://store.steampowered.com/app/358360/Raptor_Call_of_the_Shadows_1994_Classic_Edition/",
+          "evidence": "verified_store_page"
+        }
+      ],
+      "status": "buildable",
+      "build": {
+        "recipe": "recipes/358360/build.sh",
+        "files": [
+          "raptor"
+        ],
+        "architecture": "aarch64-linux-gnu",
+        "requires_local_game_files": false
+      },
+      "distribution": {
+        "status": "local_only",
+        "reason": "Distribution review pending. Original game data required at runtime."
+      },
+      "evidence": {
+        "catalog": "https://recompa.app/index.json",
+        "entry": "raptor",
+        "source_path": "skynettx/raptor@v0.8.2",
+        "steam_path": "https://store.steampowered.com/app/358360/Raptor_Call_of_the_Shadows_1994_Classic_Edition/",
+        "notes": "Cross-compiled. Verify GLB version 1.2+ before launch."
+      },
+      "verification": "guest_graphics_init"
+    },
+    {
+      "id": "quake-quake-source-port-ibm-pc-ms-dos",
+      "catalog_id": "db:quake-quake-source-port-ibm-pc-ms-dos",
+      "title": "Quake",
+      "aliases": [],
+      "source_type": "source-port",
+      "source": {
+        "repository": "marcinkoza0922/quake-source-port",
+        "tag": "v0.2.3",
+        "commit": "13eaa21c66e5b88a661a5db46944da52c7664e99",
+        "url": "https://github.com/marcinkoza0922/quake-source-port/tree/13eaa21c66e5b88a661a5db46944da52c7664e99"
+      },
+      "steam": [
+        {
+          "appid": "2310",
+          "title": "Quake",
+          "store_url": "https://store.steampowered.com/app/2310/Quake/",
+          "evidence": "verified_store_page"
+        }
+      ],
+      "status": "importable",
+      "build": {
+        "recipe": "recipes/2310/build.sh",
+        "files": [
+          "quake-source-port"
+        ],
+        "architecture": "aarch64-linux-gnu",
+        "requires_local_game_files": false,
+        "archive_sha256": "790986861e1e10df05112986cbcf7beab6d2c43f32527598f3530423ab53634e",
+        "asset": "quake-source-port-v0.2.3-linux-arm64.tar.gz"
+      },
+      "distribution": {
+        "status": "local_only",
+        "reason": "Distribution review pending. Original game data required at runtime."
+      },
+      "evidence": {
+        "catalog": "https://tanookistudios.com/decomp-buddy/catalog.json",
+        "entry": "db:quake-quake-source-port-ibm-pc-ms-dos",
+        "source_path": "marcinkoza0922/quake-source-port@v0.2.3",
+        "steam_path": "https://store.steampowered.com/app/2310/Quake/",
+        "notes": "Set QUAKE_BASEDIR to parent of original id1. Enhanced edition data not tested."
+      },
+      "verification": "guest_data_prompt"
+    },
+    {
+      "id": "lba2-classic",
+      "catalog_id": "lba2-classic",
+      "title": "Little Big Adventure 2",
+      "aliases": [],
+      "source_type": "source-port",
+      "source": {
+        "repository": "LBALab/lba2-classic-community",
+        "tag": "v0.13.2",
+        "commit": "ebc48ca40eefac261e471bce7fd96db53e1f76e1",
+        "url": "https://github.com/LBALab/lba2-classic-community/tree/ebc48ca40eefac261e471bce7fd96db53e1f76e1"
+      },
+      "steam": [
+        {
+          "appid": "398000",
+          "title": "Little Big Adventure 2",
+          "store_url": "https://store.steampowered.com/app/398000/Little_Big_Adventure_2/",
+          "evidence": "verified_store_page"
+        }
+      ],
+      "status": "importable",
+      "build": {
+        "recipe": "recipes/398000/build.sh",
+        "files": [
+          "lba2cc"
+        ],
+        "architecture": "aarch64-linux-gnu",
+        "requires_local_game_files": false,
+        "archive_sha256": "2035640c8d77ff635199c054855d065442574c1a0eac7e40cf596905a351c2e1",
+        "asset": "lba2cc-0.13.2-linux-aarch64.tar.gz"
+      },
+      "distribution": {
+        "status": "local_only",
+        "reason": "Distribution review pending. Original game data required at runtime."
+      },
+      "evidence": {
+        "catalog": "https://recompa.app/index.json",
+        "entry": "lba2-classic",
+        "source_path": "LBALab/lba2-classic-community@v0.13.2",
+        "steam_path": "https://store.steampowered.com/app/398000/Little_Big_Adventure_2/",
+        "notes": "Locate lba2.hqr in Common or CommonClassic. Verify saves before enabling Steam."
+      },
+      "verification": "guest_usage"
+    },
+    {
+      "id": "wolfenstein-3d-ecwolf-ibm-pc-ms-dos",
+      "catalog_id": "db:wolfenstein-3d-ecwolf-ibm-pc-ms-dos",
+      "title": "Wolfenstein 3D",
+      "aliases": [],
+      "source_type": "source-port",
+      "source": {
+        "repository": "ECWolfEngine/ECWolf",
+        "tag": "1.4.2",
+        "commit": "ca1143ef008869f05c9db112289f561a3c9aa1c3",
+        "url": "https://github.com/ECWolfEngine/ECWolf/tree/ca1143ef008869f05c9db112289f561a3c9aa1c3"
+      },
+      "steam": [
+        {
+          "appid": "2270",
+          "title": "Wolfenstein 3D",
+          "store_url": "https://store.steampowered.com/app/2270/Wolfenstein_3D/",
+          "evidence": "verified_store_page"
+        }
+      ],
+      "status": "candidate",
+      "build": null,
+      "distribution": {
+        "status": "not_reviewed",
+        "reason": "Distribution review pending. Original game data required at runtime."
+      },
+      "evidence": {
+        "catalog": "https://tanookistudios.com/decomp-buddy/catalog.json",
+        "entry": "db:wolfenstein-3d-ecwolf-ibm-pc-ms-dos",
+        "source_path": "ECWolfEngine/ECWolf@1.4.2",
+        "steam_path": "https://store.steampowered.com/app/2270/Wolfenstein_3D/",
+        "notes": "ECWolf ARM64 Debian package. Runtime needs supporting data in addition to the ELF."
+      },
+      "verification": "unverified"
+    },
+    {
+      "id": "ec7wolf",
+      "catalog_id": "ec7wolf",
+      "title": "Corridor 7: Alien Invasion",
+      "aliases": [],
+      "source_type": "source-port",
+      "source": {
+        "repository": "jeddhor/EC7Wolf",
+        "tag": "v1.0-beta324",
+        "commit": "e5b4165c0df1913a759d68fc5d9d85aafad44b38",
+        "url": "https://github.com/jeddhor/EC7Wolf/tree/e5b4165c0df1913a759d68fc5d9d85aafad44b38"
+      },
+      "steam": [
+        {
+          "appid": "1341890",
+          "title": "Corridor 7: Alien Invasion",
+          "store_url": "https://store.steampowered.com/app/1341890/Corridor_7_Alien_Invasion/",
+          "evidence": "verified_store_page"
+        }
+      ],
+      "status": "candidate",
+      "build": null,
+      "distribution": {
+        "status": "not_reviewed",
+        "reason": "Distribution review pending. Original game data required at runtime."
+      },
+      "evidence": {
+        "catalog": "https://recompa.app/index.json",
+        "entry": "ec7wolf",
+        "source_path": "jeddhor/EC7Wolf@v1.0-beta324",
+        "steam_path": "https://store.steampowered.com/app/1341890/Corridor_7_Alien_Invasion/",
+        "notes": "EC7Wolf ARM64 package requires ec7wolf.pk3 and original data."
+      },
+      "verification": "unverified"
+    },
+    {
+      "id": "carpocalypse2",
+      "catalog_id": "carpocalypse2",
+      "title": "Carmageddon 2: Carpocalypse Now",
+      "aliases": [],
+      "source_type": "source-port",
+      "source": {
+        "repository": "Link4Electronics/Carpocalypse2",
+        "tag": "0.81",
+        "commit": "dbe50604a21df448b4a93086d2e5f0d182829a40",
+        "url": "https://github.com/Link4Electronics/Carpocalypse2/tree/dbe50604a21df448b4a93086d2e5f0d182829a40"
+      },
+      "steam": [
+        {
+          "appid": "282030",
+          "title": "Carmageddon 2: Carpocalypse Now",
+          "store_url": "https://store.steampowered.com/app/282030/Carmageddon_2_Carpocalypse_Now/",
+          "evidence": "verified_store_page"
+        }
+      ],
+      "status": "candidate",
+      "build": null,
+      "distribution": {
+        "status": "not_reviewed",
+        "reason": "Distribution review pending. Original game data required at runtime."
+      },
+      "evidence": {
+        "catalog": "https://recompa.app/index.json",
+        "entry": "carpocalypse2",
+        "source_path": "Link4Electronics/Carpocalypse2@0.81",
+        "steam_path": "https://store.steampowered.com/app/282030/Carmageddon_2_Carpocalypse_Now/",
+        "notes": "Only the AppImage launcher architecture was verified."
+      },
+      "verification": "unverified"
+    },
+    {
+      "id": "openomsi",
+      "catalog_id": "openomsi",
+      "title": "OMSI 2: Steam Edition",
+      "aliases": [],
+      "source_type": "source-port",
+      "source": {
+        "repository": "openOMSI-org/openOMSI",
+        "tag": "v0.3.52",
+        "commit": "41d69ab19043656b49d6cad0c34f85f3178503b8",
+        "url": "https://github.com/openOMSI-org/openOMSI/tree/41d69ab19043656b49d6cad0c34f85f3178503b8"
+      },
+      "steam": [
+        {
+          "appid": "252530",
+          "title": "OMSI 2: Steam Edition",
+          "store_url": "https://store.steampowered.com/app/252530/OMSI_2_Steam_Edition/",
+          "evidence": "verified_store_page"
+        }
+      ],
+      "status": "candidate",
+      "build": null,
+      "distribution": {
+        "status": "not_reviewed",
+        "reason": "Distribution review pending. Original game data required at runtime."
+      },
+      "evidence": {
+        "catalog": "https://recompa.app/index.json",
+        "entry": "openomsi",
+        "source_path": "openOMSI-org/openOMSI@v0.3.52",
+        "steam_path": "https://store.steampowered.com/app/252530/OMSI_2_Steam_Edition/",
+        "notes": "Desktop and server archives exist. Verify client dependencies and original data."
+      },
+      "verification": "unverified"
+    },
+    {
+      "id": "seawolves",
+      "catalog_id": "seawolves",
+      "title": "Sea Dogs: To Each His Own",
+      "aliases": [],
+      "source_type": "source-port",
+      "source": {
+        "repository": "maxyo/seawolves",
+        "tag": "v1.0.0-alpha.3",
+        "commit": "149f18342777d23e2fd8f58303edb8db8eb58f9d",
+        "url": "https://github.com/maxyo/seawolves/tree/149f18342777d23e2fd8f58303edb8db8eb58f9d"
+      },
+      "steam": [
+        {
+          "appid": "223330",
+          "title": "Sea Dogs: To Each His Own",
+          "store_url": "https://store.steampowered.com/app/223330/Sea_Dogs_To_Each_His_Own/",
+          "evidence": "verified_store_page"
+        }
+      ],
+      "status": "candidate",
+      "build": null,
+      "distribution": {
+        "status": "not_reviewed",
+        "reason": "Distribution review pending. Original game data required at runtime."
+      },
+      "evidence": {
+        "catalog": "https://recompa.app/index.json",
+        "entry": "seawolves",
+        "source_path": "maxyo/seawolves@v1.0.0-alpha.3",
+        "steam_path": "https://store.steampowered.com/app/223330/Sea_Dogs_To_Each_His_Own/",
+        "notes": "Alpha build. Steam data version and feature coverage unknown."
+      },
+      "verification": "unverified"
+    },
+    {
+      "id": "titanic-godot",
+      "catalog_id": "titanic-godot",
+      "title": "Titanic: Adventure Out of Time",
+      "aliases": [],
+      "source_type": "source-port",
+      "source": {
+        "repository": "itskenny0/titanic-godot",
+        "tag": "v0.8.0",
+        "commit": "c82969419c1a5669daa3981a0d6a2843b5b79d1e",
+        "url": "https://github.com/itskenny0/titanic-godot/tree/c82969419c1a5669daa3981a0d6a2843b5b79d1e"
+      },
+      "steam": [
+        {
+          "appid": "785480",
+          "title": "Titanic: Adventure Out of Time",
+          "store_url": "https://store.steampowered.com/app/785480/Titanic_Adventure_Out_Of_Time/",
+          "evidence": "verified_store_page"
+        }
+      ],
+      "status": "candidate",
+      "build": null,
+      "distribution": {
+        "status": "not_reviewed",
+        "reason": "Distribution review pending. Original game data required at runtime."
+      },
+      "evidence": {
+        "catalog": "https://recompa.app/index.json",
+        "entry": "titanic-godot",
+        "source_path": "itskenny0/titanic-godot@v0.8.0",
+        "steam_path": "https://store.steampowered.com/app/785480/Titanic_Adventure_Out_Of_Time/",
+        "notes": "Check engine data and Steam file layout before packaging."
+      },
+      "verification": "unverified"
+    },
+    {
+      "id": "ja2-reborn",
+      "catalog_id": "ja2-reborn",
+      "title": "Jagged Alliance 2 Gold",
+      "aliases": [],
+      "source_type": "source-port",
+      "source": {
+        "repository": "ja2-stracciatella/ja2-stracciatella",
+        "tag": "v0.22.1",
+        "commit": "11e9430b67d788b73f7a57d22166e8b500c23dab",
+        "url": "https://github.com/ja2-stracciatella/ja2-stracciatella/tree/11e9430b67d788b73f7a57d22166e8b500c23dab"
+      },
+      "steam": [
+        {
+          "appid": "1620",
+          "title": "Jagged Alliance 2 Gold",
+          "store_url": "https://store.steampowered.com/app/1620/Jagged_Alliance_2_Gold/",
+          "evidence": "verified_store_page"
+        }
+      ],
+      "status": "candidate",
+      "build": null,
+      "distribution": {
+        "status": "not_reviewed",
+        "reason": "Distribution review pending. Original game data required at runtime."
+      },
+      "evidence": {
+        "catalog": "https://recompa.app/index.json",
+        "entry": "ja2-reborn",
+        "source_path": "ja2-stracciatella/ja2-stracciatella@v0.22.1",
+        "steam_path": "https://store.steampowered.com/app/1620/Jagged_Alliance_2_Gold/",
+        "notes": "Stracciatella fork. AppImage launcher only. Check original campaign files in Gold."
+      },
+      "verification": "unverified"
+    },
+    {
+      "id": "ignition",
+      "catalog_id": "ignition",
+      "title": "Ignition",
+      "aliases": [],
+      "source_type": "source-port",
+      "source": {
+        "repository": "xesf/ignition",
+        "tag": "v0.6.2",
+        "commit": "b7244fc104df1d12abf140c5711492f4de681efd",
+        "url": "https://github.com/xesf/ignition/tree/b7244fc104df1d12abf140c5711492f4de681efd"
+      },
+      "steam": [
+        {
+          "appid": "577990",
+          "title": "Ignition",
+          "store_url": "https://store.steampowered.com/app/577990/Ignition/",
+          "evidence": "verified_store_page"
+        }
+      ],
+      "status": "candidate",
+      "build": null,
+      "distribution": {
+        "status": "not_reviewed",
+        "reason": "Distribution review pending. Original game data required at runtime."
+      },
+      "evidence": {
+        "catalog": "https://recompa.app/index.json",
+        "entry": "ignition",
+        "source_path": "xesf/ignition@v0.6.2",
+        "steam_path": "https://store.steampowered.com/app/577990/Ignition/",
+        "notes": "Only AppImage launcher architecture verified."
+      },
+      "verification": "unverified"
+    },
+    {
+      "id": "notblood-chosen",
+      "catalog_id": "notblood-chosen",
+      "title": "Blood: One Unit Whole Blood",
+      "aliases": [],
+      "source_type": "source-port",
+      "source": {
+        "repository": "AdrianPol-projects/NotBlood-Chosen",
+        "tag": "v1.4",
+        "commit": "b28464b9fc72a940fac41e50286a2d226272d9b8",
+        "url": "https://github.com/AdrianPol-projects/NotBlood-Chosen/tree/b28464b9fc72a940fac41e50286a2d226272d9b8"
+      },
+      "steam": [
+        {
+          "appid": "299030",
+          "title": "Blood: One Unit Whole Blood",
+          "store_url": "https://store.steampowered.com/app/299030/Blood_One_Unit_Whole_Blood/",
+          "evidence": "verified_store_page"
+        }
+      ],
+      "status": "candidate",
+      "build": null,
+      "distribution": {
+        "status": "not_reviewed",
+        "reason": "Distribution review pending. Original game data required at runtime."
+      },
+      "evidence": {
+        "catalog": "https://recompa.app/index.json",
+        "entry": "notblood-chosen",
+        "source_path": "AdrianPol-projects/NotBlood-Chosen@v1.4",
+        "steam_path": "https://store.steampowered.com/app/299030/Blood_One_Unit_Whole_Blood/",
+        "notes": "Original edition. Fresh Supply is a separate product."
+      },
+      "verification": "unverified"
+    },
+    {
+      "id": "doom",
+      "catalog_id": "crispy-doom",
+      "title": "DOOM + DOOM II",
+      "aliases": [
+        "DOOM (1993)",
+        "DOOM II: Hell on Earth",
+        "Crispy Doom"
+      ],
+      "source_type": "source-port",
+      "source": {
+        "repository": "fabiangreffrath/crispy-doom",
+        "tag": "crispy-doom-7.2",
+        "commit": "fdeabe4c23a833534b70aa84a22f1685aae7125d",
+        "url": "https://github.com/fabiangreffrath/crispy-doom/tree/fdeabe4c23a833534b70aa84a22f1685aae7125d"
+      },
+      "steam": [
+        {
+          "appid": "2280",
+          "title": "DOOM + DOOM II",
+          "store_url": "https://store.steampowered.com/app/2280/DOOM_1993/",
+          "evidence": "verified_store_page"
+        }
+      ],
+      "status": "buildable",
+      "build": {
+        "recipe": "recipes/2280/build.sh",
+        "files": [
+          "crispy-doom"
+        ],
+        "architecture": "aarch64-linux-gnu",
+        "requires_local_game_files": false
+      },
+      "distribution": {
+        "status": "local_only",
+        "reason": "Cross-build proof only; target runtime and gameplay validation are pending. User-provided IWAD game data is required and is not included."
+      },
+      "evidence": {
+        "catalog": "https://recompa.app/index.json",
+        "entry": "ports[id=crispy-doom]",
+        "source_path": "ports[id=crispy-doom].upstream (Android port); Linux runtime uses pinned canonical upstream source.",
+        "steam_path": "https://store.steampowered.com/app/2280/DOOM_1993/",
+        "notes": "WSL cross-build produced an AArch64 ELF. ELF NEEDED entries: SDL2, libm, libc, and AArch64 loader. No ARM host, Steam launch, controls, overlay, cloud-save or gameplay test has been performed."
+      },
+      "verification": "guest_version"
+    },
+    {
+      "title": "The Elder Scrolls III: Morrowind",
+      "id": "openmw-morrowind",
+      "build": null,
+      "source": {
+        "tag": "0.51.0-23",
+        "repository": "Andiweli/OpenMW-Android",
+        "commit": "07c35f1c54b1ce7b4acf7342d068dfe65131bd86",
+        "url": "https://github.com/Andiweli/OpenMW-Android/tree/07c35f1c54b1ce7b4acf7342d068dfe65131bd86"
+      },
+      "distribution": {
+        "status": "not_reviewed",
+        "reason": "Linux ARM64 build feasibility, local game-data handling, and redistribution rights are pending review."
+      },
+      "catalog_id": "openmw",
+      "evidence": {
+        "catalog": "https://recompa.app/index.json",
+        "source_path": "ports[id=openmw].forks[repo=Andiweli/OpenMW-Android].release.tag",
+        "steam_path": "https://store.steampowered.com/app/22320/The_Elder_Scrolls_III_Morrowind_Game_of_the_Year_Edition/",
+        "entry": "ports[id=openmw]",
+        "notes": "Recompa lists this Android fork at 0.51.0-23. It is based on OpenMW 0.51; the Android fork may carry NDK, input, and rendering changes that need disentangling for Linux. Requires user-provided Morrowind game data."
+      },
+      "steam": [
+        {
+          "store_url": "https://store.steampowered.com/app/22320/The_Elder_Scrolls_III_Morrowind_Game_of_the_Year_Edition/",
+          "evidence": "verified_store_page",
+          "title": "The Elder Scrolls III: Morrowind Game of the Year Edition",
+          "appid": "22320"
+        }
+      ],
+      "source_type": "source-port",
+      "aliases": [
+        "OpenMW"
+      ],
+      "status": "candidate",
+      "verification": "unverified"
+    },
+    {
+      "title": "Gothic I and II",
+      "id": "opengothic",
+      "build": null,
+      "source": {
+        "tag": "launcher-0.8.5",
+        "repository": "Solessfir/OpenGothic",
+        "commit": "c7acf79119935d7750dde06edf6c40232bdc8279",
+        "url": "https://github.com/Solessfir/OpenGothic/tree/c7acf79119935d7750dde06edf6c40232bdc8279"
+      },
+      "distribution": {
+        "status": "not_reviewed",
+        "reason": "Linux ARM64 build feasibility, local game-data handling, and redistribution rights are pending review."
+      },
+      "catalog_id": "opengothic",
+      "evidence": {
+        "catalog": "https://recompa.app/index.json",
+        "source_path": "ports[id=opengothic].forks[repo=Solessfir/OpenGothic].release.tag",
+        "steam_path": "https://store.steampowered.com/app/65540/Gothic_1_Classic/",
+        "entry": "ports[id=opengothic]",
+        "notes": "Recompa classifies this as a recomp and names both Gothic I and II. Steam AppID 65540 maps to Gothic 1 Classic. Android launcher/runtime integration and Linux ARM64 buildability need verification; requires user game assets."
+      },
+      "steam": [
+        {
+          "store_url": "https://store.steampowered.com/app/65540/Gothic_1_Classic/",
+          "evidence": "verified_store_page",
+          "title": "Gothic 1 Classic",
+          "appid": "65540"
+        },
+        {
+          "store_url": "https://store.steampowered.com/app/39510/Gothic_II_Gold_Edition/",
+          "evidence": "verified_store_page",
+          "title": "Gothic II: Gold Edition",
+          "appid": "39510"
+        }
+      ],
+      "source_type": "source-port",
+      "aliases": [
+        "Gothic",
+        "OpenGothic"
+      ],
+      "status": "candidate",
+      "verification": "unverified"
+    },
+    {
+      "title": "X-COM: UFO Defense",
+      "id": "openxcom-ufo-defense",
+      "build": null,
+      "source": {
+        "tag": "v0.2",
+        "repository": "sfalexrog/openxcom-android",
+        "commit": "04ec4c6b16c036050ebafc4d1f8d881f2a30906d",
+        "url": "https://github.com/sfalexrog/openxcom-android/tree/04ec4c6b16c036050ebafc4d1f8d881f2a30906d"
+      },
+      "distribution": {
+        "status": "not_reviewed",
+        "reason": "Linux ARM64 build feasibility, local game-data handling, and redistribution rights are pending review."
+      },
+      "catalog_id": "openxcom",
+      "evidence": {
+        "catalog": "https://recompa.app/index.json",
+        "source_path": "ports[id=openxcom].forks[repo=sfalexrog/openxcom-android].release.tag",
+        "steam_path": "https://store.steampowered.com/app/7760/XCOM_UFO_Defense/",
+        "entry": "ports[id=openxcom]",
+        "notes": "Recompa lists an Android source-port build at v0.2. Confirm Linux/ARM64 portability; original DOS game data must be obtained from the user and compatibility with the Steam package layout verified."
+      },
+      "steam": [
+        {
+          "store_url": "https://store.steampowered.com/app/7760/XCOM_UFO_Defense/",
+          "evidence": "verified_store_page",
+          "title": "X-COM: UFO Defense",
+          "appid": "7760"
+        }
+      ],
+      "source_type": "source-port",
+      "aliases": [
+        "UFO: Enemy Unknown",
+        "OpenXcom"
+      ],
+      "status": "candidate",
+      "verification": "unverified"
+    },
+    {
+      "title": "OpenTTD",
+      "id": "openttd",
+      "build": null,
+      "source": {
+        "tag": "1.9.1.77",
+        "repository": "pelya/openttd-android",
+        "commit": "5c5eebcd5c234ee98db20f0fb75ae65452ca63dc",
+        "url": "https://github.com/pelya/openttd-android/tree/5c5eebcd5c234ee98db20f0fb75ae65452ca63dc"
+      },
+      "distribution": {
+        "status": "not_reviewed",
+        "reason": "Linux ARM64 build feasibility, local game-data handling, and redistribution rights are pending review."
+      },
+      "catalog_id": "openttd",
+      "evidence": {
+        "catalog": "https://recompa.app/index.json",
+        "source_path": "ports[id=openttd].forks[repo=pelya/openttd-android].release.tag",
+        "steam_path": "https://store.steampowered.com/app/1536610/OpenTTD/",
+        "entry": "ports[id=openttd]",
+        "notes": "The Recompa Android fork is based on an older 1.9.1 line; current official OpenTTD is 15.3. Significant SDL/input/assets integration and upstream-version gap make this lower priority. OpenTTD is also freely distributable with open assets; user may optionally supply original TTD data."
+      },
+      "steam": [
+        {
+          "store_url": "https://store.steampowered.com/app/1536610/OpenTTD/",
+          "evidence": "verified_store_page",
+          "title": "OpenTTD",
+          "appid": "1536610"
+        }
+      ],
+      "source_type": "source-port",
+      "aliases": [
+        "Transport Tycoon Deluxe"
+      ],
+      "status": "candidate",
+      "verification": "unverified"
+    },
+    {
+      "title": "STAR WARS Jedi Knight: Dark Forces II",
+      "id": "openjkdf2-dark-forces-ii",
+      "build": null,
+      "source": {
+        "tag": "v0.9.9",
+        "repository": "shinyquagsire23/OpenJKDF2",
+        "commit": "814b684c0d06bbfc6e1121941fc8a9e88e3aede7",
+        "url": "https://github.com/shinyquagsire23/OpenJKDF2/tree/814b684c0d06bbfc6e1121941fc8a9e88e3aede7"
+      },
+      "distribution": {
+        "status": "not_reviewed",
+        "reason": "Linux ARM64 build feasibility, local game-data handling, and redistribution rights are pending review."
+      },
+      "catalog_id": "openjkdf2",
+      "evidence": {
+        "catalog": "https://recompa.app/index.json",
+        "source_path": "ports[id=openjkdf2].forks[repo=shinyquagsire23/OpenJKDF2].release.tag",
+        "steam_path": "https://store.steampowered.com/app/32380/STAR_WARS_Jedi_Knight_Dark_Forces_II/",
+        "entry": "ports[id=openjkdf2]",
+        "notes": "Recompa lists v0.9.9. Review current compatibility, source-port Linux ARM64 build, and controller support; requires user-provided game data."
+      },
+      "steam": [
+        {
+          "store_url": "https://store.steampowered.com/app/32380/STAR_WARS_Jedi_Knight_Dark_Forces_II/",
+          "evidence": "verified_store_page",
+          "title": "STAR WARS Jedi Knight: Dark Forces II",
+          "appid": "32380"
+        }
+      ],
+      "source_type": "source-port",
+      "aliases": [
+        "Jedi Knight",
+        "OpenJKDF2"
+      ],
+      "status": "candidate",
+      "verification": "unverified"
+    },
+    {
+      "title": "Serious Sam Classic: The First Encounter",
+      "id": "serious-sam-tfe",
+      "build": null,
+      "source": {
+        "tag": "v1.05.3",
+        "repository": "Skyrimus/Serious-Sam-Android",
+        "commit": "73e53c4faad83d25899d5d5d0090e6cb90eea0d7",
+        "url": "https://github.com/Skyrimus/Serious-Sam-Android/tree/73e53c4faad83d25899d5d5d0090e6cb90eea0d7"
+      },
+      "distribution": {
+        "status": "not_reviewed",
+        "reason": "Linux ARM64 build feasibility, local game-data handling, and redistribution rights are pending review."
+      },
+      "catalog_id": "serious-sam-firts-encounter",
+      "evidence": {
+        "catalog": "https://recompa.app/index.json",
+        "source_path": "ports[id=serious-sam-firts-encounter].forks[repo=Skyrimus/Serious-Sam-Android].release.tag",
+        "steam_path": "https://store.steampowered.com/app/41050/Serious_Sam_The_First_Encounter/",
+        "entry": "ports[id=serious-sam-firts-encounter]",
+        "notes": "Feed entry misspells first as firts; Steam mapping was verified by AppID/title. Android-native fork may have platform-specific code. Requires original game data."
+      },
+      "steam": [
+        {
+          "store_url": "https://store.steampowered.com/app/41050/Serious_Sam_The_First_Encounter/",
+          "evidence": "verified_store_page",
+          "title": "Serious Sam Classic: The First Encounter",
+          "appid": "41050"
+        }
+      ],
+      "source_type": "source-port",
+      "aliases": [
+        "Serious Sam TFE"
+      ],
+      "status": "candidate",
+      "verification": "unverified"
+    },
+    {
+      "title": "Serious Sam Classic: The Second Encounter",
+      "id": "serious-sam-tse",
+      "build": null,
+      "source": {
+        "tag": "v1.05.3",
+        "repository": "Skyrimus/Serious-Sam-Android",
+        "commit": "73e53c4faad83d25899d5d5d0090e6cb90eea0d7",
+        "url": "https://github.com/Skyrimus/Serious-Sam-Android/tree/73e53c4faad83d25899d5d5d0090e6cb90eea0d7"
+      },
+      "distribution": {
+        "status": "not_reviewed",
+        "reason": "Linux ARM64 build feasibility, local game-data handling, and redistribution rights are pending review."
+      },
+      "catalog_id": "serious-sam-second-encounter",
+      "evidence": {
+        "catalog": "https://recompa.app/index.json",
+        "source_path": "ports[id=serious-sam-second-encounter].forks[repo=Skyrimus/Serious-Sam-Android].release.tag",
+        "steam_path": "https://store.steampowered.com/app/41060/Serious_Sam_The_Second_Encounter/",
+        "entry": "ports[id=serious-sam-second-encounter]",
+        "notes": "Same Android fork and version as TFE, but separate Steam data and game content need to be tested."
+      },
+      "steam": [
+        {
+          "store_url": "https://store.steampowered.com/app/41060/Serious_Sam_The_Second_Encounter/",
+          "evidence": "verified_store_page",
+          "title": "Serious Sam Classic: The Second Encounter",
+          "appid": "41060"
+        }
+      ],
+      "source_type": "source-port",
+      "aliases": [
+        "Serious Sam TSE"
+      ],
+      "status": "candidate",
+      "verification": "unverified"
     }
   ]
 }

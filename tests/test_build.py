@@ -14,7 +14,7 @@ class BuildTest(unittest.TestCase):
             plan(data, "10150", Path.cwd(), public=True)
         with self.assertRaisesRegex(ValueError, "game-dir"):
             plan(data, "10150")
-        for app in ("0", "584400"):
+        for app in ("0", "1812390"):
             with self.assertRaisesRegex(ValueError, "No Linux"):
                 plan(data, app)
         self.assertEqual(plan(data, "10150", Path.cwd())[1][-1], str(Path.cwd()))

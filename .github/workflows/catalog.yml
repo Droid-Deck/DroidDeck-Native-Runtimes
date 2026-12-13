@@ -19,7 +19,17 @@ jobs:
           name: steam-native-index
           path: catalog/index.json
           if-no-files-found: error
-  julius:
+  arm64:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { app: '517790', binary: julius }
+          - { app: '358360', binary: raptor }
+          - { app: '2280', binary: crispy-doom }
+          - { app: '38450', binary: mdk-sdl }
+          - { app: '398000', binary: lba2cc }
+          - { app: '2310', binary: quake-source-port }
     needs: catalog
     runs-on: ubuntu-24.04-arm
     timeout-minutes: 25
@@ -27,6 +37,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - run: sudo apt-get update && sudo apt-get install -y cmake libsdl2-dev
-      - run: python3 tools/build.py 517790
-      - run: tar -tzf dist/517790-*-aarch64.tar.gz | grep -Fx julius
+      - if: matrix.app == '517790' || matrix.app == '358360' || matrix.app == '2280'
+        run: sudo apt-get update && sudo apt-get install -y cmake libsdl2-dev libasound2-dev
+      - run: python3 tools/build.py ${{ matrix.app }}
+      - run: tar -tzf dist/${{ matrix.app }}-*-aarch64.tar.gz | grep -Fx ${{ matrix.binary }}

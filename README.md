@@ -6,6 +6,17 @@ original Steam games to pinned upstream projects from the Recomps tab. A
 catalog match alone does not imply compatibility. The [index](catalog/index.json)
 lists build and distribution status separately.
 
+## Full Android catalog review
+
+[Browse all 427 entries](catalog/coverage.md) or [inspect the evidence](catalog/inventory.json).
+The handheld runs Android on ARM64. The Steam tool runs ARM64 Linux executables
+in DroidDeck's guest. Both use the same processor. Android APK compatibility
+alone does not establish compatibility with the guest.
+
+The curated index covers 27 Steam IDs. Five source builds and three checksum-pinned
+upstream imports are available locally. See [device results](catalog/validation.md)
+before selecting a game. None of the packages is published here.
+
 ## Build Prototype locally
 
 Use the [recipe prerequisites](recipes/10150/README.md) and your own Steam

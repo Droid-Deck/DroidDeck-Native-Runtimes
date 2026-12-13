@@ -12,7 +12,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 CATALOG = ROOT / "catalog" / "catalog.json"
-STATUSES = {"candidate", "buildable", "distributable"}
+STATUSES = {"candidate", "buildable", "importable", "distributable"}
 SOURCE_TYPES = {"recomp", "decomp", "source-port"}
 COMMIT = re.compile(r"^[0-9a-f]{40}$")
 
@@ -57,6 +57,12 @@ def validate(data: object) -> dict:
             raise CatalogError(f"{game_id}: source.url must point at its pinned commit")
 
         status = game.get("status")
+        verified = game.get("verification")
+        if verified not in {"unverified", "guest_usage", "guest_version", "guest_data_prompt",
+                            "guest_graphics_init", "steam_gameplay"}:
+            raise CatalogError(f"{game_id}: missing or unknown verification level")
+        if status == "candidate" and verified != "unverified":
+            raise CatalogError(f"{game_id}: candidate cannot claim a runtime test")
         if status not in STATUSES:
             raise CatalogError(f"{game_id}: unsupported status")
         build = game.get("build")
@@ -65,9 +71,11 @@ def validate(data: object) -> dict:
             raise CatalogError(f"{game_id}: distribution review is required")
         if status == "candidate" and build is not None:
             raise CatalogError(f"{game_id}: candidate cannot advertise a build recipe")
-        if status == "buildable":
+        if status in ("buildable", "importable"):
             if not isinstance(build, dict) or not build.get("recipe"):
-                raise CatalogError(f"{game_id}: buildable needs a recipe")
+                raise CatalogError(f"{game_id}: runtime needs a recipe")
+            if status == "importable" and not re.fullmatch("[0-9a-f]{64}", str(build.get("archive_sha256", ""))):
+                raise CatalogError(f"{game_id}: imported release needs a SHA-256")
             recipe = PurePosixPath(build["recipe"])
             if recipe.is_absolute() or ".." in recipe.parts or not isinstance(build.get("requires_local_game_files"), bool):
                 raise CatalogError(f"{game_id}: recipe must be relative and declare game data requirements")
@@ -105,7 +113,9 @@ def validate(data: object) -> dict:
                       or not (ROOT / build["recipe"]).is_file()):
             raise CatalogError(f"{game_id}: recipe must match the primary app and exist")
         evidence = game.get("evidence")
-        if not isinstance(evidence, dict) or evidence.get("catalog") != source["url"] or not evidence.get("entry"):
+        feed = ("https://tanookistudios.com/decomp-buddy/catalog.json"
+                if str(game.get("catalog_id")).startswith("db:") else source["url"])
+        if not isinstance(evidence, dict) or evidence.get("catalog") != feed or not evidence.get("entry"):
             raise CatalogError(f"{game_id}: source catalog entry evidence is required")
     return data
 
@@ -121,6 +131,7 @@ def make_index(data: dict) -> dict:
                 "aliases": game.get("aliases", []),
                 "steam_appids": [item["appid"] for item in game["steam"]],
                 "status": game["status"],
+                "verification": game["verification"],
                 "source_type": game["source_type"],
                 "source": {
                     "repository": game["source"]["repository"],
