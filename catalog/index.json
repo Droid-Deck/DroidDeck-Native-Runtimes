@@ -92,7 +92,7 @@
         "requires_local_game_files": false
       },
       "distribution": {
-        "reason": "Cross-build proof only; target runtime and gameplay validation are pending. User-provided IWAD game data is required and is not included.",
+        "reason": "The engine starts on ARM64. Steam gameplay and distribution review are pending. Original IWAD files are required at runtime.",
         "status": "local_only"
       },
       "id": "doom",
@@ -448,7 +448,7 @@
         "steam_build": "19788432"
       },
       "distribution": {
-        "reason": "Game data and generated code are user-provided build inputs. Runtime redistribution rights have not been reviewed.",
+        "reason": "The recipe checks the installed DLL and compiles game-derived code present upstream. Runtime redistribution rights have not been reviewed.",
         "status": "local_only"
       },
       "id": "prototype",

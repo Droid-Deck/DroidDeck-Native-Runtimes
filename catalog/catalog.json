@@ -45,7 +45,7 @@
       },
       "distribution": {
         "status": "local_only",
-        "reason": "Game data and generated code are user-provided build inputs. Runtime redistribution rights have not been reviewed."
+        "reason": "The recipe checks the installed DLL and compiles game-derived code present upstream. Runtime redistribution rights have not been reviewed."
       },
       "evidence": {
         "catalog": "https://recompa.app/index.json",
@@ -750,14 +750,14 @@
       },
       "distribution": {
         "status": "local_only",
-        "reason": "Cross-build proof only; target runtime and gameplay validation are pending. User-provided IWAD game data is required and is not included."
+        "reason": "The engine starts on ARM64. Steam gameplay and distribution review are pending. Original IWAD files are required at runtime."
       },
       "evidence": {
         "catalog": "https://recompa.app/index.json",
         "entry": "ports[id=crispy-doom]",
         "source_path": "ports[id=crispy-doom].upstream (Android port); Linux runtime uses pinned canonical upstream source.",
         "steam_path": "https://store.steampowered.com/app/2280/DOOM_1993/",
-        "notes": "WSL cross-build produced an AArch64 ELF. ELF NEEDED entries: SDL2, libm, libc, and AArch64 loader. No ARM host, Steam launch, controls, overlay, cloud-save or gameplay test has been performed."
+        "notes": "The cross-built AArch64 executable reported Crispy Doom 7.2.0 in the Thor guest. Retail IWAD loading and Steam integration remain untested."
       },
       "verification": "guest_version"
     },

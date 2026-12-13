@@ -92,7 +92,8 @@ def render(data, catalog):
             status = f"[{game['status']}](../{game['build']['recipe']})"
             status += " · " + game["verification"].replace("_", " ")
         title = row["game"].replace("|","&#124;").replace("[","&#91;").replace("]","&#93;").replace("<","&lt;").replace("\n"," ")
-        repo = game["source"]["repository"] if game else row["forks"][0]["repo"]
+        repo = (game["source"]["repository"] if game else
+                next((f["repo"] for f in row["forks"] if f["linux_assets"]), row["forks"][0]["repo"]))
         out.append(f"| [{title}](https://github.com/{repo}) | {steam} | {status} |")
     return "\n".join(out)+"\n"
 

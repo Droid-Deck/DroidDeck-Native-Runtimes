@@ -39,7 +39,7 @@ These are discovery signals. A build file can target Android only. An ARM64 ELF 
 | [The Elder Scrolls III: Morrowind](https://github.com/Andiweli/OpenMW-Android) | [22320](https://store.steampowered.com/app/22320/The_Elder_Scrolls_III_Morrowind_Game_of_the_Year_Edition/) | No signal |
 | [X-COM: UFO Defense](https://github.com/sfalexrog/openxcom-android) | [7760](https://store.steampowered.com/app/7760/XCOM_UFO_Defense/) | No signal |
 | [Abyssal - Deep 3D Remake](https://github.com/TheWWWorm/abyssal) | — | ARM64 ELF observed |
-| [AM2R: Another Metroid 2 Remake](https://github.com/PatchDev-AM2ARM/AM2R-Autopatcher-Android) | — | ARM64 ELF observed |
+| [AM2R: Another Metroid 2 Remake](https://github.com/PatchDev-AM2ARM/AM2ARM) | — | ARM64 ELF observed |
 | [Big Red Racing](https://github.com/BigRedReport/bigredreport) | — | ARM64 ELF observed |
 | [Breath of Fire III](https://github.com/kerokline/BreathOfFire3PCPort) | — | ARM64 ELF observed |
 | [Caligo Chaser](https://github.com/rubble-za/Caligo-Chaser-DX) | — | AppImage launcher only |
@@ -54,7 +54,7 @@ These are discovery signals. A build file can target Android only. An ARM64 ELF 
 | [Koikake](https://github.com/xmoezzz/sena-rs) | — | ARM64 ELF observed |
 | [Little Fighter 2 (OpenLF2)](https://github.com/OpenLF2/OpenLF2) | — | ARM64 ELF observed |
 | [Magic: The Gathering - Shandalar](https://github.com/b0realis/ShandalarGodot) | — | ARM64 ELF observed |
-| [Plants vs. Zombies](https://github.com/wszqkzqk/PvZ-Portable) | — | ARM64 ELF observed |
+| [Plants vs. Zombies](https://github.com/aks796/pvzdlc_nx) | — | ARM64 ELF observed |
 | [Pokewilds Godot](https://github.com/TryTheSauceBoss/Pokewilds-Godot) | — | ARM64 ELF observed |
 | [PokéBonk](https://github.com/CharcherGit/pokebonk-app) | — | AppImage launcher only |
 | [RedCat Spookkasteel](https://github.com/NostalgiaRealm/RedCat-Spookkasteel) | — | ARM64 ELF observed |

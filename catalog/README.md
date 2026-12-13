@@ -34,3 +34,23 @@ python3 -m unittest tests.test_catalog -v
 This first catalog is intentionally curated. Add an entry only after checking
 its source in the Recomps feed, resolving the source tag to a commit, and
 verifying the Steam app ID against that game's store page.
+
+## Refresh the Android inventory
+
+Use a fresh directory for each feed snapshot. The exporter runs as an
+isolated Robolectric test in DroidDeck. Copy `tools/ExportPortsTest.kt`
+to `app/src/test/java/com/droiddeck/launcher/ports/` in a disposable
+DroidDeck checkout. Save Recompa index.json, Decomp Buddy catalog.json
+and Decomp Buddy plans.json under `/tmp/dd-ports/` as `recompa-full.json`,
+`buddy-full.json` and `plans-full.json`. Run
+`./gradlew :app:testReleaseUnitTest --tests '*ExportPortsTest'`.
+This uses the app's PC-origin filtering, Android ABI selection and merge rules.
+
+From this repository, run `python3 tools/scan_releases.py /tmp/dd-ports`
+with an authenticated GitHub CLI. The scan caches repository trees and
+release metadata. It does not download binaries. For each manually checked
+archive, record its verified `sha256:HEX` key and array of ARM64 ELF member
+names in `checks.json`, or leave the object empty for metadata-only results.
+Run `python3 tools/inventory.py /tmp/dd-ports` and review the coverage diff,
+including changed tags, removed listings and the expected total in the tests.
+This process never promotes a game to a Steam runtime automatically.
