@@ -57,6 +57,8 @@ def generate(export, trees, releases, checks):
 def render(data, catalog):
     rows = data["entries"]
     mapped = {g["catalog_id"]:g for g in catalog["games"]}
+    related = {other: s for g in catalog["games"] for s in g["steam"]
+               for other in s.get("related_listings", [])}
     ids = [row["id"] for row in rows]
     if len(ids) != len(set(ids)) or set(mapped) - set(ids):
         raise ValueError("Duplicate or missing catalog ID")
@@ -81,7 +83,8 @@ def render(data, catalog):
         if row["signal"] != classify(row):
             raise ValueError(row["id"])
         game = mapped.get(row["id"])
-        steam = ", ".join(f"[{s['appid']}]({s['store_url']})" for s in game["steam"]) if game else "—"
+        apps = game["steam"] if game else [related[row["id"]]] if row["id"] in related else []
+        steam = ", ".join(f"[{s['appid']}]({s['store_url']})" for s in apps) or "—"
         status = {"build_hint":"Build hint", "incomplete":"Incomplete", "no_signal":"No signal",
                   "linux_arm64_asset":"Filename"}[row["signal"]]
         checks = [a["inspection"] for f in row["forks"] for a in f["linux_assets"] if a.get("inspection")]

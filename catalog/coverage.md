@@ -61,6 +61,8 @@ These are discovery signals. A build file can target Android only. An ARM64 ELF 
 | [Command & Conquer: Generals - Zero Hour](https://github.com/MYSOREZ/GeneralsZH-Android-Port) | [2732960](https://store.steampowered.com/app/2732960/) | Build hint |
 | [Command & Conquer: Red Alert](https://github.com/Psychoghost/Vanillara_android_port) | [2229840](https://store.steampowered.com/app/2229840/) | Build hint |
 | [Command & Conquer: Red Alert 2 - Yuri's Revenge](https://github.com/omarelarab/ra2-engine) | [2229850](https://store.steampowered.com/app/2229850/) | Build hint |
+| [Command & Conquer: Tiberian Sun and Firestorm](https://github.com/g0ump45/OpenTS-A) | [2229880](https://store.steampowered.com/app/2229880/) | Build hint |
+| [Command and Conquer: Red Alert 3](https://github.com/blackorange-sketch/RA3-Native) | [17480](https://store.steampowered.com/app/17480/) | No signal |
 | [Commander Keen Collection](https://github.com/CrossplayGaming/megarocket) | [9180](https://store.steampowered.com/app/9180/) | No signal |
 | [Cosmo's Cosmic Adventure](https://github.com/GITitdoneboi/enhanced-cosmo) | [358250](https://store.steampowered.com/app/358250/) | Build hint |
 | [Crashday Redline Edition](https://github.com/phys-winner/pc_decomp_cdre) | [508980](https://store.steampowered.com/app/508980/) | No signal |
@@ -165,6 +167,7 @@ These are discovery signals. A build file can target Android only. An ARM64 ELF 
 | [Resident Evil 7: Biohazard](https://github.com/XHYN-PH/project-biohazard) | [418370](https://store.steampowered.com/app/418370/) | No signal |
 | [Return to Castle Wolfenstein (3DRTCW)](https://github.com/Noneawe/3DsbsRTCW) | [9010](https://store.steampowered.com/app/9010/) | No signal |
 | [RimWorld](https://github.com/udarmolota/RimDroid) | [294100](https://store.steampowered.com/app/294100/) | No signal |
+| [Rise of the Triad (Rott94)](https://github.com/h4mu/rott94) | [358410](https://store.steampowered.com/app/358410/) | Build hint |
 | [RollerCoaster Tycoon 2](https://github.com/OpenRCT2/OpenRCT2) | [285330](https://store.steampowered.com/app/285330/RollerCoaster_Tycoon_2_Triple_Thrill_Pack/) | Build hint |
 | [ROTA: Bend Gravity](https://github.com/HarmonyHoney/ROTA) | [1993830](https://store.steampowered.com/app/1993830/) | Build hint |
 | [Rune Classic](https://github.com/Mokomis/open-rune) | [210950](https://store.steampowered.com/app/210950/) | Build hint |
@@ -179,6 +182,7 @@ These are discovery signals. A build file can target Android only. An ARM64 ELF 
 | [Slay the Spire](https://github.com/ModinMobileSTS/SlayTheAmethystModded) | [646570](https://store.steampowered.com/app/646570/) | No signal |
 | [Slay the Spire 2](https://github.com/ModinMobileSTS/Sts2MobileLauncher) | [2868840](https://store.steampowered.com/app/2868840/) | No signal |
 | [Songs of Syx](https://github.com/shagaabi/SyxDroid) | [1162750](https://store.steampowered.com/app/1162750/) | No signal |
+| [Sonic Adventure 2](https://github.com/kittycache9/OpenSA2) | [213610](https://store.steampowered.com/app/213610/) | No signal |
 | [Sonic CD](https://github.com/RSDKModding/RSDKv3-Decompilation) | [200940](https://store.steampowered.com/app/200940/) | Build hint |
 | [Sonic Mania](https://github.com/RSDKModding/RSDKv5-Decompilation) | [584400](https://store.steampowered.com/app/584400/SONIC_MANIA/) | [buildable](../recipes/584400/build.sh) · steam gameplay |
 | [Space Rangers HD: A War Apart](https://github.com/pakompom/SpaceRangersHD_FPC) | [214730](https://store.steampowered.com/app/214730/) | No signal |
@@ -219,6 +223,7 @@ These are discovery signals. A build file can target Android only. An ARM64 ELF 
 | [Valheim](https://github.com/udarmolota/ValDroid) | [892970](https://store.steampowered.com/app/892970/) | No signal |
 | [Watch_Dogs](https://github.com/zwaetschge/watch-dogs-android) | [243470](https://store.steampowered.com/app/243470/) | No signal |
 | [Wildermyth](https://github.com/hung-eggie-do-covergo/wildermyth-android) | [763890](https://store.steampowered.com/app/763890/) | No signal |
+| [Wolfenstein](https://github.com/CheffCorleOne/wolf2009-sp) | [10170](https://store.steampowered.com/app/10170/) | No signal |
 | [Wonderful Everyday/Subarashiki Hibi](https://github.com/nurwed/openbgi-subahibi-android) | [658620](https://store.steampowered.com/app/658620/) | Build hint |
 | [X-COM: UFO Defense](https://github.com/sfalexrog/openxcom-android) | [7760](https://store.steampowered.com/app/7760/XCOM_UFO_Defense/) | No signal |
 | [XIII](https://github.com/sawtoothcurtis/OpenXIII) | [1170760](https://store.steampowered.com/app/1170760/) | Build hint |
@@ -262,30 +267,28 @@ These are discovery signals. A build file can target Android only. An ARM64 ELF 
 | [American McGee's Alice in Wonderland](https://github.com/Player124413/Looking-Glass-android-edition) | — | Build hint |
 | [Apeiron](https://github.com/takasky85/classicmacapeiron) | — | Build hint |
 | [ARMA: Cold War Assault](https://github.com/CWR-Ports/CWR-Ports) | — | Build hint |
-| [Assassin's Creed II](https://github.com/venudinesh/AC2-Recomp) | — | No signal |
+| [Assassin's Creed II](https://github.com/venudinesh/AC2-Recomp) | [33230](https://store.steampowered.com/app/33230/) | No signal |
 | [Battle Realms](https://github.com/eendor/battle-realms-recomp) | — | No signal |
 | [Betrayal at Kondor](https://github.com/stellargames/bakagain) | — | No signal |
 | [Brogue](https://github.com/bilgincoskun/brogue-android-port) | — | No signal |
 | [Buckdroid Roulette](https://github.com/Deez-coder/buckdroid-roulette) | — | No signal |
-| [Caesar III Enhanced](https://github.com/Keriew/augustus) | — | Build hint |
+| [Caesar III Enhanced](https://github.com/Keriew/augustus) | [517790](https://store.steampowered.com/app/517790/Caesar_3/) | Build hint |
 | [Call of Duty: Black Ops Zombies](https://github.com/SevyW/bo1-zombies-android) | — | Build hint |
 | [Carmageddon](https://github.com/armac911/Carmageddon-Android-Port) | — | Build hint |
 | [Castle of Illusions Starring Mickey Mouse, Quackshot Starring Donald Duck, World of Illusion Starring Mickey Mouse and D](https://github.com/Darhkfox/MickeyAndDonaldCollection) | — | Build hint |
 | [Cave Crawler](https://github.com/Thesoim/Cave-Crawler) | — | No signal |
-| [Command & Conquer: Generals - Zero Hour](https://github.com/xlucu/HQ-General) | — | No signal |
-| [Command & Conquer: Tiberian Sun and Firestorm](https://github.com/g0ump45/OpenTS-A) | — | Build hint |
-| [Command and Conquer: Red Alert 3](https://github.com/blackorange-sketch/RA3-Native) | — | No signal |
-| [Counter-Strike 1.6](https://github.com/Velaron/cs16-client) | — | Build hint |
+| [Command & Conquer: Generals - Zero Hour](https://github.com/xlucu/HQ-General) | [2732960](https://store.steampowered.com/app/2732960/) | No signal |
+| [Counter-Strike 1.6](https://github.com/Velaron/cs16-client) | [10](https://store.steampowered.com/app/10/) | Build hint |
 | [Dark Reign 2](https://github.com/RappuDoggu/Dark-Reign-2-Reigncarnated) | — | Build hint |
 | [Darkest Fear](https://github.com/nitanmarcel/darkest-fear-libgdx) | — | No signal |
 | [Dave Mirra Freestyle BMX](https://github.com/DenzoNL/open-freestyle-bmx) | — | Build hint |
-| [Deus Ex](https://github.com/JMAccorsi/OpenDE-Android) | — | Build hint |
+| [Deus Ex](https://github.com/JMAccorsi/OpenDE-Android) | [6910](https://store.steampowered.com/app/6910/) | Build hint |
 | [Diablo 2](https://github.com/N1v0k/D2Android-Releases) | — | No signal |
 | [Diablo II: Lord of Destruction](https://github.com/Virtastic/d2-web) | — | No signal |
 | [Diablo II: Resurrected](https://github.com/jhaizhou-ops/d2r-mobile) | — | No signal |
 | [Discord Times](https://github.com/indicozy/razdor) | — | Build hint |
-| [DOOM (Android port)](https://github.com/kmitchel/DoomPixel10XL) | — | No signal |
-| [DOOM (Banana Doom)](https://github.com/CanavarIT/Banana-Doom) | — | No signal |
+| [DOOM (Android port)](https://github.com/kmitchel/DoomPixel10XL) | [2280](https://store.steampowered.com/app/2280/DOOM_1993/) | No signal |
+| [DOOM (Banana Doom)](https://github.com/CanavarIT/Banana-Doom) | [2280](https://store.steampowered.com/app/2280/DOOM_1993/) | No signal |
 | [Dr. Robotnik's Ring Racers](https://github.com/thegreatbbd94-ux/ring-racers-srb2-port) | — | Build hint |
 | [Duke Nukem 3D](https://github.com/ivanitos-x/eduke32-android) | — | No signal |
 | [Dune 2000](https://github.com/OpenD2K/opend2k) | — | Build hint |
@@ -293,17 +296,17 @@ These are discovery signals. A build file can target Android only. An ARM64 ELF 
 | [EA Sports Cricket 07](https://github.com/Cleverdee/cricket07-android) | — | No signal |
 | [Elf Bowling](https://github.com/AdamLovattDevOps/elfbowling-recomp) | — | Build hint |
 | [EmptyEpsilon (Artemis Spaceship Bridge Simulator-style bridge simulator)](https://github.com/daid/EmptyEpsilon) | — | Build hint |
-| [Fallout 2 (Fallout 2 CE Mobile)](https://github.com/sirbilliams/Fallout2Ce-Dualscreen-Android) | — | Build hint |
-| [Faster Than Light](https://github.com/mrmushrooms11/FTLDS) | — | No signal |
-| [Fear And Hunger](https://github.com/Chokage/Fear-And-Hunger-Android-Application) | — | No signal |
-| [FTL: Faster Than Light](https://github.com/adamkulik/pocket-wormhole) | — | No signal |
+| [Fallout 2 (Fallout 2 CE Mobile)](https://github.com/sirbilliams/Fallout2Ce-Dualscreen-Android) | [38410](https://store.steampowered.com/app/38410/) | Build hint |
+| [Faster Than Light](https://github.com/mrmushrooms11/FTLDS) | [212680](https://store.steampowered.com/app/212680/) | No signal |
+| [Fear And Hunger](https://github.com/Chokage/Fear-And-Hunger-Android-Application) | [1002300](https://store.steampowered.com/app/1002300/) | No signal |
+| [FTL: Faster Than Light](https://github.com/adamkulik/pocket-wormhole) | [212680](https://store.steampowered.com/app/212680/) | No signal |
 | [Fury of the Furries](https://github.com/ewing002/fury-of-the-furries-native) | — | No signal |
 | [Gates of Skeldal](https://github.com/LukDM/skeldal-android) | — | Build hint |
 | [Glider PRO](https://github.com/elasota/Aerofoil) | — | Build hint |
-| [Gothic (REGoth)](https://github.com/REGoth-project/REGoth) | — | Build hint |
-| [Grand Theft Auto 2](https://github.com/kasimeka/gta2-re-android) | — | No signal |
-| [Grand Theft Auto 2](https://github.com/reG2-project/reG2) | — | Build hint |
-| [Grand Theft Auto 2](https://github.com/VanFug-0107/VSRgta2) | — | No signal |
+| [Gothic (REGoth)](https://github.com/REGoth-project/REGoth) | [65540](https://store.steampowered.com/app/65540/Gothic_1_Classic/) | Build hint |
+| [Grand Theft Auto 2](https://github.com/kasimeka/gta2-re-android) | [12180](https://store.steampowered.com/app/12180/) | No signal |
+| [Grand Theft Auto 2](https://github.com/reG2-project/reG2) | [12180](https://store.steampowered.com/app/12180/) | Build hint |
+| [Grand Theft Auto 2](https://github.com/VanFug-0107/VSRgta2) | [12180](https://store.steampowered.com/app/12180/) | No signal |
 | [Gridrunner++](https://github.com/Frogacuda/Gridrunner-Enhanced-Edition) | — | Build hint |
 | [Grief Syndrome](https://github.com/phys-winner/pc_decomp_gs) | — | No signal |
 | [GunBound Thor's Hammer (Gunbound Recomp)](https://github.com/guichafy/gunbound-recomp) | — | No signal |
@@ -354,8 +357,8 @@ These are discovery signals. A build file can target Android only. An ARM64 ELF 
 | [NetHack](https://github.com/fancypantalons/Amphitere) | — | No signal |
 | [OpenBGI (Buriko General Interpreter engine)](https://github.com/Cytlan/openbgi) | — | Build hint |
 | [Operation Carnage](https://github.com/wootbeer/opcarnagedecomp) | — | Build hint |
-| [Outlast](https://github.com/VinTeRuS/outlast-re) | — | No signal |
-| [Outlast](https://github.com/zwaetschge/outlast-android) | — | No signal |
+| [Outlast](https://github.com/VinTeRuS/outlast-re) | [238320](https://store.steampowered.com/app/238320/) | No signal |
+| [Outlast](https://github.com/zwaetschge/outlast-android) | [238320](https://store.steampowered.com/app/238320/) | No signal |
 | [OutRun 2006 Coast 2 Coast](https://github.com/dmillerzx/outrun2-decomp) | — | Build hint |
 | [Passage](https://github.com/judooochp/Passage_Android) | — | Build hint |
 | [Penumbra and the Castle of Shadows](https://github.com/IvanCvetanovic/Penumbra-and-the-Castle-of-Shadows-Enhanced) | — | Build hint |
@@ -369,7 +372,6 @@ These are discovery signals. A build file can target Android only. An ARM64 ELF 
 | [Prince of Persia Trilogy](https://github.com/dekamaru/openjade) | — | No signal |
 | [Project I.G.I: I'm Going In](https://github.com/rayishere0/Project-IGI-Android-Port) | — | No signal |
 | [Ragnarok Battle Offline](https://github.com/nightmoon-kill/RBO-Android-Ports) | — | No signal |
-| [Rise of the Triad (Rott94)](https://github.com/h4mu/rott94) | — | Build hint |
 | [Rollerbot: A Time Journey](https://github.com/sirbilliams/Rollerbot-Android) | — | Build hint |
 | [Scorched3D](https://github.com/kinopiowarrior/Scorched3D-Android-Remix) | — | Build hint |
 | [ShortLine](https://github.com/konovalov-aleks/reSL) | — | Build hint |
@@ -377,7 +379,6 @@ These are discovery signals. A build file can target Android only. An ARM64 ELF 
 | [Skipper and Skeeto in Pretpark](https://github.com/jjmhalew/SkipperRE) | — | No signal |
 | [SkyRoads](https://github.com/cpinan/godot-skyroads) | — | No signal |
 | [Sonic 3 & Knuckles](https://github.com/Eukaryot/sonic3air) | — | No signal |
-| [Sonic Adventure 2](https://github.com/kittycache9/OpenSA2) | — | No signal |
 | [Sonic Classics](https://github.com/awkto/sonic123-mobile) | — | No signal |
 | [Sonic Nexus (2008 demo)](https://github.com/Moonfire2560/RSDKv2-Decompilation-OUYA) | — | Build hint |
 | [Sonic R](https://github.com/ZinexDa/sonic-r-android) | — | No signal |
@@ -397,13 +398,13 @@ These are discovery signals. A build file can target Android only. An ARM64 ELF 
 | [System Shock](https://github.com/raposomiguel50/system-shock-android) | — | No signal |
 | [Tails Adventure](https://github.com/mechakotik/tails-adventure) | — | Build hint |
 | [Techmino](https://github.com/26F-Studio/Techmino) | — | No signal |
-| [The Elder Scrolls III: Morrowind (OpenMW for Android)](https://github.com/xyzz/openmw-android) | — | No signal |
+| [The Elder Scrolls III: Morrowind (OpenMW for Android)](https://github.com/xyzz/openmw-android) | [22320](https://store.steampowered.com/app/22320/The_Elder_Scrolls_III_Morrowind_Game_of_the_Year_Edition/) | No signal |
 | [The Settlers](https://github.com/Pyrdacor/freeserf.net) | — | No signal |
 | [The Settlers II: Gold Edition](https://github.com/fthomys/ReSettlered2) | — | Build hint |
 | [The Settlers III](https://github.com/dos-ise/settlers-remake) | — | No signal |
 | [The Settlers III (JSettlers)](https://github.com/paulwedeck/settlers-remake) | — | No signal |
 | [The Sims 2](https://github.com/phys-winner/pc_decomp_ts2) | — | No signal |
-| [Theme Hospital](https://github.com/mrmushrooms11/themehospitalthor) | — | No signal |
+| [Theme Hospital](https://github.com/mrmushrooms11/themehospitalthor) | [2229820](https://store.steampowered.com/app/2229820/) | No signal |
 | [Therapy with Dr Albert Kruger](https://github.com/Unkzittys/TherapyWithDrAlbertKrueger_AndroidPort) | — | No signal |
 | [Thief: The Dark Project](https://github.com/inkmaker-droid/darkengine) | — | Build hint |
 | [Touhou Koumakyou ~ the Embodiment of Scarlet Devil (netplay)](https://github.com/cardanawandra/th06) | — | No signal |
@@ -428,8 +429,7 @@ These are discovery signals. A build file can target Android only. An ARM64 ELF 
 | [White Album 2](https://github.com/dorakyuraduang/whitealbum2-Android) | — | No signal |
 | [White Album 2](https://github.com/codescv/wa2port) | — | No signal |
 | [WHITE ALBUM 2](https://github.com/arewhyand/white-album-2-mobile-port) | — | No signal |
-| [Wolfenstein](https://github.com/CheffCorleOne/wolf2009-sp) | — | No signal |
-| [Wolfenstein 3D](https://github.com/CanavarIT/WOlfhound3D) | — | No signal |
+| [Wolfenstein 3D](https://github.com/CanavarIT/WOlfhound3D) | [2270](https://store.steampowered.com/app/2270/Wolfenstein_3D/) | No signal |
 | [Wolfenstein RPG](https://github.com/sandstranger/com.mobilerpgpack.phone) | — | Build hint |
 | [Woody Woodpecker: Escape from Buzz Buzzard Park](https://github.com/jjmhalew/WoodyRE) | — | No signal |
 | [World of Warcraft Forever](https://github.com/Jreese702/DS-Forever) | — | No signal |

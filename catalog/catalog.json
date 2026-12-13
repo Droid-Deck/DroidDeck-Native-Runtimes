@@ -129,7 +129,10 @@
           "appid": "517790",
           "title": "Caesar III",
           "store_url": "https://store.steampowered.com/app/517790/Caesar_3/",
-          "evidence": "verified_store_page"
+          "evidence": "verified_store_page",
+          "related_listings": [
+            "augustus"
+          ]
         }
       ],
       "status": "buildable",
@@ -417,7 +420,10 @@
           "appid": "2270",
           "title": "Wolfenstein 3D",
           "store_url": "https://store.steampowered.com/app/2270/Wolfenstein_3D/",
-          "evidence": "verified_store_page"
+          "evidence": "verified_store_page",
+          "related_listings": [
+            "wolfhound3d"
+          ]
         }
       ],
       "status": "candidate",
@@ -736,7 +742,11 @@
           "appid": "2280",
           "title": "DOOM + DOOM II",
           "store_url": "https://store.steampowered.com/app/2280/DOOM_1993/",
-          "evidence": "verified_store_page"
+          "evidence": "verified_store_page",
+          "related_listings": [
+            "db:doom-android-port-ibm-pc-ms-dos",
+            "db:doom-banana-doom-ibm-pc-ms-dos"
+          ]
         }
       ],
       "status": "buildable",
@@ -788,7 +798,10 @@
           "store_url": "https://store.steampowered.com/app/22320/The_Elder_Scrolls_III_Morrowind_Game_of_the_Year_Edition/",
           "evidence": "verified_store_page",
           "title": "The Elder Scrolls III: Morrowind Game of the Year Edition",
-          "appid": "22320"
+          "appid": "22320",
+          "related_listings": [
+            "db:the-elder-scrolls-iii-morrowind-openmw-for-android-pc-windows"
+          ]
         }
       ],
       "source_type": "source-port",
@@ -825,7 +838,10 @@
           "store_url": "https://store.steampowered.com/app/65540/Gothic_1_Classic/",
           "evidence": "verified_store_page",
           "title": "Gothic 1 Classic",
-          "appid": "65540"
+          "appid": "65540",
+          "related_listings": [
+            "db:gothic-regoth-pc-windows"
+          ]
         },
         {
           "store_url": "https://store.steampowered.com/app/39510/Gothic_II_Gold_Edition/",
@@ -1187,7 +1203,10 @@
           "title": "Assassin's Creed II",
           "store_url": "https://store.steampowered.com/app/33230/",
           "evidence": "steam_app_metadata",
-          "metadata_url": "https://api.steamcmd.net/v1/info/33230"
+          "metadata_url": "https://api.steamcmd.net/v1/info/33230",
+          "related_listings": [
+            "db:assassin-s-creed-ii-android-port-pc-windows"
+          ]
         }
       ],
       "status": "candidate",
@@ -1747,7 +1766,10 @@
           "title": "Theme Hospital™",
           "store_url": "https://store.steampowered.com/app/2229820/",
           "evidence": "steam_app_metadata",
-          "metadata_url": "https://api.steamcmd.net/v1/info/2229820"
+          "metadata_url": "https://api.steamcmd.net/v1/info/2229820",
+          "related_listings": [
+            "themehospitalthor"
+          ]
         }
       ],
       "status": "candidate",
@@ -1817,7 +1839,10 @@
           "title": "Counter-Strike",
           "store_url": "https://store.steampowered.com/app/10/",
           "evidence": "steam_app_metadata",
-          "metadata_url": "https://api.steamcmd.net/v1/info/10"
+          "metadata_url": "https://api.steamcmd.net/v1/info/10",
+          "related_listings": [
+            "db:counter-strike-bunnyhop-lol-pc-windows"
+          ]
         }
       ],
       "status": "candidate",
@@ -2237,7 +2262,10 @@
           "title": "Deus Ex: Game of the Year Edition",
           "store_url": "https://store.steampowered.com/app/6910/",
           "evidence": "steam_app_metadata",
-          "metadata_url": "https://api.steamcmd.net/v1/info/6910"
+          "metadata_url": "https://api.steamcmd.net/v1/info/6910",
+          "related_listings": [
+            "opende"
+          ]
         }
       ],
       "status": "candidate",
@@ -2307,7 +2335,10 @@
           "title": "Fear & Hunger",
           "store_url": "https://store.steampowered.com/app/1002300/",
           "evidence": "steam_app_metadata",
-          "metadata_url": "https://api.steamcmd.net/v1/info/1002300"
+          "metadata_url": "https://api.steamcmd.net/v1/info/1002300",
+          "related_listings": [
+            "fear-and-hunger-android-application"
+          ]
         }
       ],
       "status": "candidate",
@@ -2342,7 +2373,11 @@
           "title": "FTL: Faster Than Light",
           "store_url": "https://store.steampowered.com/app/212680/",
           "evidence": "steam_app_metadata",
-          "metadata_url": "https://api.steamcmd.net/v1/info/212680"
+          "metadata_url": "https://api.steamcmd.net/v1/info/212680",
+          "related_listings": [
+            "ftlds",
+            "pocket-wormhole"
+          ]
         }
       ],
       "status": "candidate",
@@ -2622,7 +2657,11 @@
           "title": "Outlast",
           "store_url": "https://store.steampowered.com/app/238320/",
           "evidence": "steam_app_metadata",
-          "metadata_url": "https://api.steamcmd.net/v1/info/238320"
+          "metadata_url": "https://api.steamcmd.net/v1/info/238320",
+          "related_listings": [
+            "outlast",
+            "db:outlast-pc-windows"
+          ]
         }
       ],
       "status": "candidate",
@@ -2707,6 +2746,41 @@
         "entry": "db:return-to-castle-wolfenstein-3drtcw-pc-windows",
         "source_path": "Noneawe/3DsbsRTCW@v0.1",
         "steam_path": "https://store.steampowered.com/app/9010/"
+      }
+    },
+    {
+      "id": "rise-of-the-triad-rott94-ibm-pc-ms-dos",
+      "catalog_id": "db:rise-of-the-triad-rott94-ibm-pc-ms-dos",
+      "title": "Rise of the Triad (Rott94)",
+      "aliases": [],
+      "source_type": "android-port",
+      "source": {
+        "repository": "h4mu/rott94",
+        "tag": "v0.88-beta",
+        "commit": "9cc884227d21ff3816f8111c1e94c22291c3e65c",
+        "url": "https://github.com/h4mu/rott94/tree/9cc884227d21ff3816f8111c1e94c22291c3e65c"
+      },
+      "steam": [
+        {
+          "appid": "358410",
+          "title": "Rise of the Triad: Dark War",
+          "store_url": "https://store.steampowered.com/app/358410/",
+          "evidence": "steam_app_metadata",
+          "metadata_url": "https://api.steamcmd.net/v1/info/358410"
+        }
+      ],
+      "status": "candidate",
+      "verification": "unverified",
+      "build": null,
+      "distribution": {
+        "status": "not_reviewed",
+        "reason": "No distribution review."
+      },
+      "evidence": {
+        "catalog": "https://tanookistudios.com/decomp-buddy/catalog.json",
+        "entry": "db:rise-of-the-triad-rott94-ibm-pc-ms-dos",
+        "source_path": "h4mu/rott94@v0.88-beta",
+        "steam_path": "https://store.steampowered.com/app/358410/"
       }
     },
     {
@@ -3357,7 +3431,10 @@
           "title": "Fallout 2",
           "store_url": "https://store.steampowered.com/app/38410/",
           "evidence": "steam_app_metadata",
-          "metadata_url": "https://api.steamcmd.net/v1/info/38410"
+          "metadata_url": "https://api.steamcmd.net/v1/info/38410",
+          "related_listings": [
+            "db:fallout-2-fallout-2-ce-mobile-pc-windows"
+          ]
         }
       ],
       "status": "candidate",
@@ -3847,7 +3924,10 @@
           "title": "Command & Conquer™ Generals Zero Hour",
           "store_url": "https://store.steampowered.com/app/2732960/",
           "evidence": "steam_app_metadata",
-          "metadata_url": "https://api.steamcmd.net/v1/info/2732960"
+          "metadata_url": "https://api.steamcmd.net/v1/info/2732960",
+          "related_listings": [
+            "db:command-conquer-generals-zero-hour-hq-general-pc-windows"
+          ]
         }
       ],
       "status": "candidate",
@@ -3917,7 +3997,12 @@
           "title": "Grand Theft Auto 2",
           "store_url": "https://store.steampowered.com/app/12180/",
           "evidence": "steam_app_metadata",
-          "metadata_url": "https://api.steamcmd.net/v1/info/12180"
+          "metadata_url": "https://api.steamcmd.net/v1/info/12180",
+          "related_listings": [
+            "db:grand-theft-auto-2-gta2-re-android-pc-windows",
+            "db:grand-theft-auto-2-reg2-pc-windows",
+            "db:grand-theft-auto-2-vsrgta2-pc-windows"
+          ]
         }
       ],
       "status": "candidate",
@@ -4845,6 +4930,41 @@
       }
     },
     {
+      "id": "opensa2",
+      "catalog_id": "opensa2",
+      "title": "Sonic Adventure 2",
+      "aliases": [],
+      "source_type": "android-port",
+      "source": {
+        "repository": "kittycache9/OpenSA2",
+        "tag": "v0.1.0-alpha.7",
+        "commit": "8a7f96ef7b011085f9c05bf3fab958cbddb77652",
+        "url": "https://github.com/kittycache9/OpenSA2/tree/8a7f96ef7b011085f9c05bf3fab958cbddb77652"
+      },
+      "steam": [
+        {
+          "appid": "213610",
+          "title": "Sonic Adventure™ 2 ",
+          "store_url": "https://store.steampowered.com/app/213610/",
+          "evidence": "steam_app_metadata",
+          "metadata_url": "https://api.steamcmd.net/v1/info/213610"
+        }
+      ],
+      "status": "candidate",
+      "verification": "unverified",
+      "build": null,
+      "distribution": {
+        "status": "not_reviewed",
+        "reason": "No distribution review."
+      },
+      "evidence": {
+        "catalog": "https://recompa.app/index.json",
+        "entry": "opensa2",
+        "source_path": "kittycache9/OpenSA2@v0.1.0-alpha.7",
+        "steam_path": "https://store.steampowered.com/app/213610/"
+      }
+    },
+    {
       "id": "openstarbound-mobile",
       "catalog_id": "openstarbound-mobile",
       "title": "Starbound",
@@ -4877,6 +4997,41 @@
         "entry": "openstarbound-mobile",
         "source_path": "RohanBhattacharyya/oSBM@v1.1",
         "steam_path": "https://store.steampowered.com/app/211820/"
+      }
+    },
+    {
+      "id": "opents-a",
+      "catalog_id": "opents-a",
+      "title": "Command & Conquer: Tiberian Sun and Firestorm",
+      "aliases": [],
+      "source_type": "android-port",
+      "source": {
+        "repository": "g0ump45/OpenTS-A",
+        "tag": "v1.4.4",
+        "commit": "bbd5c60932f9cca40a2cc71f4fcd678cad497bbd",
+        "url": "https://github.com/g0ump45/OpenTS-A/tree/bbd5c60932f9cca40a2cc71f4fcd678cad497bbd"
+      },
+      "steam": [
+        {
+          "appid": "2229880",
+          "title": "Command & Conquer™ Tiberian Sun™ and Firestorm™",
+          "store_url": "https://store.steampowered.com/app/2229880/",
+          "evidence": "steam_app_metadata",
+          "metadata_url": "https://api.steamcmd.net/v1/info/2229880"
+        }
+      ],
+      "status": "candidate",
+      "verification": "unverified",
+      "build": null,
+      "distribution": {
+        "status": "not_reviewed",
+        "reason": "No distribution review."
+      },
+      "evidence": {
+        "catalog": "https://recompa.app/index.json",
+        "entry": "opents-a",
+        "source_path": "g0ump45/OpenTS-A@v1.4.4",
+        "steam_path": "https://store.steampowered.com/app/2229880/"
       }
     },
     {
@@ -5752,6 +5907,41 @@
         "entry": "r-e-p-o-e-v-r",
         "source_path": "Zhes-20/R.E.P.O.E.V.R@R.E.P.O.E.V.R.-1.0.0",
         "steam_path": "https://store.steampowered.com/app/3241660/"
+      }
+    },
+    {
+      "id": "ra3-native",
+      "catalog_id": "ra3-native",
+      "title": "Command and Conquer: Red Alert 3",
+      "aliases": [],
+      "source_type": "android-port",
+      "source": {
+        "repository": "blackorange-sketch/RA3-Native",
+        "tag": "v0.4.2",
+        "commit": "0586172b568ef9366aee498679f60ac862bf04b1",
+        "url": "https://github.com/blackorange-sketch/RA3-Native/tree/0586172b568ef9366aee498679f60ac862bf04b1"
+      },
+      "steam": [
+        {
+          "appid": "17480",
+          "title": "Command & Conquer™ Red Alert™ 3",
+          "store_url": "https://store.steampowered.com/app/17480/",
+          "evidence": "steam_app_metadata",
+          "metadata_url": "https://api.steamcmd.net/v1/info/17480"
+        }
+      ],
+      "status": "candidate",
+      "verification": "unverified",
+      "build": null,
+      "distribution": {
+        "status": "not_reviewed",
+        "reason": "No distribution review."
+      },
+      "evidence": {
+        "catalog": "https://recompa.app/index.json",
+        "entry": "ra3-native",
+        "source_path": "blackorange-sketch/RA3-Native@v0.4.2",
+        "steam_path": "https://store.steampowered.com/app/17480/"
       }
     },
     {
@@ -7397,6 +7587,41 @@
         "entry": "wildermyth",
         "source_path": "hung-eggie-do-covergo/wildermyth-android@v0.9.7",
         "steam_path": "https://store.steampowered.com/app/763890/"
+      }
+    },
+    {
+      "id": "wolf2009-sp",
+      "catalog_id": "wolf2009-sp",
+      "title": "Wolfenstein",
+      "aliases": [],
+      "source_type": "android-port",
+      "source": {
+        "repository": "CheffCorleOne/wolf2009-sp",
+        "tag": "v0.12.0-engine-dev",
+        "commit": "175b8826f919a3dfe4579adb226f29180a840068",
+        "url": "https://github.com/CheffCorleOne/wolf2009-sp/tree/175b8826f919a3dfe4579adb226f29180a840068"
+      },
+      "steam": [
+        {
+          "appid": "10170",
+          "title": "Wolfenstein",
+          "store_url": "https://store.steampowered.com/app/10170/",
+          "evidence": "steam_app_metadata",
+          "metadata_url": "https://api.steamcmd.net/v1/info/10170"
+        }
+      ],
+      "status": "candidate",
+      "verification": "unverified",
+      "build": null,
+      "distribution": {
+        "status": "not_reviewed",
+        "reason": "No distribution review."
+      },
+      "evidence": {
+        "catalog": "https://recompa.app/index.json",
+        "entry": "wolf2009-sp",
+        "source_path": "CheffCorleOne/wolf2009-sp@v0.12.0-engine-dev",
+        "steam_path": "https://store.steampowered.com/app/10170/"
       }
     },
     {

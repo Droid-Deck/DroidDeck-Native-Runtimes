@@ -30,7 +30,7 @@ Apeiron |  | [nozomisuperexpress/classicmacapeiron](https://github.com/nozomisup
 ARMA: Cold War Assault |  | [CWR-Ports/CWR-Ports](https://github.com/CWR-Ports/CWR-Ports) | Custom SDL | libPoseidonGame.so | —
 Army Men RTS Evolved | [694500](https://store.steampowered.com/app/694500/) | [codepdbh/army-men-rts-android-evolved](https://github.com/codepdbh/army-men-rts-android-evolved) | JNI review | Trace Java entry and state | —
 Assassin's Creed II | [33230](https://store.steampowered.com/app/33230/) | [zwaetschge/assassins-creed-2-android](https://github.com/zwaetschge/assassins-creed-2-android) | JNI review | Trace Java entry and state | —
-Assassin's Creed II |  | [venudinesh/AC2-Recomp](https://github.com/venudinesh/AC2-Recomp) | JNI review | Trace Java entry and state | —
+Assassin's Creed II | [33230](https://store.steampowered.com/app/33230/) | [venudinesh/AC2-Recomp](https://github.com/venudinesh/AC2-Recomp) | JNI review | Trace Java entry and state | —
 Assassin's Creed: Brotherhood | [48190](https://store.steampowered.com/app/48190/) | [zwaetschge/assassins-creed-brotherhood-android](https://github.com/zwaetschge/assassins-creed-brotherhood-android) | JNI review | Trace Java entry and state | —
 Assassin's Creed: Director's Cut | [15100](https://store.steampowered.com/app/15100/) | [zwaetschge/assassins-creed-android](https://github.com/zwaetschge/assassins-creed-android) | JNI review | Trace Java entry and state | —
 Assassin's Creed: Revelations | [201870](https://store.steampowered.com/app/201870/) | [zwaetschge/assassins-creed-revelations-android](https://github.com/zwaetschge/assassins-creed-revelations-android) | JNI review | Trace Java entry and state | —
@@ -54,7 +54,7 @@ Buckshot Roulette | [2835570](https://store.steampowered.com/app/2835570/) | [of
 Bully: Scholarship Edition | [12200](https://store.steampowered.com/app/12200/) | [KMODs-dev/Bully-Scholarship-Edition-Recompiled-ARM64](https://github.com/KMODs-dev/Bully-Scholarship-Edition-Recompiled-ARM64) | SDL2 review | libmain.so · JNI exports, ANativeWindow_acquire, ANativeWindow_getHeight | —
 Burnout Paradise: The Ultimate Box | [24740](https://store.steampowered.com/app/24740/) | [zwaetschge/burnout-paradise-android](https://github.com/zwaetschge/burnout-paradise-android) | Activity host | libport_main.so | —
 Caesar III | [517790](https://store.steampowered.com/app/517790/) | [bvschaik/julius](https://github.com/bvschaik/julius) | SDL2 review | libjulius.so · JNI exports, SDL_AndroidGetActivity, SDL_AndroidGetJNIEnv | —
-Caesar III Enhanced |  | [Keriew/augustus](https://github.com/Keriew/augustus) | SDL2 review | libaugustus.so · JNI exports, AAssetManager_fromJava, AAssetManager_open, local pin | —
+Caesar III Enhanced | [517790](https://store.steampowered.com/app/517790/) | [Keriew/augustus](https://github.com/Keriew/augustus) | SDL2 review | libaugustus.so · JNI exports, AAssetManager_fromJava, AAssetManager_open, local pin | —
 Caligo Chaser |  | [rubble-za/Caligo-Chaser-DX](https://github.com/rubble-za/Caligo-Chaser-DX) | Local SDL2 package | libmain.so | State directory initialized · exit 1
 Call of Duty | [2620](https://store.steampowered.com/app/2620/) | [Dr3amyBerry/callofrecomp](https://github.com/Dr3amyBerry/callofrecomp) | SDL2 review | libmain.so · JNI exports | —
 Call of Duty: Black Ops 1 | [42700](https://store.steampowered.com/app/42700/) | [Joolace/T5-Jool---Black-Ops-Recomp](https://github.com/Joolace/T5-Jool---Black-Ops-Recomp) | SDL2 review | libmain.so · ANativeWindow_getHeight, ANativeWindow_getWidth | —
@@ -74,16 +74,16 @@ Cities in Motion | [73010](https://store.steampowered.com/app/73010/) | [Pfahli/
 Colin McRae Rally 2.0 |  | [pablocpas/OpenCMR2](https://github.com/pablocpas/OpenCMR2) | SDL3 review | libmain.so · JNI exports, SDL_GetAndroidActivity, SDL_GetAndroidJNIEnv | —
 Colin McRae: DiRT 2 | [12840](https://store.steampowered.com/app/12840/) | [poglyadyi/dirt2-android-arm64](https://github.com/poglyadyi/dirt2-android-arm64) | SDL3 review | libdirt2.so · SDL_GetAndroidActivity, SDL_GetAndroidInternalStoragePath | —
 Command & Conquer | [2229830](https://store.steampowered.com/app/2229830/) | [Cesarus85/Tiberian-Dawn-for-Android-and-Meta-Quest](https://github.com/Cesarus85/Tiberian-Dawn-for-Android-and-Meta-Quest) | SDL2 review | libmain.so · JNI exports, SDL_AndroidGetActivity, SDL_AndroidGetInternalStoragePath | —
-Command & Conquer: Generals - Zero Hour |  | [xlucu/HQ-General](https://github.com/xlucu/HQ-General) | SDL3 review | libmain.so · JNI exports, AAssetManager_fromJava, AAssetManager_open | —
+Command & Conquer: Generals - Zero Hour | [2732960](https://store.steampowered.com/app/2732960/) | [xlucu/HQ-General](https://github.com/xlucu/HQ-General) | SDL3 review | libmain.so · JNI exports, AAssetManager_fromJava, AAssetManager_open | —
 Command & Conquer: Generals - Zero Hour | [2732960](https://store.steampowered.com/app/2732960/) | [MYSOREZ/GeneralsZH-Android-Port](https://github.com/MYSOREZ/GeneralsZH-Android-Port) | SDL3 review | libgenerals.so · JNI exports, ANativeWindow_acquire, ANativeWindow_fromSurface | —
 Command & Conquer: Red Alert | [2229840](https://store.steampowered.com/app/2229840/) | [Psychoghost/Vanillara_android_port](https://github.com/Psychoghost/Vanillara_android_port) | Local SDL2 package | libmain.so | Missing imported Red Alert data
 Command & Conquer: Red Alert 2 - Yuri's Revenge | [2229850](https://store.steampowered.com/app/2229850/) | [omarelarab/ra2-engine](https://github.com/omarelarab/ra2-engine) | SDL2 review | libmain.so · JNI exports, SDL_AndroidGetActivity, SDL_AndroidGetExternalStoragePath | —
-Command & Conquer: Tiberian Sun and Firestorm |  | [g0ump45/OpenTS-A](https://github.com/g0ump45/OpenTS-A) | Activity host | libGameD.so | —
-Command and Conquer: Red Alert 3 |  | [blackorange-sketch/RA3-Native](https://github.com/blackorange-sketch/RA3-Native) | Activity host | libra3native113.so | —
+Command & Conquer: Tiberian Sun and Firestorm | [2229880](https://store.steampowered.com/app/2229880/) | [g0ump45/OpenTS-A](https://github.com/g0ump45/OpenTS-A) | Activity host | libGameD.so | —
+Command and Conquer: Red Alert 3 | [17480](https://store.steampowered.com/app/17480/) | [blackorange-sketch/RA3-Native](https://github.com/blackorange-sketch/RA3-Native) | Activity host | libra3native113.so | —
 Commander Keen Collection | [9180](https://store.steampowered.com/app/9180/) | [CrossplayGaming/megarocket](https://github.com/CrossplayGaming/megarocket) | Engine host | Godot | —
 Corridor 7: Alien Invasion | [1341890](https://store.steampowered.com/app/1341890/) | [jeddhor/EC7Wolf](https://github.com/jeddhor/EC7Wolf) | SDL2 review | libec7wolf.so · JNI exports, SDL_AndroidGetJNIEnv | —
 Cosmo's Cosmic Adventure | [358250](https://store.steampowered.com/app/358250/) | [GITitdoneboi/enhanced-cosmo](https://github.com/GITitdoneboi/enhanced-cosmo) | SDL3 review | libmain.so · SDL_GetAndroidActivity, SDL_GetAndroidInternalStoragePath | —
-Counter-Strike 1.6 |  | [Velaron/cs16-client](https://github.com/Velaron/cs16-client) | Custom host | Inspect native entry and assets | —
+Counter-Strike 1.6 | [10](https://store.steampowered.com/app/10/) | [Velaron/cs16-client](https://github.com/Velaron/cs16-client) | Custom host | Inspect native entry and assets | —
 Crashday Redline Edition | [508980](https://store.steampowered.com/app/508980/) | [phys-winner/pc_decomp_cdre](https://github.com/phys-winner/pc_decomp_cdre) | JNI review | Trace Java entry and state | —
 CrossCode | [368340](https://store.steampowered.com/app/368340/) | [dain98/CrossDroid](https://github.com/dain98/CrossDroid) | JNI review | Trace Java entry and state | —
 Cry Of Fear | [223710](https://store.steampowered.com/app/223710/) | [SiemON-SMX/xash3d-fwgs-COF](https://github.com/SiemON-SMX/xash3d-fwgs-COF) | SDL2 review | libxash.so · SDL_AndroidGetActivity, SDL_AndroidGetJNIEnv | —
@@ -98,7 +98,7 @@ Dead Island: Definitive Edition | [383150](https://store.steampowered.com/app/38
 Demons with Shotguns | [370940](https://store.steampowered.com/app/370940/) | [Juanmote/demons-with-shotguns-android-port](https://github.com/Juanmote/demons-with-shotguns-android-port) | Engine host | Unity | —
 Descent | [273570](https://store.steampowered.com/app/273570/) | [wootbeer/Descent-Android](https://github.com/wootbeer/Descent-Android) | JNI review | Trace Java entry and state | —
 Descent 2 | [273580](https://store.steampowered.com/app/273580/) | [wootbeer/Descent2-Android](https://github.com/wootbeer/Descent2-Android) | JNI review | Trace Java entry and state | —
-Deus Ex |  | [JMAccorsi/OpenDE-Android](https://github.com/JMAccorsi/OpenDE-Android) | SDL3 review | libmain.so · JNI exports, SDL_GetAndroidActivity, SDL_GetAndroidExternalStoragePath | —
+Deus Ex | [6910](https://store.steampowered.com/app/6910/) | [JMAccorsi/OpenDE-Android](https://github.com/JMAccorsi/OpenDE-Android) | SDL3 review | libmain.so · JNI exports, SDL_GetAndroidActivity, SDL_GetAndroidExternalStoragePath | —
 Deus Ex (DX RUST) | [6910](https://store.steampowered.com/app/6910/) | [Grissyelda/dx-rust](https://github.com/Grissyelda/dx-rust) | Activity host | libdxandroid.so | —
 Devil May Cry 3 Special Edition | [6550](https://store.steampowered.com/app/6550/) | [nicolasspaiva/dmc3-android](https://github.com/nicolasspaiva/dmc3-android) | SDL3 review | libmain.so · SDL_GetAndroidActivity, SDL_GetAndroidExternalStoragePath | —
 Devil May Cry 3 Special Edition | [6550](https://store.steampowered.com/app/6550/) | [sindufha/Devil-may-cry-3-recomp](https://github.com/sindufha/Devil-may-cry-3-recomp) | Activity host | libdmc3runtime.so | —
@@ -111,8 +111,8 @@ Discord Times |  | [indicozy/razdor](https://github.com/indicozy/razdor) | JNI r
 Dispatch | [2592160](https://store.steampowered.com/app/2592160/) | [Chebestia/dispatch-tv-port](https://github.com/Chebestia/dispatch-tv-port) | No ARM64 library | Inspect assets and Java code | —
 DOOM | [2280](https://store.steampowered.com/app/2280/) | [CanavarIT/CrispyDoom-Android-port](https://github.com/CanavarIT/CrispyDoom-Android-port) | Local SDL2 package | libcrispy.so | No window at 2.4 s · terminated
 DOOM | [2280](https://store.steampowered.com/app/2280/) | [andreyvelsk/com.mobilerpgpack.phone](https://github.com/andreyvelsk/com.mobilerpgpack.phone) | SDL2 review | libuzdoom.so · JNI exports, ANativeWindow_fromSurface, ANativeWindow_release | —
-DOOM (Android port) |  | [kmitchel/DoomPixel10XL](https://github.com/kmitchel/DoomPixel10XL) | JNI review | Trace Java entry and state | —
-DOOM (Banana Doom) |  | [CanavarIT/Banana-Doom](https://github.com/CanavarIT/Banana-Doom) | Activity host | libdoom.so | —
+DOOM (Android port) | [2280](https://store.steampowered.com/app/2280/) | [kmitchel/DoomPixel10XL](https://github.com/kmitchel/DoomPixel10XL) | JNI review | Trace Java entry and state | —
+DOOM (Banana Doom) | [2280](https://store.steampowered.com/app/2280/) | [CanavarIT/Banana-Doom](https://github.com/CanavarIT/Banana-Doom) | Activity host | libdoom.so | —
 DOOM 3 | [9050](https://store.steampowered.com/app/9050/) | [glKarin/com.n0n3m4.diii4a](https://github.com/glKarin/com.n0n3m4.diii4a) | SDL2 review | libskindeep.so · ANativeWindow_acquire | —
 Dr. Robotnik's Ring Racers |  | [thegreatbbd94-ux/ring-racers-srb2-port](https://github.com/thegreatbbd94-ux/ring-racers-srb2-port) | Custom SDL | libmain.so | —
 Dr. Robotnik's Ring Racers |  | [bitten2up/RingRacers](https://github.com/bitten2up/RingRacers) | SDL2 review | libmain.so · SDL_AndroidGetActivity, SDL_AndroidGetExternalStoragePath | —
@@ -134,18 +134,18 @@ Factorio | [427520](https://store.steampowered.com/app/427520/) | [JulioFerrero/
 Fallout | [38400](https://store.steampowered.com/app/38400/) | [alexbatalov/fallout1-ce](https://github.com/alexbatalov/fallout1-ce) | Custom SDL | libfallout-ce.so | —
 Fallout 2 | [38410](https://store.steampowered.com/app/38410/) | [imbaner/fallout2-ce-mobile](https://github.com/imbaner/fallout2-ce-mobile) | Custom SDL | libfallout2-ce.so | —
 Fallout 2 | [38410](https://store.steampowered.com/app/38410/) | [alexbatalov/fallout2-ce](https://github.com/alexbatalov/fallout2-ce) | Custom SDL | libfallout2-ce.so | —
-Fallout 2 (Fallout 2 CE Mobile) |  | [sirbilliams/Fallout2Ce-Dualscreen-Android](https://github.com/sirbilliams/Fallout2Ce-Dualscreen-Android) | Custom SDL | libfallout2-ce.so | —
+Fallout 2 (Fallout 2 CE Mobile) | [38410](https://store.steampowered.com/app/38410/) | [sirbilliams/Fallout2Ce-Dualscreen-Android](https://github.com/sirbilliams/Fallout2Ce-Dualscreen-Android) | Custom SDL | libfallout2-ce.so | —
 Fallout 3 & New Vegas | [22370](https://store.steampowered.com/app/22370/) | [ttom795/Fallout_Android](https://github.com/ttom795/Fallout_Android) | SDL2 review | libmain.so · JNI exports, ANativeWindow_fromSurface, ANativeWindow_getHeight | —
 Fallout: New Vegas | [22380](https://store.steampowered.com/app/22380/) | [ImpulsiveFun/Impulse-FONV](https://github.com/ImpulsiveFun/Impulse-FONV) | No ARM64 library | Inspect assets and Java code | —
 Fallout: New Vegas | [22380](https://store.steampowered.com/app/22380/) | [RedZeroGotcha/OpenNevada-Android](https://github.com/RedZeroGotcha/OpenNevada-Android) | Engine host | Godot | —
 Far Cry 2 | [19900](https://store.steampowered.com/app/19900/) | [zwaetschge/far-cry-2-android](https://github.com/zwaetschge/far-cry-2-android) | JNI review | Trace Java entry and state | —
 Far Cry 2 | [19900](https://store.steampowered.com/app/19900/) | [deivid22srk/FarCry2_Android](https://github.com/deivid22srk/FarCry2_Android) | Unavailable | HTTP 404 | —
 Far Cry 3 | [220240](https://store.steampowered.com/app/220240/) | [zwaetschge/far-cry-3-android](https://github.com/zwaetschge/far-cry-3-android) | JNI review | Trace Java entry and state | —
-Faster Than Light |  | [mrmushrooms11/FTLDS](https://github.com/mrmushrooms11/FTLDS) | JNI review | Trace Java entry and state | —
-Faster Than Light |  | [Sidd065/ftl-android](https://github.com/Sidd065/ftl-android) | JNI review | Trace Java entry and state | —
+Faster Than Light | [212680](https://store.steampowered.com/app/212680/) | [mrmushrooms11/FTLDS](https://github.com/mrmushrooms11/FTLDS) | JNI review | Trace Java entry and state | —
+Faster Than Light | [212680](https://store.steampowered.com/app/212680/) | [Sidd065/ftl-android](https://github.com/Sidd065/ftl-android) | JNI review | Trace Java entry and state | —
 Fate/stay night REMASTERED | [2396980](https://store.steampowered.com/app/2396980/) | [hakobi0/fsnr-native](https://github.com/hakobi0/fsnr-native) | Custom SDL | libmain.so | —
 Fear & Hunger | [1002300](https://store.steampowered.com/app/1002300/) | [Michu117/fear-decomp](https://github.com/Michu117/fear-decomp) | No ARM64 library | Inspect assets and Java code | —
-Fear And Hunger |  | [Chokage/Fear-And-Hunger-Android-Application](https://github.com/Chokage/Fear-And-Hunger-Android-Application) | No ARM64 library | Inspect assets and Java code | —
+Fear And Hunger | [1002300](https://store.steampowered.com/app/1002300/) | [Chokage/Fear-And-Hunger-Android-Application](https://github.com/Chokage/Fear-And-Hunger-Android-Application) | No ARM64 library | Inspect assets and Java code | —
 Fear and Hunger 2: Termina | [2171440](https://store.steampowered.com/app/2171440/) | [Chokage/Fear-and-Hunger-2-Termina-Mobile](https://github.com/Chokage/Fear-and-Hunger-2-Termina-Mobile) | No ARM64 library | Inspect assets and Java code | —
 Fight'N Rage | [674520](https://store.steampowered.com/app/674520/) | [Juanmote/fightnrage-android](https://github.com/Juanmote/fightnrage-android) | Engine host | Mono | —
 Final Fantasy III (3D Remake) | [239120](https://store.steampowered.com/app/239120/) | [ausnick2001/OpenFF3-Enhanced](https://github.com/ausnick2001/OpenFF3-Enhanced) | Engine host | Mono | —
@@ -158,7 +158,7 @@ Five Nights at Freddy's 2 | [332800](https://store.steampowered.com/app/332800/)
 Five Nights at Freddy's 3 | [354140](https://store.steampowered.com/app/354140/) | [Maddex712/fnaf3-redone](https://github.com/Maddex712/fnaf3-redone) | JNI review | Trace Java entry and state | —
 FlatOut2 | [2990](https://store.steampowered.com/app/2990/) | [deivid22srk/flatout2-portmaster](https://github.com/deivid22srk/flatout2-portmaster) | JNI review | Trace Java entry and state | —
 Frostpunk | [323190](https://store.steampowered.com/app/323190/) | [phys-winner/pc_decomp_frstp](https://github.com/phys-winner/pc_decomp_frstp) | Activity host | libfrostpunk_app.so | —
-FTL: Faster Than Light |  | [adamkulik/pocket-wormhole](https://github.com/adamkulik/pocket-wormhole) | No ARM64 library | Inspect assets and Java code | —
+FTL: Faster Than Light | [212680](https://store.steampowered.com/app/212680/) | [adamkulik/pocket-wormhole](https://github.com/adamkulik/pocket-wormhole) | No ARM64 library | Inspect assets and Java code | —
 FTL: Faster Than Light (Vortex) | [212680](https://store.steampowered.com/app/212680/) | [workarcho/vortex](https://github.com/workarcho/vortex) | Engine host | Godot | —
 Fun Tracks |  | [Karlos-fr/fun-tracks-recomp-releases](https://github.com/Karlos-fr/fun-tracks-recomp-releases) | Custom SDL | libmain.so | —
 Fury of the Furries |  | [ewing002/fury-of-the-furries-native](https://github.com/ewing002/fury-of-the-furries-native) | Local SDL2 package | libmain.so | Missing state/game files
@@ -169,12 +169,12 @@ Geometry Dash | [322170](https://store.steampowered.com/app/322170/) | [teradyte
 Gish | [9500](https://store.steampowered.com/app/9500/) | [EXL/Gish](https://github.com/EXL/Gish) | No ARM64 library | armeabi-v7a, x86 | —
 Glider PRO |  | [elasota/Aerofoil](https://github.com/elasota/Aerofoil) | SDL2 review | libmain.so · SDL_AndroidGetActivity, SDL_AndroidGetJNIEnv, local pin | —
 God of Thunder | [738470](https://store.steampowered.com/app/738470/) | [wootbeer/gotandroid](https://github.com/wootbeer/gotandroid) | JNI review | Trace Java entry and state | —
-Gothic (REGoth) |  | [REGoth-project/REGoth](https://github.com/REGoth-project/REGoth) | No ARM64 library | armeabi-v7a | —
+Gothic (REGoth) | [65540](https://store.steampowered.com/app/65540/) | [REGoth-project/REGoth](https://github.com/REGoth-project/REGoth) | No ARM64 library | armeabi-v7a | —
 Gothic 1 and Gothic 2 | [65540](https://store.steampowered.com/app/65540/), [39510](https://store.steampowered.com/app/39510/) | [Solessfir/OpenGothic](https://github.com/Solessfir/OpenGothic) | Activity host | libopengothic.so | —
 Grand Theft Auto | [12170](https://store.steampowered.com/app/12170/) | [armac911/GTA-Classic-Android](https://github.com/armac911/GTA-Classic-Android) | JNI review | Trace Java entry and state | —
-Grand Theft Auto 2 |  | [kasimeka/gta2-re-android](https://github.com/kasimeka/gta2-re-android) | JNI review | Trace Java entry and state | —
-Grand Theft Auto 2 |  | [reG2-project/reG2](https://github.com/reG2-project/reG2) | SDL3 review | libmain.so · SDL_GetAndroidActivity, SDL_GetAndroidJNIEnv | —
-Grand Theft Auto 2 |  | [VanFug-0107/VSRgta2](https://github.com/VanFug-0107/VSRgta2) | SDL2 review | libmain.so · small entry stub | —
+Grand Theft Auto 2 | [12180](https://store.steampowered.com/app/12180/) | [kasimeka/gta2-re-android](https://github.com/kasimeka/gta2-re-android) | JNI review | Trace Java entry and state | —
+Grand Theft Auto 2 | [12180](https://store.steampowered.com/app/12180/) | [reG2-project/reG2](https://github.com/reG2-project/reG2) | SDL3 review | libmain.so · SDL_GetAndroidActivity, SDL_GetAndroidJNIEnv | —
+Grand Theft Auto 2 | [12180](https://store.steampowered.com/app/12180/) | [VanFug-0107/VSRgta2](https://github.com/VanFug-0107/VSRgta2) | SDL2 review | libmain.so · small entry stub | —
 Grand Theft Auto III | [12100](https://store.steampowered.com/app/12100/) | [codepdbh/re3-android-port-evolved](https://github.com/codepdbh/re3-android-port-evolved) | SDL2 review | libre3.so · JNI exports | —
 Grand Theft Auto V | [271590](https://store.steampowered.com/app/271590/) | [XHYN-PH/XHYN-V-reborn](https://github.com/XHYN-PH/XHYN-V-reborn) | SDL3 review | libgtav.so · JNI exports, SDL_GetAndroidActivity, SDL_GetAndroidInternalStoragePath | —
 Grand Theft Auto: San Andreas | [12120](https://store.steampowered.com/app/12120/) | [codepdbh/resa-android-evolved](https://github.com/codepdbh/resa-android-evolved) | SDL2 review | libmain.so · JNI exports | —
@@ -278,8 +278,8 @@ OpenBGI (Buriko General Interpreter engine) |  | [Cytlan/openbgi](https://github
 OpenTTD | [1536610](https://store.steampowered.com/app/1536610/) | [pelya/openttd-android](https://github.com/pelya/openttd-android) | Custom SDL | libapplication.so | —
 Operation Carnage |  | [wootbeer/opcarnagedecomp](https://github.com/wootbeer/opcarnagedecomp) | JNI review | Trace Java entry and state | —
 Outlast | [238320](https://store.steampowered.com/app/238320/) | [PopeyeP1ay/Outlast-Android](https://github.com/PopeyeP1ay/Outlast-Android) | JNI review | Trace Java entry and state | —
-Outlast |  | [VinTeRuS/outlast-re](https://github.com/VinTeRuS/outlast-re) | SDL2 review | libmain.so · JNI exports, ANativeWindow_setBuffersGeometry, SDL_AndroidGetExternalStoragePath | —
-Outlast |  | [zwaetschge/outlast-android](https://github.com/zwaetschge/outlast-android) | SDL2 review | libmain.so · JNI exports | —
+Outlast | [238320](https://store.steampowered.com/app/238320/) | [VinTeRuS/outlast-re](https://github.com/VinTeRuS/outlast-re) | SDL2 review | libmain.so · JNI exports, ANativeWindow_setBuffersGeometry, SDL_AndroidGetExternalStoragePath | —
+Outlast | [238320](https://store.steampowered.com/app/238320/) | [zwaetschge/outlast-android](https://github.com/zwaetschge/outlast-android) | SDL2 review | libmain.so · JNI exports | —
 OutRun 2006 Coast 2 Coast |  | [dmillerzx/outrun2-decomp](https://github.com/dmillerzx/outrun2-decomp) | SDL2 review | libmain.so · JNI exports, SDL_AndroidGetActivity, SDL_AndroidGetExternalStoragePath | —
 Oxygen Not Included | [457140](https://store.steampowered.com/app/457140/) | [udarmolota/OxyDroid](https://github.com/udarmolota/OxyDroid) | Engine host | Unity | —
 Painkiller Black Edition | [39530](https://store.steampowered.com/app/39530/) | [phys-winner/pc_decomp_pk](https://github.com/phys-winner/pc_decomp_pk) | JNI review | Trace Java entry and state | —
@@ -331,7 +331,7 @@ Resident Evil 5: Gold Edition | [21690](https://store.steampowered.com/app/21690
 Resident Evil 7: Biohazard | [418370](https://store.steampowered.com/app/418370/) | [XHYN-PH/project-biohazard](https://github.com/XHYN-PH/project-biohazard) | SDL3 review | libmain.so · JNI exports | —
 Return to Castle Wolfenstein (3DRTCW) | [9010](https://store.steampowered.com/app/9010/) | [Noneawe/3DsbsRTCW](https://github.com/Noneawe/3DsbsRTCW) | Local SDL2 package | libmain.so | iortcw file search · exit 3
 RimWorld | [294100](https://store.steampowered.com/app/294100/) | [udarmolota/RimDroid](https://github.com/udarmolota/RimDroid) | Engine host | Unity | —
-Rise of the Triad (Rott94) |  | [h4mu/rott94](https://github.com/h4mu/rott94) | SDL2 review | libmain.so · JNI exports, SDL_AndroidGetActivity, SDL_AndroidGetExternalStoragePath, local pin | —
+Rise of the Triad (Rott94) | [358410](https://store.steampowered.com/app/358410/) | [h4mu/rott94](https://github.com/h4mu/rott94) | SDL2 review | libmain.so · JNI exports, SDL_AndroidGetActivity, SDL_AndroidGetExternalStoragePath, local pin | —
 Rollerbot: A Time Journey |  | [sirbilliams/Rollerbot-Android](https://github.com/sirbilliams/Rollerbot-Android) | SDL2 review | librollerbot.so · JNI exports | —
 RollerCoaster Tycoon 2 | [285330](https://store.steampowered.com/app/285330/) | [OpenRCT2/OpenRCT2](https://github.com/OpenRCT2/OpenRCT2) | SDL2 review | libopenrct2-ui.so · check host and dependencies | —
 ROTA: Bend Gravity | [1993830](https://store.steampowered.com/app/1993830/) | [HarmonyHoney/ROTA](https://github.com/HarmonyHoney/ROTA) | Engine host | Godot | —
@@ -361,7 +361,7 @@ Slay the Spire 2 | [2868840](https://store.steampowered.com/app/2868840/) | [Eky
 Songs of Syx | [1162750](https://store.steampowered.com/app/1162750/) | [shagaabi/SyxDroid](https://github.com/shagaabi/SyxDroid) | JNI review | Trace Java entry and state | —
 Songs of Syx | [1162750](https://store.steampowered.com/app/1162750/) | [udarmolota/syxdroid](https://github.com/udarmolota/syxdroid) | JNI review | Trace Java entry and state | —
 Sonic 3 & Knuckles |  | [Eukaryot/sonic3air](https://github.com/Eukaryot/sonic3air) | SDL2 review | libmain.so · JNI exports, SDL_AndroidGetActivity, SDL_AndroidGetExternalStoragePath | —
-Sonic Adventure 2 |  | [kittycache9/OpenSA2](https://github.com/kittycache9/OpenSA2) | Custom host | Inspect native entry and assets | —
+Sonic Adventure 2 | [213610](https://store.steampowered.com/app/213610/) | [kittycache9/OpenSA2](https://github.com/kittycache9/OpenSA2) | Custom host | Inspect native entry and assets | —
 Sonic CD | [200940](https://store.steampowered.com/app/200940/) | [RSDKModding/RSDKv3-Decompilation](https://github.com/RSDKModding/RSDKv3-Decompilation) | SDL2 review | libRetroEngine.so · SDL_AndroidGetActivity, SDL_AndroidGetJNIEnv | —
 Sonic CD | [200940](https://store.steampowered.com/app/200940/) | [awkto/sonic-cd-timeflash](https://github.com/awkto/sonic-cd-timeflash) | SDL2 review | libRetroEngine.so · JNI exports, SDL_AndroidGetActivity, SDL_AndroidGetJNIEnv | —
 Sonic Classics |  | [awkto/sonic123-mobile](https://github.com/awkto/sonic123-mobile) | RSDK game logic | libGame.so | —
@@ -409,7 +409,7 @@ The Elder Scrolls II: Daggerfall | [1812390](https://store.steampowered.com/app/
 The Elder Scrolls III: Morrowind | [22320](https://store.steampowered.com/app/22320/) | [Andiweli/OpenMW-Android](https://github.com/Andiweli/OpenMW-Android) | SDL2 review | libopenmw.so · JNI exports | —
 The Elder Scrolls III: Morrowind | [22320](https://store.steampowered.com/app/22320/) | [Josh-Daniels/OpenMW-DS](https://github.com/Josh-Daniels/OpenMW-DS) | SDL2 review | libopenmw.so · JNI exports | —
 The Elder Scrolls III: Morrowind | [22320](https://store.steampowered.com/app/22320/) | [Sisah2/openmw-android](https://github.com/Sisah2/openmw-android) | SDL2 review | libopenmw.so · JNI exports | —
-The Elder Scrolls III: Morrowind (OpenMW for Android) |  | [xyzz/openmw-android](https://github.com/xyzz/openmw-android) | SDL2 review | libopenmw.so · JNI exports, local pin | —
+The Elder Scrolls III: Morrowind (OpenMW for Android) | [22320](https://store.steampowered.com/app/22320/) | [xyzz/openmw-android](https://github.com/xyzz/openmw-android) | SDL2 review | libopenmw.so · JNI exports, local pin | —
 The Elder Scrolls IV: Oblivion | [22330](https://store.steampowered.com/app/22330/) | [ttom795/Oblivion_Android](https://github.com/ttom795/Oblivion_Android) | SDL2 review | libmain.so · JNI exports, SDL_AndroidGetActivity, SDL_AndroidGetExternalStoragePath | —
 The Forest | [242760](https://store.steampowered.com/app/242760/) | [XHYN-PH/project-peninsula](https://github.com/XHYN-PH/project-peninsula) | SDL3 review | libmain.so · JNI exports | —
 The Forest | [242760](https://store.steampowered.com/app/242760/) | [zwaetschge/theforest-android](https://github.com/zwaetschge/theforest-android) | SDL3 review | libmain.so · JNI exports, ANativeWindow_acquire, ANativeWindow_getHeight | —
@@ -426,7 +426,7 @@ The Ur-Quan Masters | [2645580](https://store.steampowered.com/app/2645580/) | [
 The Ur-Quan Masters | [2645580](https://store.steampowered.com/app/2645580/) | [keylimesoda/sc2-uqm](https://github.com/keylimesoda/sc2-uqm) | SDL2 review | libmain.so · SDL_AndroidGetActivity, SDL_AndroidGetJNIEnv | —
 The Void/Tension | [37000](https://store.steampowered.com/app/37000/) | [phys-winner/pc_decomp_void](https://github.com/phys-winner/pc_decomp_void) | JNI review | Trace Java entry and state | —
 Theme Hospital | [2229820](https://store.steampowered.com/app/2229820/) | [alanwoolley/CorsixTH-Android](https://github.com/alanwoolley/CorsixTH-Android) | SDL2 review | libappmain.so · JNI exports, local pin | —
-Theme Hospital |  | [mrmushrooms11/themehospitalthor](https://github.com/mrmushrooms11/themehospitalthor) | SDL2 review | libappmain.so · JNI exports, ANativeWindow_fromSurface, ANativeWindow_lock | —
+Theme Hospital | [2229820](https://store.steampowered.com/app/2229820/) | [mrmushrooms11/themehospitalthor](https://github.com/mrmushrooms11/themehospitalthor) | SDL2 review | libappmain.so · JNI exports, ANativeWindow_fromSurface, ANativeWindow_lock | —
 Therapy with Dr Albert Kruger |  | [Unkzittys/TherapyWithDrAlbertKrueger_AndroidPort](https://github.com/Unkzittys/TherapyWithDrAlbertKrueger_AndroidPort) | Custom SDL | librenpython.so | —
 Thief: The Dark Project |  | [inkmaker-droid/darkengine](https://github.com/inkmaker-droid/darkengine) | SDL2 review | libmain.so · JNI exports, SDL_AndroidGetActivity, SDL_AndroidGetJNIEnv | —
 Time Gate: Knight's Chase | [781280](https://store.steampowered.com/app/781280/) | [nayo186/TimeGateClassicReborn](https://github.com/nayo186/TimeGateClassicReborn) | Custom SDL | libmain.so | —
@@ -466,8 +466,8 @@ White Album 2 |  | [dorakyuraduang/whitealbum2-Android](https://github.com/dorak
 White Album 2 |  | [codescv/wa2port](https://github.com/codescv/wa2port) | JNI review | Trace Java entry and state | —
 WHITE ALBUM 2 |  | [arewhyand/white-album-2-mobile-port](https://github.com/arewhyand/white-album-2-mobile-port) | Engine host | Godot | —
 Wildermyth | [763890](https://store.steampowered.com/app/763890/) | [hung-eggie-do-covergo/wildermyth-android](https://github.com/hung-eggie-do-covergo/wildermyth-android) | JNI review | Trace Java entry and state | —
-Wolfenstein |  | [CheffCorleOne/wolf2009-sp](https://github.com/CheffCorleOne/wolf2009-sp) | JNI review | Trace Java entry and state | —
-Wolfenstein 3D |  | [CanavarIT/WOlfhound3D](https://github.com/CanavarIT/WOlfhound3D) | Custom SDL | libmain.so | —
+Wolfenstein | [10170](https://store.steampowered.com/app/10170/) | [CheffCorleOne/wolf2009-sp](https://github.com/CheffCorleOne/wolf2009-sp) | JNI review | Trace Java entry and state | —
+Wolfenstein 3D | [2270](https://store.steampowered.com/app/2270/) | [CanavarIT/WOlfhound3D](https://github.com/CanavarIT/WOlfhound3D) | Custom SDL | libmain.so | —
 Wolfenstein 3D (ECWolf) | [2270](https://store.steampowered.com/app/2270/) | [ECWolfEngine/ECWolf](https://github.com/ECWolfEngine/ECWolf) | Custom SDL | libecwolf.so | —
 Wolfenstein RPG |  | [sandstranger/com.mobilerpgpack.phone](https://github.com/sandstranger/com.mobilerpgpack.phone) | SDL3 review | libDOOM64-Enhanced.so · SDL_AddGamepadMappingsFromFile, SDL_CloseGamepad | —
 Wonderful Everyday/Subarashiki Hibi | [658620](https://store.steampowered.com/app/658620/) | [nurwed/openbgi-subahibi-android](https://github.com/nurwed/openbgi-subahibi-android) | Local SDL2 package | libmain.so | Missing system.arc or ipl._bp

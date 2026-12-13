@@ -83,7 +83,15 @@ def generate():
     inventory = read("inventory")["entries"]
     rows = read("android-releases")
     validate(inventory, rows)
-    apps = {g["catalog_id"]: [a["appid"] for a in g["steam"]] for g in read("catalog")["games"]}
+    games = read("catalog")["games"]
+    apps = {g["catalog_id"]: [a["appid"] for a in g["steam"]] for g in games}
+    ids = {e["id"] for e in inventory}
+    for game in games:
+        for app in game["steam"]:
+            for other in app.get("related_listings", []):
+                if other not in ids or other in apps:
+                    raise ValueError(f"Invalid secondary Steam match: {other}")
+                apps[other] = [app["appid"]]
     tests = read("android-tests")
     ports = defaultdict(list)
     counts = Counter()

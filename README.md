@@ -23,7 +23,8 @@ matching Android host and a separate local build. The [APK library review](catal
 compares seven pinned Android releases. The [Raptor Android recipe](recipes/358360/bionic)
 reached its setup menu on the Thor. It still needs a retail gameplay test.
 
-The curated index covers 213 Steam IDs. Five source builds and three checksum-pinned
+The curated index covers 218 Steam IDs. The Android report links 237 listings
+to those games, including 20 alternate ports. Five source builds and three checksum-pinned
 upstream imports are available locally. See [device results](catalog/validation.md)
 before selecting a game. None of the packages is published here.
 

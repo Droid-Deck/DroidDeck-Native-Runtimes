@@ -321,7 +321,9 @@
   {
     "id": "augustus",
     "game": "Caesar III Enhanced",
-    "steam": [],
+    "steam": [
+      "517790"
+    ],
     "ports": [
       {
         "repo": "Keriew/augustus",
@@ -1018,7 +1020,9 @@
   {
     "id": "db:assassin-s-creed-ii-android-port-pc-windows",
     "game": "Assassin's Creed II",
-    "steam": [],
+    "steam": [
+      "33230"
+    ],
     "ports": [
       {
         "repo": "venudinesh/AC2-Recomp",
@@ -1133,7 +1137,9 @@
   {
     "id": "db:command-conquer-generals-zero-hour-hq-general-pc-windows",
     "game": "Command & Conquer: Generals - Zero Hour",
-    "steam": [],
+    "steam": [
+      "2732960"
+    ],
     "ports": [
       {
         "repo": "xlucu/HQ-General",
@@ -1182,7 +1188,9 @@
   {
     "id": "db:counter-strike-bunnyhop-lol-pc-windows",
     "game": "Counter-Strike 1.6",
-    "steam": [],
+    "steam": [
+      "10"
+    ],
     "ports": [
       {
         "repo": "Velaron/cs16-client",
@@ -1246,7 +1254,9 @@
   {
     "id": "db:doom-android-port-ibm-pc-ms-dos",
     "game": "DOOM (Android port)",
-    "steam": [],
+    "steam": [
+      "2280"
+    ],
     "ports": [
       {
         "repo": "kmitchel/DoomPixel10XL",
@@ -1261,7 +1271,9 @@
   {
     "id": "db:doom-banana-doom-ibm-pc-ms-dos",
     "game": "DOOM (Banana Doom)",
-    "steam": [],
+    "steam": [
+      "2280"
+    ],
     "ports": [
       {
         "repo": "CanavarIT/Banana-Doom",
@@ -1291,7 +1303,9 @@
   {
     "id": "db:fallout-2-fallout-2-ce-mobile-pc-windows",
     "game": "Fallout 2 (Fallout 2 CE Mobile)",
-    "steam": [],
+    "steam": [
+      "38410"
+    ],
     "ports": [
       {
         "repo": "sirbilliams/Fallout2Ce-Dualscreen-Android",
@@ -1404,7 +1418,9 @@
   {
     "id": "db:gothic-regoth-pc-windows",
     "game": "Gothic (REGoth)",
-    "steam": [],
+    "steam": [
+      "65540"
+    ],
     "ports": [
       {
         "repo": "REGoth-project/REGoth",
@@ -1419,7 +1435,9 @@
   {
     "id": "db:grand-theft-auto-2-gta2-re-android-pc-windows",
     "game": "Grand Theft Auto 2",
-    "steam": [],
+    "steam": [
+      "12180"
+    ],
     "ports": [
       {
         "repo": "kasimeka/gta2-re-android",
@@ -1434,7 +1452,9 @@
   {
     "id": "db:grand-theft-auto-2-reg2-pc-windows",
     "game": "Grand Theft Auto 2",
-    "steam": [],
+    "steam": [
+      "12180"
+    ],
     "ports": [
       {
         "repo": "reG2-project/reG2",
@@ -1449,7 +1469,9 @@
   {
     "id": "db:grand-theft-auto-2-vsrgta2-pc-windows",
     "game": "Grand Theft Auto 2",
-    "steam": [],
+    "steam": [
+      "12180"
+    ],
     "ports": [
       {
         "repo": "VanFug-0107/VSRgta2",
@@ -1746,7 +1768,9 @@
   {
     "id": "db:outlast-pc-windows",
     "game": "Outlast",
-    "steam": [],
+    "steam": [
+      "238320"
+    ],
     "ports": [
       {
         "repo": "VinTeRuS/outlast-re",
@@ -1872,7 +1896,9 @@
   {
     "id": "db:rise-of-the-triad-rott94-ibm-pc-ms-dos",
     "game": "Rise of the Triad (Rott94)",
-    "steam": [],
+    "steam": [
+      "358410"
+    ],
     "ports": [
       {
         "repo": "h4mu/rott94",
@@ -2030,7 +2056,9 @@
   {
     "id": "db:the-elder-scrolls-iii-morrowind-openmw-for-android-pc-windows",
     "game": "The Elder Scrolls III: Morrowind (OpenMW for Android)",
-    "steam": [],
+    "steam": [
+      "22320"
+    ],
     "ports": [
       {
         "repo": "xyzz/openmw-android",
@@ -2657,7 +2685,9 @@
   {
     "id": "fear-and-hunger-android-application",
     "game": "Fear And Hunger",
-    "steam": [],
+    "steam": [
+      "1002300"
+    ],
     "ports": [
       {
         "repo": "Chokage/Fear-And-Hunger-Android-Application",
@@ -2855,7 +2885,9 @@
   {
     "id": "ftlds",
     "game": "Faster Than Light",
-    "steam": [],
+    "steam": [
+      "212680"
+    ],
     "ports": [
       {
         "repo": "mrmushrooms11/FTLDS",
@@ -4190,7 +4222,9 @@
   {
     "id": "opende",
     "game": "Deus Ex",
-    "steam": [],
+    "steam": [
+      "6910"
+    ],
     "ports": [
       {
         "repo": "JMAccorsi/OpenDE-Android",
@@ -4409,7 +4443,9 @@
   {
     "id": "opensa2",
     "game": "Sonic Adventure 2",
-    "steam": [],
+    "steam": [
+      "213610"
+    ],
     "ports": [
       {
         "repo": "kittycache9/OpenSA2",
@@ -4456,7 +4492,9 @@
   {
     "id": "opents-a",
     "game": "Command & Conquer: Tiberian Sun and Firestorm",
-    "steam": [],
+    "steam": [
+      "2229880"
+    ],
     "ports": [
       {
         "repo": "g0ump45/OpenTS-A",
@@ -4569,7 +4607,9 @@
   {
     "id": "outlast",
     "game": "Outlast",
-    "steam": [],
+    "steam": [
+      "238320"
+    ],
     "ports": [
       {
         "repo": "zwaetschge/outlast-android",
@@ -4893,7 +4933,9 @@
   {
     "id": "pocket-wormhole",
     "game": "FTL: Faster Than Light",
-    "steam": [],
+    "steam": [
+      "212680"
+    ],
     "ports": [
       {
         "repo": "adamkulik/pocket-wormhole",
@@ -5257,7 +5299,9 @@
   {
     "id": "ra3-native",
     "game": "Command and Conquer: Red Alert 3",
-    "steam": [],
+    "steam": [
+      "17480"
+    ],
     "ports": [
       {
         "repo": "blackorange-sketch/RA3-Native",
@@ -6507,7 +6551,9 @@
   {
     "id": "themehospitalthor",
     "game": "Theme Hospital",
-    "steam": [],
+    "steam": [
+      "2229820"
+    ],
     "ports": [
       {
         "repo": "mrmushrooms11/themehospitalthor",
@@ -7005,7 +7051,9 @@
   {
     "id": "wolf2009-sp",
     "game": "Wolfenstein",
-    "steam": [],
+    "steam": [
+      "10170"
+    ],
     "ports": [
       {
         "repo": "CheffCorleOne/wolf2009-sp",
@@ -7020,7 +7068,9 @@
   {
     "id": "wolfhound3d",
     "game": "Wolfenstein 3D",
-    "steam": [],
+    "steam": [
+      "2270"
+    ],
     "ports": [
       {
         "repo": "CanavarIT/WOlfhound3D",

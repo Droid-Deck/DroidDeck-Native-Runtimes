@@ -26,6 +26,10 @@ class AndroidTest(unittest.TestCase):
             self.assertEqual((CAT / name).read_text(encoding="utf8"), data)
         entries = read("android-index")
         self.assertEqual(len(entries), 427)
+        apps = {e["id"]: e["steam"] for e in entries}
+        self.assertEqual(apps["db:gothic-regoth-pc-windows"], ["65540"])
+        self.assertEqual(apps["augustus"], apps["julius"])
+        self.assertNotIn("augustus", {g["catalog_id"] for g in read("catalog")["games"]})
         packages = [p for e in entries for p in e["ports"] if p["route"] == "Local SDL2 package"]
         self.assertEqual(len(packages), 23)
         self.assertTrue(all(p["thor"] for p in packages))

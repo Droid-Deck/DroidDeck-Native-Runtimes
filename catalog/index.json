@@ -2611,6 +2611,28 @@
         "reason": "No distribution review.",
         "status": "not_reviewed"
       },
+      "id": "opensa2",
+      "source": {
+        "commit": "8a7f96ef7b011085f9c05bf3fab958cbddb77652",
+        "repository": "kittycache9/OpenSA2",
+        "tag": "v0.1.0-alpha.7",
+        "url": "https://github.com/kittycache9/OpenSA2/tree/8a7f96ef7b011085f9c05bf3fab958cbddb77652"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "213610"
+      ],
+      "title": "Sonic Adventure 2",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
       "id": "openstarbound-mobile",
       "source": {
         "commit": "7ed625012e5e1a9f856ee47d2dbe38ee4bbfe68c",
@@ -2624,6 +2646,28 @@
         "211820"
       ],
       "title": "Starbound",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "opents-a",
+      "source": {
+        "commit": "bbd5c60932f9cca40a2cc71f4fcd678cad497bbd",
+        "repository": "g0ump45/OpenTS-A",
+        "tag": "v1.4.4",
+        "url": "https://github.com/g0ump45/OpenTS-A/tree/bbd5c60932f9cca40a2cc71f4fcd678cad497bbd"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "2229880"
+      ],
+      "title": "Command & Conquer: Tiberian Sun and Firestorm",
       "verification": "unverified"
     },
     {
@@ -3320,6 +3364,28 @@
         "reason": "No distribution review.",
         "status": "not_reviewed"
       },
+      "id": "ra3-native",
+      "source": {
+        "commit": "0586172b568ef9366aee498679f60ac862bf04b1",
+        "repository": "blackorange-sketch/RA3-Native",
+        "tag": "v0.4.2",
+        "url": "https://github.com/blackorange-sketch/RA3-Native/tree/0586172b568ef9366aee498679f60ac862bf04b1"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "17480"
+      ],
+      "title": "Command and Conquer: Red Alert 3",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
       "id": "raft-raft-recomp-pc-windows",
       "source": {
         "commit": "c7cd1e3f48a1a0691688296c2f3c78d49e516673",
@@ -3648,6 +3714,28 @@
         "294100"
       ],
       "title": "RimWorld",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "rise-of-the-triad-rott94-ibm-pc-ms-dos",
+      "source": {
+        "commit": "9cc884227d21ff3816f8111c1e94c22291c3e65c",
+        "repository": "h4mu/rott94",
+        "tag": "v0.88-beta",
+        "url": "https://github.com/h4mu/rott94/tree/9cc884227d21ff3816f8111c1e94c22291c3e65c"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "358410"
+      ],
+      "title": "Rise of the Triad (Rott94)",
       "verification": "unverified"
     },
     {
@@ -4661,6 +4749,28 @@
         "763890"
       ],
       "title": "Wildermyth",
+      "verification": "unverified"
+    },
+    {
+      "aliases": [],
+      "build": null,
+      "distribution": {
+        "reason": "No distribution review.",
+        "status": "not_reviewed"
+      },
+      "id": "wolf2009-sp",
+      "source": {
+        "commit": "175b8826f919a3dfe4579adb226f29180a840068",
+        "repository": "CheffCorleOne/wolf2009-sp",
+        "tag": "v0.12.0-engine-dev",
+        "url": "https://github.com/CheffCorleOne/wolf2009-sp/tree/175b8826f919a3dfe4579adb226f29180a840068"
+      },
+      "source_type": "android-port",
+      "status": "candidate",
+      "steam_appids": [
+        "10170"
+      ],
+      "title": "Wolfenstein",
       "verification": "unverified"
     },
     {

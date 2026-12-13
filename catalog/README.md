@@ -6,6 +6,8 @@ the projects without a confirmed Steam mapping.
 Steam IDs link to the original PC game. Candidate IDs can use title and
 type from Steam app metadata via SteamCMD. Promotion requires a checked
 store page. Edition, depot and data compatibility need separate checks.
+An app's related_listings links alternate ports in the Android and coverage
+reports only. It never grants them the primary project's launch recipe.
 Source refs point to resolved upstream commits. No Android
 APK URLs or binaries are published in the generated runtime index.
 
