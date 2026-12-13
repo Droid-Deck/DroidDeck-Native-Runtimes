@@ -30,6 +30,6 @@ include `autosave.sav`, manual save files, and campaign autosaves such as
 Steam game files, so a launcher integration should redirect save writes to a
 per-user state directory before advertising Proton save compatibility.
 
-Julius is licensed under AGPL-3.0-or-later as stated in its
+Julius is licensed under AGPL-3.0 as stated in its
 `LICENSE.txt`. The recipe copies that license. Any distributed modified
 binary still needs its complete corresponding source and other AGPL notices.

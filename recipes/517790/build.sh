@@ -7,7 +7,6 @@ if [[ $# -ne 1 ]]; then
 fi
 
 output=$(mkdir -p "$1" && cd "$1" && pwd)
-script_dir=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
 work=$(mktemp -d)
 trap 'rm -rf "$work"' EXIT
 
@@ -60,7 +59,6 @@ cmake --install "$work/mixer-build"
 
 julius_args=(
     -DCMAKE_BUILD_TYPE="$build_type"
-    -DSDL2MIXER_INCLUDE_DIR="$work/mixer-stage/include/SDL2"
     -DSDL2_MIXER_INCLUDE_DIR="$work/mixer-stage/include/SDL2"
     -DSDL2_MIXER_LIBRARY="$work/mixer-stage/lib/libSDL2_mixer.a"
 )
@@ -108,6 +106,6 @@ cat >"$output/provenance.json" <<EOF
   "usage": "julius [OPTIONS] DATA_DIR",
   "game_data_required": true,
   "user_game_files_included": false,
-  "distribution_review": "Julius is AGPL-3.0-or-later. Provide complete corresponding source for any distributed binary."
+  "distribution_review": "Julius is AGPL-3.0. Provide complete corresponding source for any distributed binary."
 }
 EOF

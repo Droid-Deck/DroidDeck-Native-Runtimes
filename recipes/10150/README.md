@@ -10,7 +10,9 @@ by the Linux host.
 ## Build locally
 
 Use Ubuntu 24.04 or later with the ARM64 GNU cross compiler, binutils,
-Android NDK 27.2.12479018, Meson, Ninja, Git, curl, xz, Python 3 and dpkg-deb installed. The script
+Android NDK 27.2.12479018, Meson, Ninja, make, pkg-config, glslang-tools,
+Git, curl, xz, Python 3.11+ and dpkg-deb installed. Set `ANDROID_NDK_ROOT`
+to your Linux x86-64 NDK directory. The script
 fetches pinned Ubuntu Resolute ARM64 development packages and verifies each
 download against the SHA-256 in Ubuntu's package index.
 

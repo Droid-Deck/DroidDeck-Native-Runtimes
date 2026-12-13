@@ -21,14 +21,13 @@ output_dir=$(realpath -m -- "$2")
 actual=$(sha256sum "$game_dir/prototypeenginef.dll" | cut -d ' ' -f1)
 [[ $actual == "$ENGINE_DLL_SHA256" ]] || die "prototypeenginef.dll hash does not match supported build 19788432"
 
-for tool in git curl xz python3 dpkg-deb meson ninja readelf aarch64-linux-gnu-gcc aarch64-linux-gnu-g++ aarch64-linux-gnu-ar aarch64-linux-gnu-strip; do
+for tool in git curl xz python3 dpkg-deb meson ninja make pkg-config glslangValidator readelf aarch64-linux-gnu-gcc aarch64-linux-gnu-g++ aarch64-linux-gnu-ar aarch64-linux-gnu-strip; do
   command -v "$tool" >/dev/null || die "missing host build tool: $tool"
 done
 ndk_root=${ANDROID_NDK_ROOT:-${ANDROID_NDK_HOME:-"$HOME/android-sdk/ndk/$NDK_VERSION"}}
 clang="$ndk_root/toolchains/llvm/prebuilt/linux-x86_64/bin/clang"
 [[ -x $clang ]] || die "Android NDK $NDK_VERSION is required at $ndk_root"
 
-repo_dir=$(cd -- "$(dirname -- "$0")" && pwd)
 work=$(mktemp -d "${TMPDIR:-/tmp}/ddnative-prototype-build.XXXXXXXX")
 trap 'rm -rf -- "$work"' EXIT
 mkdir -p "$work/sys" "$work/tools" "$work/pack/lib"
@@ -124,7 +123,6 @@ meson setup "$work/gfx" "$work/dxvk" --cross-file "$work/cross.ini" --buildtype 
 ninja -C "$work/gfx" -j4
 
 cp -a "$work/engine" "$work/engine-build"
-base=$work
 inc=$work/sys/usr/include
 lib=$work/sys/usr/lib/aarch64-linux-gnu
 cd "$work/engine-build/src/native"
