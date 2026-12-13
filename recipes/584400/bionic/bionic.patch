@@ -1,0 +1,115 @@
+diff --git a/RSDKv5/RSDK/Audio/MiniAudio/MiniAudioDevice.cpp b/RSDKv5/RSDK/Audio/MiniAudio/MiniAudioDevice.cpp
+index 606f47d..d02477a 100644
+--- a/RSDKv5/RSDK/Audio/MiniAudio/MiniAudioDevice.cpp
++++ b/RSDKv5/RSDK/Audio/MiniAudio/MiniAudioDevice.cpp
+@@ -31,2 +31,4 @@ bool32 AudioDevice::Init()
+     }
++    audioState = true;
++    PrintLog(PRINT_NORMAL, "DroidDeck audio backend: %s", ma_get_backend_name(device.pContext->backend));
+
+diff --git a/RSDKv5/RSDK/Core/RetroEngine.cpp b/RSDKv5/RSDK/Core/RetroEngine.cpp
+index 0961100..cbd5d93 100644
+--- a/RSDKv5/RSDK/Core/RetroEngine.cpp
++++ b/RSDKv5/RSDK/Core/RetroEngine.cpp
+@@ -11,3 +11,3 @@ EM_ASYNC_JS(double, sm_wait_frame, (), { return await new Promise((r) => request
+
+-#if defined(__EMSCRIPTEN__) || defined(__ANDROID__)
++#if defined(__EMSCRIPTEN__)
+ // map viewer hooks, defined in Web/MapViewer.cpp
+@@ -165,3 +165,3 @@ int32 RSDK::RunRetroEngine(int32 argc, char *argv[])
+
+-#if defined(__ANDROID__)
++#if defined(__EMSCRIPTEN__)
+         // sonicmania-mobile: in-game map overlay open -> park the loop (map code reads scene data)
+@@ -1407,2 +1407,5 @@ void RSDK::InitGameLink()
+                 LogicLinkHandle linkGameLogic = (LogicLinkHandle)Link::GetSymbol(gameLogicHandle, "LinkGameLogicDLL");
++                Dl_info apkInfo{};
++                if (linkGameLogic && dladdr((void *)linkGameLogic, &apkInfo))
++                    PrintLog(PRINT_NORMAL, "DroidDeck game logic: %s", apkInfo.dli_fname);
+                 if (canLink && linkGameLogic) {
+diff --git a/RSDKv5/RSDK/Core/RetroEngine.hpp b/RSDKv5/RSDK/Core/RetroEngine.hpp
+index d8e9865..efc7e15 100644
+--- a/RSDKv5/RSDK/Core/RetroEngine.hpp
++++ b/RSDKv5/RSDK/Core/RetroEngine.hpp
+@@ -135,3 +135,3 @@ enum GameRegions {
+ #endif
+-#elif defined __ANDROID__
++#elif defined __ANDROID__ && !defined(RSDK_USE_SDL2)
+ #define RETRO_PLATFORM   (RETRO_ANDROID)
+@@ -210,3 +210,3 @@ enum GameRegions {
+ // sonicmania-mobile: on-screen touch controls (enabled for Android and web below)
+-#if defined(__ANDROID__) || defined(__EMSCRIPTEN__)
++#if defined(__EMSCRIPTEN__)
+ #define RETRO_INPUTDEVICE_TOUCHPAD (1)
+@@ -359,6 +359,2 @@ enum GameRegions {
+
+-#undef RETRO_AUDIODEVICE_MINI
+-#define RETRO_AUDIODEVICE_MINI (0)
+-#undef RETRO_AUDIODEVICE_SDL2
+-#define RETRO_AUDIODEVICE_SDL2 (1)
+
+diff --git a/RSDKv5/RSDK/Graphics/Drawing.cpp b/RSDKv5/RSDK/Graphics/Drawing.cpp
+index 7b0928c..7ce90ae 100644
+--- a/RSDKv5/RSDK/Graphics/Drawing.cpp
++++ b/RSDKv5/RSDK/Graphics/Drawing.cpp
+@@ -2670,3 +2670,3 @@ void RSDK::DrawBlendedFace(Vector2 *vertices, uint32 *colors, int32 vertCount, i
+
+-#if defined(__EMSCRIPTEN__) || defined(__ANDROID__)
++#if defined(__EMSCRIPTEN__)
+ extern bool32 webMapCapturing; // Web/MapViewer.cpp
+@@ -2676,3 +2676,3 @@ void RSDK::DrawSprite(Animator *animator, Vector2 *position, bool32 screenRelati
+ {
+-#if defined(__EMSCRIPTEN__) || defined(__ANDROID__)
++#if defined(__EMSCRIPTEN__)
+     // map viewer sprite capture: skip additive glow/static overlays (e.g. item box screen shimmer);
+diff --git a/RSDKv5/RSDK/Graphics/SDL2/SDL2RenderDevice.cpp b/RSDKv5/RSDK/Graphics/SDL2/SDL2RenderDevice.cpp
+index 56680c2..bf8727a 100644
+--- a/RSDKv5/RSDK/Graphics/SDL2/SDL2RenderDevice.cpp
++++ b/RSDKv5/RSDK/Graphics/SDL2/SDL2RenderDevice.cpp
+@@ -657,3 +657,3 @@ bool RenderDevice::SetupRendering()
+ {
+-    renderer = SDL_CreateRenderer(window, -1, SDL_RENDERER_ACCELERATED);
++    renderer = SDL_CreateRenderer(window, -1, SDL_RENDERER_SOFTWARE);
+
+diff --git a/RSDKv5/RSDK/Scene/Object.cpp b/RSDKv5/RSDK/Scene/Object.cpp
+index 8c60871..1f796a1 100644
+--- a/RSDKv5/RSDK/Scene/Object.cpp
++++ b/RSDKv5/RSDK/Scene/Object.cpp
+@@ -4,3 +4,3 @@ using namespace RSDK;
+
+-#if defined(__EMSCRIPTEN__) || defined(__ANDROID__)
++#if defined(__EMSCRIPTEN__)
+ void WebMap_SetClassName(int32 classID, const char *name);
+@@ -77,3 +77,3 @@ void RSDK::RegisterObject(Object **staticVars, const char *name, uint32 entityCl
+         GEN_HASH_MD5(name, classInfo->hash);
+-#if defined(__EMSCRIPTEN__) || defined(__ANDROID__)
++#if defined(__EMSCRIPTEN__)
+         WebMap_SetClassName(objectClassCount, name);
+diff --git a/RSDKv5/RSDK/Scene/Scene.cpp b/RSDKv5/RSDK/Scene/Scene.cpp
+index c73a5c7..8c05e9f 100644
+--- a/RSDKv5/RSDK/Scene/Scene.cpp
++++ b/RSDKv5/RSDK/Scene/Scene.cpp
+@@ -4,3 +4,3 @@ using namespace RSDK;
+
+-#if defined(__EMSCRIPTEN__) || defined(__ANDROID__)
++#if defined(__EMSCRIPTEN__)
+ void WebMap_SetLayerName(int32 layer, const char *name);
+@@ -510,3 +510,3 @@ void RSDK::LoadSceneAssets()
+             GEN_HASH_MD5_BUFFER(textBuffer, layer->name);
+-#if defined(__EMSCRIPTEN__) || defined(__ANDROID__)
++#if defined(__EMSCRIPTEN__)
+             WebMap_SetLayerName((int32)(layer - tileLayers), textBuffer);
+@@ -2225,3 +2225,3 @@ void RSDK::DrawLayerBasic(TileLayer *layer)
+
+-#if defined(__EMSCRIPTEN__) || defined(__ANDROID__)
++#if defined(__EMSCRIPTEN__)
+ #include "../Web/MapViewer.cpp"
+diff --git a/dependencies/all/iniparser/iniparser.cpp b/dependencies/all/iniparser/iniparser.cpp
+index 84c2cf7..961ba9f 100644
+--- a/dependencies/all/iniparser/iniparser.cpp
++++ b/dependencies/all/iniparser/iniparser.cpp
+@@ -614,3 +614,3 @@ static line_status iniparser_line(
+
+-#ifndef __ANDROID__
++#if !defined(__ANDROID__) || defined(RSDK_USE_SDL2)
+ #undef fOpen
