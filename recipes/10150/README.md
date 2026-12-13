@@ -7,6 +7,25 @@ FAudio and stb libraries for DroidDeck Native. It pins ProtoDroid to
 unified-memory DXVK patch and adds the SDL window readiness function required
 by the Linux host.
 
+## What gets compiled
+
+The Steam DLL is a version check. The recipe compiles the 193 generated C
+translation units already in the pinned upstream tree into `proto-native`.
+It does not translate the player's EXE or DLL on first launch. The result
+can be installed once and reused. The current build targets an x86-64
+Linux build host with a cross compiler, separate from the handheld.
+
+The [v0.15 Android release](https://github.com/Nazatric/ProtoDroid/releases/tag/protodroid-v0.15)
+contains 14 ARM64 libraries. Both `libmain.so` and `libmain_v80.so` use
+Android's libc, libandroid, liblog and JNI. The included SDL2 also uses
+OpenSL ES. None is a drop-in Linux engine. To repeat the check on Linux
+with binutils from the repository root:
+
+```sh
+gh release download protodroid-v0.15 -R Nazatric/ProtoDroid -p prototype.apk -D /tmp
+python3 tools/inspect_apk.py /tmp/prototype.apk --sha256 ff0f3ec6b5f979ac5cc4ba47a8bd61150ca2b1aa300243b9d14a7257a197c8c2
+```
+
 ## Build locally
 
 Use Ubuntu 24.04 or later with the ARM64 GNU cross compiler, binutils,

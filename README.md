@@ -49,6 +49,13 @@ app. The app verifies the pinned archive digest before installing anything.
 
 ## Development
 
+For upstream APKs, use `python3 tools/inspect_apk.py FILE --sha256 DIGEST`
+on Linux to check the pinned ARM64 shared libraries for Android dependencies.
+The tool uses binutils and never runs the libraries. A manual review result
+still requires checking the ABI, transitive dependencies, host entry point,
+distribution terms and actual gameplay. See [Prototype](recipes/10150/README.md)
+for an example that needs a Linux source build.
+
 1. Check the original game ID, upstream tag and resolved source commit.
    Document the evidence in the [catalog](catalog/README.md).
 2. Add an isolated recipe under `recipes/APPID/build.sh`. Declare only
